@@ -8,4 +8,4 @@ This brief introduction is presented as a Wiki, in the hopes that others may fin
 and add their questions and answers to discussion here.
 
 This Wiki is intended to be an online learning tool for several workshops and meet-ups,
-and the link will be sent out beforehand, so people can have a change to go through it before the workshop.
+and the link will be sent out beforehand, so people can have a chance to go through it before the workshop.
