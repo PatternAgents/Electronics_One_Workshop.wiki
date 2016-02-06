@@ -8,7 +8,7 @@ This brief introduction is presented as a Wiki, in the hopes that others may fin
 and add their questions and answers to discussion here.
 
 -------------------------------------------------------------------------------------------
-[![PatternAgents Workshops](http://patternagents.github.io/projects/Videre.html)
+[![PatternAgents Workshops](http://patternagents.github.io/img/projects/Videre/Videre_model.png)
 *PatternAgents Workshops*](http://www.patternagents.com/projects/Workshops.html)
 
 -------------------------------------------------------------------------------------------
