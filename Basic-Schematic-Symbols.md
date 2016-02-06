@@ -8,5 +8,10 @@
 
 ![ResistorTypes](http://sub.allaboutcircuits.com/images/01046.png)
 
++ Why use symbols like resistors? It is much easier for most engineers to draw a resistor symbol, than a picture on an actual resistor. So what do the actual resistors look like?
+
+![Resistors](http://www.digikey.com/en/articles/techzone/2013/sep/~/media/Images/Article%20Library/TechZone%20Articles/2013/September/Power%20Rating%20is%20Just%20One%20Resistor%20Parameter%20to%20Consider/article-2013september-power-rating-is-just-one-fig1.jpg)
+
 [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Ohms-Law)
+
   
