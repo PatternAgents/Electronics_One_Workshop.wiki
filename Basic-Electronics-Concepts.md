@@ -1,0 +1,12 @@
++ It is often easier for people to visualize the physics of electrons by comparing them to moving water in a hose/pipe as an analogy :
+
+![ElectricityasWater](https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/ResistanceHydraulicAnalogy2.svg/400px-ResistanceHydraulicAnalogy2.svg.png)
+
++ So, the first electronics terms we will cover are the basic parameters of voltage, current, and resistance. 
+By analogy to water they would be :
+
+Voltage 		      - analogous to the water pressure 
+Current 		      - analogous to the volume of water
+Resistance   - analogous to the diameter of the pipe
+
++See, you already have an intrinsic understanding of these physical concepts, now you just need to learn the terms and symbols to “speak” electronics properly
