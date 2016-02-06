@@ -6,7 +6,7 @@
   * Current (I)   	- electric charge (in Amperes)
   * Resistance (R)     - material opposition (in Ohms)
 
-## I = V / R ## 
+## I = V / R
 
 1 Ampere = 1 Volt / 1 Ohm
 
