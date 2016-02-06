@@ -22,7 +22,7 @@ a larger diameter wire can carry more [electrical current](https://en.wikipedia.
 ![CurrentasWater](https://cdn.sparkfun.com/assets/6/f/b/5/3/5113d1c3ce395fcc7d000000.png)
 
 
-[Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Representations-of-Electronics)
+## [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Representations-of-Electronics)
 
 --------------------------------------------------------
 ## Further (Links) ##
