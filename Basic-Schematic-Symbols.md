@@ -4,7 +4,7 @@
   
  ![SimpleCircuit](https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/OhmsLaw.svg/150px-OhmsLaw.svg.png)  
   
-+ There are several different types of resistors, for example fixed resistors, or variable resistors (sometimes called Rheostats), or resistors that change their value based on heat (called Thermistors) or light (called Photoresistors). Below we show some of the schematic symbols for those different type of resistors.  
++ There are several different types of resistors, for example fixed resistors, or variable resistors (sometimes called [Rheostats](https://en.wikipedia.org/wiki/Potentiometer) ), or resistors that change their value based on heat (called [Thermistors](https://en.wikipedia.org/wiki/Thermistor) ) or light (called [Photoresistors](https://en.wikipedia.org/wiki/Photoresistor) ). Below we show some of the schematic symbols for those different type of [resistors](https://en.wikipedia.org/wiki/Resistor).  
 
 ![ResistorTypes](http://sub.allaboutcircuits.com/images/01046.png)
 
