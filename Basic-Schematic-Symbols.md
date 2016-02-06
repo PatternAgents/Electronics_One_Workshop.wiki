@@ -2,7 +2,7 @@
   
   ![SimpleCircuit](https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/OhmsLaw.svg/150px-OhmsLaw.svg.png)  
    
-+ The (most) basic schematic (shown above), depicts a Voltage (V) being applied across a Resistor (R), causing a current (I) to flow from the positive terminal through the Resistor(R)  and to the negative terminal. This relationship is described by Ohm's Law, where:   
++ The (most) basic schematic (shown above), depicts a Voltage (V) being applied across a Resistor (R), causing a current (I) to flow from the positive terminal through the Resistor(R)  and to the negative terminal. This relationship is described by [Ohm's Law](https://en.wikipedia.org/wiki/Ohm%27s_law), where:   
   
   * Voltage (V) 	- electric potential (in Volts) 
   * Current (I)   	- electric charge (in Amperes)
@@ -10,5 +10,6 @@
 
 #I = V / R  ( 1 Ampere = 1 Volt / 1 Ohm)#
 
-
+Many people find this easier to remember when drawn as a triangle:
+![ohms-law](https://s-media-cache-ak0.pinimg.com/736x/99/6d/21/996d21cc8f1823411b3d91d00f9782b2.jpg)
 
