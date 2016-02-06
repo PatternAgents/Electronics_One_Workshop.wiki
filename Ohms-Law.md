@@ -27,7 +27,7 @@ Again, many people find this easier to remember when visualized as a wheel of tr
 ## Toaster = 1600 Watts / 120 Volts = 13.333 Amperes
 ## Kettle  = 1200 Watts / 120 Volts = 10.000 Amperes
 
-+ So, when you ask for 23 Amperes of current from a plug that can only provide 15 Amperes of current, the circuit breaker trips to avoid the wires from getting too hot and possibly melting or causing damage.
++ So, when you turn on both at the same time, you are demanding 23 Amperes of current from a plug that can only provide 15 Amperes of current; then circuit breaker trips to avoid the wires from getting too hot and possibly melting or causing damage to your home wiring. So, either use them one at a time, or move them to different circuits.
 
 [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/AC-DC)
 
