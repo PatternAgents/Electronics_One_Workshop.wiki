@@ -10,4 +10,5 @@
 
 + [Basic Concepts](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Basic-Electronics-Concepts)
 + [Representations of Electronics](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Representations-of-Electronics)  
-+ [Basic Schematic Symbols](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Basic-Schematic-Symbols)
++ [Basic Schematic Symbols](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Basic-Schematic-Symbols)  
++ [Ohm's Law](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Ohms-Law)
