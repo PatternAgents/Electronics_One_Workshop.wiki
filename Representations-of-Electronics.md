@@ -1,5 +1,6 @@
 + We use different representations of electronic systems for different purposes, and often to convey different types of information quickly and efficiently.  
 
++ Often an engineer will begin with just rough ["block diagram"](https://en.wikipedia.org/wiki/Block_diagram) of a complete system, and then refine that diagram as design decisions are made. That is usually followed a more detailed Schematic, or Schematic Diagram](https://en.wikipedia.org/wiki/Schematic) as more design decisions are made. Finally a more physical representation, a [Printed CIrcuit Board](https://en.wikipedia.org/wiki/Printed_circuit_board) is made that connects all the physical compoents together  
 + A [Schematic, or Schematic Diagram](https://en.wikipedia.org/wiki/Schematic) is a representation of the elements of an electronic system using abstract, graphic symbols rather than realistic pictures. A schematic usually omits all details that are not relevant to the information the schematic is intended to convey, and may add unrealistic elements that aid in comprehension or in conveying the essential [“design intent”](http://link.springer.com/chapter/10.1007%2F978-3-642-31745-3_5).
 
 ## Schematic Subway Map
@@ -11,3 +12,9 @@
 + We often read a schematic diagram like a Subway map, as the electrons must follow the wires, just like a train must follow the tracks
 
 [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Basic-Schematic-Symbols)
+
+--------------------------------------------------------
+## Further (Links) ##
++ [All About Circuits](http://www.allaboutcircuits.com/textbook/direct-current/chpt-1/electric-circuits/)  
++ [Basic Concepts - MIT](https://www.youtube.com/watch?v=AfQxyVuLeCs)  
++ [Basic Concepts - NYU](http://engineering.nyu.edu/gk12/amps-cbri/pdf/Basic%20Electronics.pdf)  
