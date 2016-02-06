@@ -14,7 +14,7 @@
 
 Above you can see several of the different types of fixed resistors, so they all use the same basic symbol. So how do we tell them apart? By their manufacturers part number, which will be unique to each manufacturer.
 
-[Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Ohms-Law)
+## [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Ohms-Law)
 
 ![OM](https://lh3.googleusercontent.com/-X4uKNfrtOKY/UJIa2FrE9_I/AAAAAAAECNs/P8MWygTDmkU/s506/400784_10151276217634853_1573373466_n.jpg)
   
