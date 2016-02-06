@@ -12,7 +12,7 @@
 
 ![Resistors](http://www.digikey.com/en/articles/techzone/2013/sep/~/media/Images/Article%20Library/TechZone%20Articles/2013/September/Power%20Rating%20is%20Just%20One%20Resistor%20Parameter%20to%20Consider/article-2013september-power-rating-is-just-one-fig1.jpg)
 
-Above you can see several of the different types of fixed resistors, so they all use the same basic symbol. So how do we tell them apart? By their manufacturers part number, which will be unique to each manufacturer.
+Above you can see several of the different types of fixed resistors, so they all use the same basic symbol. So how do we tell them apart? By their manufacturers part number, which will be unique to each component at each manufacturer.
 
 ## [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Ohms-Law)
 
