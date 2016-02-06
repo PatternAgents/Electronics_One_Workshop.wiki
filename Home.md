@@ -8,3 +8,5 @@ This brief introduction is presented as a Wiki, in the hopes that others may fin
 and add their questions and answers to the discussion here.
 
 ## Use the Sidebar, to navigate the Wiki --> ##
+
+![IoT](https://en.wikipedia.org/wiki/Internet_of_Things#/media/File:Internet_of_things_signed_by_the_author.jpg)
