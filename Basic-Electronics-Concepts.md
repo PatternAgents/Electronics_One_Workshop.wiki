@@ -17,7 +17,7 @@ The [electrical resistance](https://en.wikipedia.org/wiki/Electrical_resistance_
 ![ResistanceAsWater](http://users.wpi.edu/~rbe1001book/Circuit_Pictures/WaterResistance.png)
 
 Just as a larger diameter pipe can carry more water than a smaller one,
-a larger diameter wire can carry more electrical current than a smaller one.
+a larger diameter wire can carry more [electrical current](https://en.wikipedia.org/wiki/Electric_current) than a smaller one.
  
 ![CurrentasWater](https://cdn.sparkfun.com/assets/6/f/b/5/3/5113d1c3ce395fcc7d000000.png)
 
