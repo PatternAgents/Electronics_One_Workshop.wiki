@@ -1,11 +1,12 @@
-# About Electronics One
-
-Introduction to Electronics (for Programmers, Makers, and Students)
-
-A brief introduction to basic electronics concepts, intended for programmers, makers, and students
-that wish to quickly understand basic microprocessor based systems like the Arduino, mBed, and others.
-This brief introduction is presented as a Wiki, in the hopes that others may find it useful,
-and add their questions and answers to discussion here.
+# Electronics for Merry Pranksters
 
 This Wiki is intended to be an online learning tool for several workshops and meet-ups,
-and the link will be sent out beforehand, so people can have a chance to go through it before the workshop.
+(the link will be sent out beforehand) so people can have a chance to go through it before the workshop.
+
+A number of meetups, and hacker spaces that I've visited, have asked me about putting together an introductory electronics class or workshop as an preface for some of my other, more specialized or advanced workshops. Because there are already so many good introductory classes on the internet, I always wondered if I might have anything at all to add to the existing body of work already out there. So rather than reinvent most of that work, I decided to put this introduction together as more of a curated Wiki; a basic foundation of what I think it would be helpful to know, before being able to hack on hardware with some degree of success. Or just being able to attend a meetup or workshop and know the majority of terms and acronyms being used, so you can understand what people are talking about.
+
+[Next]()
+
+======================================
+[Further](https://upload.wikimedia.org/wikipedia/commons/d/db/Further_%28original_bus%29.jpg)
+
