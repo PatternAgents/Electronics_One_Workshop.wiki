@@ -1,0 +1,11 @@
++ We use different representations of electronic systems for different purposes, and often to convey different types of information quickly and efficiently.  
+
++ A Schematic, or Schematic Diagram is a representation of the elements of an electronic system using abstract, graphic symbols rather than realistic pictures. A schematic usually omits all details that are not relevant to the information the schematic is intended to convey, and may add unrealistic elements that aid in comprehension or in conveying the essential “design intent”.
+
+## Schematic Subway Map
+
++ Sometimes is it easier to think of an electronics schematic diagram as a subway map for the electrons, it describes where they can go, and the stops along the way 
+
+![Schematic Subway Map](https://www.edrawsoft.com/templates/images/shenzhen-metro-map.png)
+
++ We often read a schematic diagram like a Subway map, as the electrons must follow the wires, just like a train on the tracks
