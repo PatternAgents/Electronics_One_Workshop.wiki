@@ -7,7 +7,7 @@
 
 ## Schematic Subway Map
 
-+ Sometimes is it easier to think of an electronics schematic diagram as a subway map for the electrons, it describes where they can go, and the stops along the way 
++ Sometimes is it easier to think of an electronics [schematic diagram](https://en.wikipedia.org/wiki/Schematic) as a subway map for the electrons, it describes where they can go, and the stops along the way 
 
 ![Schematic Subway Map](https://www.edrawsoft.com/templates/images/shenzhen-metro-map.png)
 
