@@ -24,3 +24,4 @@ Again, many people find this easier to remember when visualized as a wheel of tr
 
 + [Ohm's Law - Animated](https://www.youtube.com/watch?v=axyT2TFvH_U)
 + [Ohms Law - Calculator](http://hyperphysics.phy-astr.gsu.edu/hbase/electric/ohmlaw.html#c1)
++ [Watts Law - Calculator](http://www.rapidtables.com/calc/electric/watt-volt-amp-calculator.htm)  
