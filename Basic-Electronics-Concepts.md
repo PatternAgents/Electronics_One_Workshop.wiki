@@ -13,6 +13,7 @@
 See, you already have an intrinsic understanding of these physical concepts, now you just need to learn the terms and symbols to “speak” electronics properly
 
 The [electrical resistance](https://en.wikipedia.org/wiki/Electrical_resistance_and_conductance) of an electrical conductor is a measure of the difficulty to pass an electric current through that conductor.
+
 ![ResistanceAsWater](http://users.wpi.edu/~rbe1001book/Circuit_Pictures/WaterResistance.png)
 
 Just as a larger diameter pipe can carry more water than a smaller one,
