@@ -1,10 +1,9 @@
 + As we mentioned, the schematic diagram shows us how the circuit is put together, and where the electrons can go 
   
-+ The (most) basic schematic (shown below), depicts a Voltage (V) being applied across a Resistor (R), causing a current (I) to flow from the positive (+) terminal through the Resistor(R)  and to the negative (-) terminal. Just think of it as a subway map with only one track and one station (the resistor).    
++ The (most) basic schematic (shown below), depicts a Voltage (V) being applied across a Resistor (R), causing a current (I) to flow from the positive (+) terminal through the Resistor(R)  and to the negative (-) terminal. Just think of it as a subway map with only one track and one station (the resistor). Note that the train (i.e. the electrons) is only moving in one direction, so we would call this type of current [Direct Current](https://en.wikipedia.org/wiki/Direct_current)   
   
  ![SimpleCircuit](https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/OhmsLaw.svg/150px-OhmsLaw.svg.png)  
   
- 
 + There are several different types of resistors, for example fixed resistors, or variable resistors (sometimes called Rheostats), or resistors that change their value based on heat (called Thermistors) or light (called Photoresistors). Below we show some of the schematic symbols for those different type of resistors.  
 
 ![ResistorTypes](http://sub.allaboutcircuits.com/images/01046.png)
