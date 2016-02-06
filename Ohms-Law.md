@@ -1,4 +1,4 @@
-We're not going to get too heavy into the math here, but a basic understanding of the physics involved will help you to understand some the choices that need to be made by electronics designers and engineers. Consider the most simple [Schematic Diagram](https://en.wikipedia.org/wiki/Schematic), a single [Resistor {R}](https://en.wikipedia.org/wiki/Resistor).
+We're not going to get too heavy into the math here, but a basic understanding of the physics involved will help you to understand some the choices that need to be made in working with simple electronics. Consider the most simple [Schematic Diagram](https://en.wikipedia.org/wiki/Schematic), a single [Resistor {R}](https://en.wikipedia.org/wiki/Resistor).
 
   ![SimpleCircuit](https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/OhmsLaw.svg/150px-OhmsLaw.svg.png)  
    
