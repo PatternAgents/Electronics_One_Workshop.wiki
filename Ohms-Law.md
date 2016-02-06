@@ -21,6 +21,8 @@ Again, many people find this easier to remember when visualized as a wheel of tr
 
 ![wheel-of-ohm](https://upload.wikimedia.org/wikipedia/en/2/2a/Ohm%27s_law_formula_wheel.JPG)
 
+[Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/AC-DC)
+
 -----------------------------------------------------
 ## Further (Links) ##
 
