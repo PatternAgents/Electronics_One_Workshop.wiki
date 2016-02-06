@@ -20,7 +20,7 @@ Again, many people find this easier to remember when visualized as a wheel of tr
 ![wheel-of-ohm](https://upload.wikimedia.org/wikipedia/en/2/2a/Ohm%27s_law_formula_wheel.JPG)
 
 -----------------------------------------------------
-## Further ##
+## Further (Links) ##
 
 + [Ohm's Law - Animated](https://www.youtube.com/watch?v=axyT2TFvH_U)
 + [Ohms Law - Calculator](http://hyperphysics.phy-astr.gsu.edu/hbase/electric/ohmlaw.html#c1)
