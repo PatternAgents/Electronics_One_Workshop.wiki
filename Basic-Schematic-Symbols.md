@@ -10,6 +10,13 @@
 
 #I = V / R  ( 1 Ampere = 1 Volt / 1 Ohm)#
 
-Many people find this easier to remember when drawn as a triangle:
+Many people find this easier to remember when visualized as a triangle:
 ![ohms-law](https://s-media-cache-ak0.pinimg.com/736x/99/6d/21/996d21cc8f1823411b3d91d00f9782b2.jpg)
 
+Power (measured in Watts) is also a simple relationship between current and voltage
+
+#P = I * V  ( 1 Watt = 1 Ampere * 1 Volt)#
+
+Again, many people find this easier to remember when visualized as a wheel of triangles:
+
+![wheel-of-ohm](https://upload.wikimedia.org/wikipedia/en/2/2a/Ohm%27s_law_formula_wheel.JPG)
