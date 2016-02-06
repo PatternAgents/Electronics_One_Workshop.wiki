@@ -22,10 +22,11 @@ Again, many people find this easier to remember when visualized as a wheel of tr
 
 ![wheel-of-ohm](https://upload.wikimedia.org/wikipedia/en/2/2a/Ohm%27s_law_formula_wheel.JPG)
 
-+ A practical application example? Sure. You just bought a Toaster that the box says is 1600 Watts, and a new hot water kettle that the box says is 1200 Watts. When you try to use them both at the same time, your circuit breaker pops and needs to be reset, why? Well, circuits (wires and components) always have a maximum current rating - how much current they can safely handle before overload or failure.  A typical domestic plug in your home provides 120 Volts at around 15 Amperes of current. So how much as we trying to get ?
++ A practical application example? Sure. You just bought a Toaster that the box says is 1600 Watts, and a new hot water kettle that the box says is 1200 Watts. When you try to use them both at the same time, your circuit breaker pops and needs to be reset, why? Well, circuits (wires and components) always have a maximum current rating - how much current they can safely handle before overload or failure.  A typical domestic plug in your home provides 120 Volts at around 15 Amperes of current. So how much are we demanding with both units switched on at the same time ?
 
 ## Toaster = 1600 Watts / 120 Volts = 13.333 Amperes
 ## Kettle  = 1200 Watts / 120 Volts = 10.000 Amperes
+## Toaster + Kettle = 23.333 Amperes
 
 + So, when you turn on both at the same time, you are demanding 23 Amperes of current from a plug that can only provide 15 Amperes of current; then circuit breaker trips to avoid the wires from getting too hot and possibly melting or causing damage to your home wiring. So, either use them one at a time, or move them to different circuits.
 
