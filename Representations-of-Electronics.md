@@ -3,7 +3,7 @@
 + Often an engineer will begin with just a rough ["block diagram"](https://en.wikipedia.org/wiki/Block_diagram) sketch of a complete system, and then refine that diagram as design decisions are made. That is usually followed a more detailed [Schematic, or Schematic Diagram](https://en.wikipedia.org/wiki/Schematic) as more design decisions are made.   
 + A [Schematic, or Schematic Diagram](https://en.wikipedia.org/wiki/Schematic) is a representation of the elements of an electronic system using abstract, graphic symbols rather than realistic pictures. A schematic usually omits all details that are not relevant to the information the schematic is intended to convey, and may add unrealistic elements that aid in comprehension or in conveying the essential [“design intent”](http://link.springer.com/chapter/10.1007%2F978-3-642-31745-3_5)
 
-+ The final physical implementation, is typically in the form of a etched, [Printed Circuit Board](https://en.wikipedia.org/wiki/Printed_circuit_board) which connects all the physical components together, usually with melted metals, known as [solder](https://en.wikipedia.org/wiki/Solder), during fabrication. We'll cover this process in detail later on.
++ The final physical representation, known as the Layout, is typically in the form of a etched, [Printed Circuit Board](https://en.wikipedia.org/wiki/Printed_circuit_board) which connects all the physical components together, usually with melted metals, known as [solder](https://en.wikipedia.org/wiki/Solder), during fabrication. We'll cover this process of converting from a [Schematic representation](https://en.wikipedia.org/wiki/Schematic) to a [Layout Representation](https://en.wikipedia.org/wiki/Printed_circuit_board) in detail, later on.
 
 ## Schematic Subway Map
 
