@@ -11,3 +11,5 @@
   * Resistance   - analogous to the diameter of the pipe  
 
 See, you already have an intrinsic understanding of these physical concepts, now you just need to learn the terms and symbols to “speak” electronics properly
+
+![ResistanceAsWater](http://users.wpi.edu/~rbe1001book/Circuit_Pictures/WaterResistance.png)
