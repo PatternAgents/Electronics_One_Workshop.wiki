@@ -26,6 +26,6 @@ a larger diameter wire can carry more [electrical current](https://en.wikipedia.
 
 --------------------------------------------------------
 ## Further (Links) ##
-[All About Circuits](http://www.allaboutcircuits.com/textbook/direct-current/chpt-1/electric-circuits/)
-[Basic Concepts - MIT](https://www.youtube.com/watch?v=AfQxyVuLeCs)
-[Basic Concepts - NYU](http://engineering.nyu.edu/gk12/amps-cbri/pdf/Basic%20Electronics.pdf)
++ [All About Circuits](http://www.allaboutcircuits.com/textbook/direct-current/chpt-1/electric-circuits/)  
++ [Basic Concepts - MIT](https://www.youtube.com/watch?v=AfQxyVuLeCs)  
++ [Basic Concepts - NYU](http://engineering.nyu.edu/gk12/amps-cbri/pdf/Basic%20Electronics.pdf)  
