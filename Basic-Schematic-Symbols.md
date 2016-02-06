@@ -1,22 +1,2 @@
 + As we mentioned, the schematic diagram shows us how the circuit is put together, and where the electrons can go 
   
-  ![SimpleCircuit](https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/OhmsLaw.svg/150px-OhmsLaw.svg.png)  
-   
-+ The (most) basic schematic (shown above), depicts a Voltage (V) being applied across a Resistor (R), causing a current (I) to flow from the positive (+) terminal through the Resistor(R)  and to the negative (-) terminal. The relationship between Voltage, Current, and Resistance is described by [Ohm's Law](https://en.wikipedia.org/wiki/Ohm%27s_law), where:   
-  
-  * Voltage (V) 	- electric potential (in Volts) 
-  * Current (I)   	- electric charge (in Amperes)
-  * Resistance (R)     - material opposition (in Ohms)
-
-#I = V / R  ( 1 Ampere = 1 Volt / 1 Ohm)#
-
-Many people find this easier to remember when visualized as a triangle:
-![ohms-law](https://s-media-cache-ak0.pinimg.com/736x/99/6d/21/996d21cc8f1823411b3d91d00f9782b2.jpg)
-
-Power (measured in Watts) is also a simple relationship between current and voltage
-
-#P = I * V  ( 1 Watt = 1 Ampere * 1 Volt)#
-
-Again, many people find this easier to remember when visualized as a wheel of triangles:
-
-![wheel-of-ohm](https://upload.wikimedia.org/wikipedia/en/2/2a/Ohm%27s_law_formula_wheel.JPG)
