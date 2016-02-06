@@ -22,5 +22,5 @@ Again, many people find this easier to remember when visualized as a wheel of tr
 -----------------------------------------------------
 ## Further ##
 
-+ [Ohm's Law animated](https://www.youtube.com/watch?v=axyT2TFvH_U)
-+ [Ohms Law Calculator](http://hyperphysics.phy-astr.gsu.edu/hbase/electric/ohmlaw.html#c1)
++ [Ohm's Law - Animated](https://www.youtube.com/watch?v=axyT2TFvH_U)
++ [Ohms Law - Calculator](http://hyperphysics.phy-astr.gsu.edu/hbase/electric/ohmlaw.html#c1)
