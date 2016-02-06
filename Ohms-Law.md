@@ -2,7 +2,8 @@ We're not going to get too heavy into the math here, but a basic understanding o
 
   ![SimpleCircuit](https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/OhmsLaw.svg/150px-OhmsLaw.svg.png)  
    
-+ The basic [Schematic Diagram](https://en.wikipedia.org/wiki/Schematic)  (shown above), depicts a [Voltage {V}](https://en.wikipedia.org/wiki/Voltage) being applied across a [Resistor {R}](https://en.wikipedia.org/wiki/Resistor), causing a [direct current {I}](https://en.wikipedia.org/wiki/Direct_current) to flow from the positive (+) terminal through the [Resistor {R}](https://en.wikipedia.org/wiki/Resistor)  and to the negative (-) terminal. Just think of it as a subway map with only one track and one station (the Resistor). The relationship between Voltage, Current, and Resistance is described by [Ohm's Law](https://en.wikipedia.org/wiki/Ohm%27s_law), where:   
++ The basic [Schematic Diagram](https://en.wikipedia.org/wiki/Schematic)  (shown above), depicts a [Voltage {V}](https://en.wikipedia.org/wiki/Voltage) being applied across a [Resistor {R}](https://en.wikipedia.org/wiki/Resistor), causing a [direct current {I}](https://en.wikipedia.org/wiki/Direct_current) to flow from the positive (+) terminal through the [Resistor {R}](https://en.wikipedia.org/wiki/Resistor)  and to the negative (-) terminal. Just think of it as a subway map with only one track and one station (the Resistor).  
++ The relationship between Voltage, Current, and Resistance is described by [Ohm's Law](https://en.wikipedia.org/wiki/Ohm%27s_law), where:   
   
   * Voltage (V) 	- electric potential (in Volts) 
   * Current (I)   	- electric charge (in Amperes)
