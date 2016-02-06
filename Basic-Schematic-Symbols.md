@@ -2,11 +2,9 @@
 
  ![SimpleCircuit](https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/OhmsLaw.svg/150px-OhmsLaw.svg.png)  
    
-+ The (most) basic schematic (shown above), depicts a Voltage (V) being applied across a Resistor (R), causing a current (I) to flow from the positive (+) terminal through the Resistor(R)  and to the negative (-) terminal. The relationship between Voltage, Current, and Resistance is described by [Ohm's Law](https://en.wikipedia.org/wiki/Ohm%27s_law), where:   
-  
-  * Voltage (V) 	- electric potential (in Volts) 
-  * Current (I)   	- electric charge (in Amperes)
-  * Resistance (R)     - material opposition (in Ohms)
++ The (most) basic schematic (shown above), depicts a Voltage (V) being applied across a Resistor (R), causing a current (I) to flow from the positive (+) terminal through the Resistor(R)  and to the negative (-) terminal. 
++ There are several different types of resistors, for example fixed, or variable resistors, or resistors that change their value based on heat or light: 
+![ResistorTypes](http://sub.allaboutcircuits.com/images/01046.png)
 
 [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Ohms-Law)
   
