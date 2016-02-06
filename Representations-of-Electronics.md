@@ -9,3 +9,5 @@
 ![Schematic Subway Map](https://www.edrawsoft.com/templates/images/shenzhen-metro-map.png)
 
 + We often read a schematic diagram like a Subway map, as the electrons must follow the wires, just like a train must follow the tracks
+
+[Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Basic-Schematic-Symbols)
