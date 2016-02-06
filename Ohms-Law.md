@@ -13,7 +13,7 @@ Many people find this easier to remember when visualized as a triangle:
 
 Power (measured in Watts) is also a simple relationship between current and voltage
 
-#P = I * V  ( 1 Watt = 1 Ampere * 1 Volt)#
+## 1 Watt = 1 Ampere * 1 Volt
 
 Again, many people find this easier to remember when visualized as a wheel of triangles:
 
