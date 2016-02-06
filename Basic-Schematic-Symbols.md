@@ -1,6 +1,6 @@
 + As we mentioned, the schematic diagram shows us how the circuit is put together, and where the electrons can go 
   
-+ The (most) basic schematic (shown below), depicts a Voltage (V) being applied across a Resistor (R), causing a current (I) to flow from the positive (+) terminal through the Resistor(R)  and to the negative (-) terminal. Just think of it as a subway map with only one track and one station (the resistor). Note that the train (i.e. the electrons) is only moving in one direction, so we would call this type of current [Direct Current](https://en.wikipedia.org/wiki/Direct_current)   
++ The (most) basic schematic (shown below), depicts a Voltage (V) being applied across a Resistor (R), causing a [direct current](https://en.wikipedia.org/wiki/Direct_current) (I) to flow from the positive (+) terminal through the Resistor(R)  and to the negative (-) terminal. Just think of it as a subway map with only one track and one station (the resistor).   
   
  ![SimpleCircuit](https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/OhmsLaw.svg/150px-OhmsLaw.svg.png)  
   
