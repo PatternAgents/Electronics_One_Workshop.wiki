@@ -31,3 +31,7 @@
   * [SPI]()
   * [USB]()
   * [I2S]()   
++ [Communications Protocols](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Protocols)  
+  * [MIDI](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Communications#MIDI)  
+  * [MODBUS](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Communications#MODBUS)
+  * [EMBEDIS](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Communications#EMBEDIS)
