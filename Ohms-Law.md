@@ -30,7 +30,7 @@ Again, many people find this easier to remember when visualized as a wheel of tr
 ## Kettle  = 1200 Watts / 120 Volts = 10.000 Amperes
 ## Toaster + Kettle = 23.333 Amperes
 
-+ So, when you turn on both at the same time, you are demanding 23 Amperes of current from a plug that can only provide 15 Amperes of current; that causes the circuit breaker to trip, in order to prevent the wires from getting too hot and possibly melting or causing damage to your home wiring. So, either use them one at a time, or move them to separate circuits that can provide 15 Amps to each appliance.
++ So, when you turn on both at the same time, you are demanding 23 Amperes of current from a plug that can only provide 15 Amperes of current; that causes the circuit breaker to trip, in order to prevent the wires from getting too hot and possibly melting or causing damage to your home wiring. So, either use them one at a time, or move them to separate circuits (i.e. different wires) that can provide 15 Amps to each appliance independently.
 
 ## [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/AC-DC)
 
