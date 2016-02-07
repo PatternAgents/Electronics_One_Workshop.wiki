@@ -9,6 +9,7 @@ No, not that [AC~DC](https://en.wikipedia.org/wiki/AC/DC), I'm talking about [Al
 
 + We refer to current that reverses polarity with a regular [periodicity](https://en.wikipedia.org/wiki/Periodic_function) as [Alternating Current](https://en.wikipedia.org/wiki/Alternating_current), if is not regular, we refer to it as Pulsating, or just variable current.
 
+## Types of Current Flow
 ![ACurrentAffair](https://upload.wikimedia.org/wikipedia/commons/3/38/Types_of_current.svg)
 
 
