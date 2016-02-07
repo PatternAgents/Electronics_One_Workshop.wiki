@@ -1,1 +1,2 @@
-+ Circuits can behave differently when 
++ Circuits can behave differently when [Alternating Current](https://en.wikipedia.org/wiki/Alternating_current) and [Direct Current](https://en.wikipedia.org/wiki/Direct_current) are applied to them.
++ So far, we have only talked about a single circuit component, the Resistor.
