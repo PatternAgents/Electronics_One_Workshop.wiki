@@ -35,3 +35,7 @@ I was hooked on electronics at a very young age, and one of things that always a
 
 ==================================================
 ## Further (Links)
++ [Physics for Kids](http://www.physics4kids.com/files/elec_intro.html)  
++ [MIT OpenCourse](http://ocw.mit.edu/courses/physics/8-02t-electricity-and-magnetism-spring-2005/)  
++ [Dr. Magneto Videos](https://www.youtube.com/watch?v=bht9AJ1eNYc)
++ [Dr. Lewin Videos](https://www.youtube.com/watch?v=5aQdZ26uR7E)
