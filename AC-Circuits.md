@@ -1,2 +1,3 @@
 + Circuits can behave differently when [Alternating Current](https://en.wikipedia.org/wiki/Alternating_current) and [Direct Current](https://en.wikipedia.org/wiki/Direct_current) are applied to them.
-+ So far, we have only talked about a single circuit component, the Resistor.
+
++ So far, we have only talked about a single circuit component, the [Resistor {R}](https://en.wikipedia.org/wiki/Resistor). Well, what about [wire](https://en.wikipedia.org/wiki/Wire) you ask? Isn't that a component. Sure it is, an when it gets long enough it begins to add resistance as well. But there are other physical factors to be considered as well, namely [Capacitors](https://en.wikipedia.org/wiki/Capacitor) and [Inductors](https://en.wikipedia.org/wiki/Inductor).
