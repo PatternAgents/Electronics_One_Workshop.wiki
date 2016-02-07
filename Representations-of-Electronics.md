@@ -5,13 +5,13 @@
 
 + The final physical representation, known as the [Layout](https://en.wikipedia.org/wiki/Printed_circuit_board), is typically in the form of a etched, [Printed Circuit Board](https://en.wikipedia.org/wiki/Printed_circuit_board) which connects all the physical components together, usually with melted metals, known as [solder](https://en.wikipedia.org/wiki/Solder), during fabrication. We'll cover this process of converting from a [Schematic representation](https://en.wikipedia.org/wiki/Schematic) to a [Layout Representation](https://en.wikipedia.org/wiki/Printed_circuit_board) in detail, later on.
 
-## Schematic Subway Map
+## The Electronics Schematic is your Route Map
 
-+ Sometimes is it easier to think of an electronics [schematic diagram](https://en.wikipedia.org/wiki/Schematic) as a subway map for the electrons, it describes where they can go, and the stops along the way 
++ Sometimes is it easier to think of an electronics [schematic diagram](https://en.wikipedia.org/wiki/Schematic) as a map for the electrons, it describes where they can go, and the stops along the way 
 
-![Schematic Subway Map](https://www.edrawsoft.com/templates/images/shenzhen-metro-map.png)
+![Schematic Route Map](https://upload.wikimedia.org/wikipedia/commons/d/db/2013_unofficial_MBTA_subway_map_by_Michael_Kvrivishvili.png)
 
-+ We often read a schematic diagram like a Subway map, as the electrons must follow the wires, just like a train must follow the tracks
++ We can read a schematic diagram like a Route map, as the electrons must follow the wires, just like the Bus must follow the Route map. Of course, you've likely seen electrons go "off-roading" - anytime you see a electric spark. But they usually keep to the road/wires in most situations.
 
 ## [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Basic-Schematic-Symbols)
 
