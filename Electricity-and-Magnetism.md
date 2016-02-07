@@ -27,7 +27,7 @@ I was hooked on electronics at a very young age, and one of things that always a
 
 ![Hall Sensor](https://upload.wikimedia.org/wikipedia/commons/0/06/RAZC-GENARRv1.jpg)
 
-+ Why do we want to measure Magnetic Fields? There are a number of uses, including measuring the amount of current flowing in a wire, or what direction you are facing. Yes, the Earth itself has magnetic field that we can measure, which is how the magnetic compass in your phone works.
++ Why do we want to measure Magnetic Fields? There are a number of uses, including measuring the amount of current flowing in a wire, or what direction you are facing. Yes, the Earth itself has magnetic field that we can measure, which is how the magnetic compass in your phone or your car works.
 
 ## [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/AC-Circuits)
 
