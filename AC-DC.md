@@ -30,7 +30,7 @@ No, not that [AC~DC](https://en.wikipedia.org/wiki/AC/DC), I'm talking about [Al
 
   ![DutyCycle](https://upload.wikimedia.org/wikipedia/commons/0/02/PWM_duty_cycle_with_label.gif)
 
-## [Next]()
+## [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/AC-Circuits)
 
 --------------------------------------------------------
 ## Further (Links) ##
