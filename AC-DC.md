@@ -12,7 +12,7 @@ No, not that [AC~DC](https://en.wikipedia.org/wiki/AC/DC), I'm talking about [Al
 ## Types of Current Flow
 ![ACurrentAffair](https://upload.wikimedia.org/wikipedia/commons/3/38/Types_of_current.svg)
 
-+ You will see that the green [Alternating Current](https://en.wikipedia.org/wiki/Alternating_current) waveform above is a [Sine, or Sinusoidal](https://en.wikipedia.org/wiki/Sine_wave) waveform. Most power systems attempt to provide pure sine waves for powering equipment.  
++ You will see that the green [Alternating Current](https://en.wikipedia.org/wiki/Alternating_current) waveform above is a [Sine, or Sinusoidal](https://en.wikipedia.org/wiki/Sine_wave) [Waveform](https://en.wikipedia.org/wiki/Waveform). Most power systems attempt to provide pure sine waves for powering equipment.  
 
  
 [Listen to a 220 Hertz Sine Wave](https://upload.wikimedia.org/wikipedia/commons/d/d1/220_Hz_sine_wave.ogg)
