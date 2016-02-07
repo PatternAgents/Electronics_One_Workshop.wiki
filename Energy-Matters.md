@@ -17,3 +17,9 @@
 # The Law of Charges
 
 # Counting Charge (Coulombs)
+
+
+## [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Sources-of-Energy)
+
+==================================
+## Further (Links)
