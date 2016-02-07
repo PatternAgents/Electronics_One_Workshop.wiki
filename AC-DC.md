@@ -7,7 +7,7 @@ No, not that [AC~DC](https://en.wikipedia.org/wiki/AC/DC), I'm talking about [Al
 
 + For example, in the U.S.A., the [Alternating Current](https://en.wikipedia.org/wiki/Alternating_current) that we get from our wall sockets reverses direction with a frequency of  sixty (60) times every second, all day long. We refer to that as 60 [Hertz](https://en.wikipedia.org/wiki/Hertz) [Alternating Current](https://en.wikipedia.org/wiki/Alternating_current)
 
-+ We refer to current that reverses polarity with as regular period as [Alternating Current](https://en.wikipedia.org/wiki/Alternating_current), if is not regular, we refer to it as 
++ We refer to current that reverses polarity with as regular period as [Alternating Current](https://en.wikipedia.org/wiki/Alternating_current), if is not regular, we refer to it as Pulsating, or just variable current.
 
 ![ACurrentAffair](https://upload.wikimedia.org/wikipedia/commons/3/38/Types_of_current.svg)
 
