@@ -1,6 +1,6 @@
-+ As we mentioned, the [Schematic Diagram](https://en.wikipedia.org/wiki/Schematic) shows us how the circuit is put together, and where the electrons can travel, just like the train on a track. 
++ As we mentioned, the [Schematic Diagram](https://en.wikipedia.org/wiki/Schematic) shows us how the circuit is put together, and where the electrons can travel, just like the Bus on it's Route. 
   
-+ The (most) basic [Schematic Diagram](https://en.wikipedia.org/wiki/Schematic)  (shown below), depicts a [Voltage {V}](https://en.wikipedia.org/wiki/Voltage) being applied across a [Resistor {R}](https://en.wikipedia.org/wiki/Resistor), causing a [direct current {I}](https://en.wikipedia.org/wiki/Direct_current) to flow from the positive (+) terminal through the [Resistor {R}](https://en.wikipedia.org/wiki/Resistor)  and to the negative (-) terminal. Just think of it as a subway map with only one track and one station (the [Resistor {R}](https://en.wikipedia.org/wiki/Resistor)).   
++ The (most) basic [Schematic Diagram](https://en.wikipedia.org/wiki/Schematic)  (shown below), depicts a [Voltage {V}](https://en.wikipedia.org/wiki/Voltage) being applied across a [Resistor {R}](https://en.wikipedia.org/wiki/Resistor), causing a [direct current {I}](https://en.wikipedia.org/wiki/Direct_current) to flow from the positive (+) terminal through the [Resistor {R}](https://en.wikipedia.org/wiki/Resistor)  and to the negative (-) terminal. Just think of it as a Route map with only one Bus and one Station (the [Resistor {R}](https://en.wikipedia.org/wiki/Resistor)).   
   
  ![SimpleCircuit](https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/OhmsLaw.svg/150px-OhmsLaw.svg.png)  
   
