@@ -13,9 +13,14 @@ No, not that [AC~DC](https://en.wikipedia.org/wiki/AC/DC), I'm talking about [Al
 ![ACurrentAffair](https://upload.wikimedia.org/wikipedia/commons/3/38/Types_of_current.svg)
 
 + You will see that the green [Alternating Current](https://en.wikipedia.org/wiki/Alternating_current) waveform above is a [Sine, or Sinusoidal](https://en.wikipedia.org/wiki/Sine_wave) waveform. Most power systems attempt to provide pure sine waves for powering equipment.  
-+ One key to understanding electronics is how [Alternating Current](https://en.wikipedia.org/wiki/Alternating_current) waveforms are used for different purposes, like powering things, controlling things, and making sounds (audio).
+
  
 [Listen to a 220 Hertz Sine Wave](https://upload.wikimedia.org/wikipedia/commons/d/d1/220_Hz_sine_wave.ogg)
+
++ There are many other types of [Alternating Current](https://en.wikipedia.org/wiki/Alternating_current) (or A.C.) [Waveforms](https://en.wikipedia.org/wiki/Waveform) other than the [Sine](https://en.wikipedia.org/wiki/Sine_wave) 
++ One key to understanding electronics is how different [Alternating Current](https://en.wikipedia.org/wiki/Alternating_current) [Waveforms](https://en.wikipedia.org/wiki/Waveform) are used for different purposes, like powering things, controlling things, and making sounds (audio).
+
+![Waveforms](https://upload.wikimedia.org/wikipedia/commons/7/77/Waveforms.svg)
 
 ## [Next]()
 
