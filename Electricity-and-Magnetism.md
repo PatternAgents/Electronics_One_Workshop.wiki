@@ -18,7 +18,7 @@ I was hooked on electronics at a very young age, and one of things that always a
 
 ![Electromagnet](http://www.ceeindustrial.com/public/data/companyProduct1212755592.jpg)
 
-+ [Electromagnets](http://www.ceeindustrial.com/public/data/companyProduct1212755592.jpg) are also behind the operation of [Relays](https://en.wikipedia.org/wiki/Relay). A [Relay](https://en.wikipedia.org/wiki/Relay) is basically an electrically operated switch. An [Electromagnet](http://www.ceeindustrial.com/public/data/companyProduct1212755592.jpg) is used to pull a switch contact either on or off.
++ [Electromagnets](http://www.ceeindustrial.com/public/data/companyProduct1212755592.jpg) are also behind the operation of [Relays](https://en.wikipedia.org/wiki/Relay). A [Relay](https://en.wikipedia.org/wiki/Relay) is basically an electrically operated switch. An [Electromagnet](http://www.ceeindustrial.com/public/data/companyProduct1212755592.jpg) is used to pull the switch contact of the [Relay](https://en.wikipedia.org/wiki/Relay) either on or off.
 
 ![Relay](http://www.electronics-tutorials.ws/io/io23.gif)
 
