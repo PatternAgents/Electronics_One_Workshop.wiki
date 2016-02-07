@@ -23,3 +23,5 @@
 
 ==================================
 ## Further (Links)
++ [Electricity for Kids](http://www.explainthatstuff.com/electricity.html)
++ [Electricity - Science Online Video](https://www.youtube.com/watch?v=EJeAuQ7pkpc)
