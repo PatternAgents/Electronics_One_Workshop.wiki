@@ -24,7 +24,7 @@ No, not that [AC~DC](https://en.wikipedia.org/wiki/AC/DC), I'm talking about [Al
 ![Waveforms](https://upload.wikimedia.org/wikipedia/commons/7/77/Waveforms.svg)
 
 ## Duty Cycle
-+ In an [Alternating Current](https://en.wikipedia.org/wiki/Alternating_current) [Waveform](https://en.wikipedia.org/wiki/Waveform) the ratio of "On" time to "Off" time, or positive time to negative time as the [Duty Cycle](https://en.wikipedia.org/wiki/Duty_cycle). Changing the [Duty Cycle](https://en.wikipedia.org/wiki/Duty_cycle) modifies the width of the pulses, and is also called [Pulse Width Modulation](https://en.wikipedia.org/wiki/Pulse-width_modulation). We'll be using [Pulse Width Modulation](https://en.wikipedia.org/wiki/Pulse-width_modulation) (or PWM for short) later on to control motors and dim lights.
++ In an [Alternating Current](https://en.wikipedia.org/wiki/Alternating_current) [Waveform](https://en.wikipedia.org/wiki/Waveform) the ratio of "On" time to "Off" time (or positive time to negative time) is known as the [Duty Cycle](https://en.wikipedia.org/wiki/Duty_cycle). Changing the [Duty Cycle](https://en.wikipedia.org/wiki/Duty_cycle) modifies the width of the pulses, and is also called [Pulse Width Modulation](https://en.wikipedia.org/wiki/Pulse-width_modulation). We'll be using [Pulse Width Modulation](https://en.wikipedia.org/wiki/Pulse-width_modulation) (or PWM for short) later on to control motors and dim lights.
 
 ![DutyCycle](https://upload.wikimedia.org/wikipedia/commons/0/02/PWM_duty_cycle_with_label.gif)
 
