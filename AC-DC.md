@@ -30,10 +30,15 @@ No, not that [AC~DC](https://en.wikipedia.org/wiki/AC/DC), I'm talking about [Al
 
   ![DutyCycle](https://upload.wikimedia.org/wikipedia/commons/0/02/PWM_duty_cycle_with_label.gif)
 
++ In the [War of Currents](https://en.wikipedia.org/wiki/War_of_Currents) Thomas Edison and Nikola Tesla (and their proxies - Westighouse and General Electric) waged commercial war to see if America would have DC (Edison) or AC (Tesla) in every home. As you likely know, AC won the war, as DC is more lossy to distribute over long distances. Tesla was an amazing engineer, as he would hold complex designs and simulatins in his head before ever putting them down on paper.
+
+![CurrentWars](http://s3.amazonaws.com/ksr/projects/204257/photo-full.jpg)
+
 ## [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Electricity-and-Magnetism)
 
 --------------------------------------------------------
 ## Further (Links) ##
++ [Sparkfun AC-DC](https://learn.sparkfun.com/tutorials/alternating-current-ac-vs-direct-current-dc)
 + [All About Circuits](http://www.allaboutcircuits.com/textbook/direct-current/chpt-1/electric-circuits/)  
 + [Basic Concepts - MIT](https://www.youtube.com/watch?v=AfQxyVuLeCs)  
 + [Basic Concepts - NYU](http://engineering.nyu.edu/gk12/amps-cbri/pdf/Basic%20Electronics.pdf)  
