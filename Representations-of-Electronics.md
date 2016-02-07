@@ -7,7 +7,7 @@
 
 ## The Electronics Schematic is your Route Map
 
-+ Sometimes is it easier to think of an electronics [schematic diagram](https://en.wikipedia.org/wiki/Schematic) as a map for the electrons, it describes where they can go, and the stops along the way 
++ Sometimes is it easier to think of an electronics [schematic diagram](https://en.wikipedia.org/wiki/Schematic) as a map for the electrons, it describes where they will go, and the stops along the way 
 
 ![Schematic Route Map](https://upload.wikimedia.org/wikipedia/commons/d/db/2013_unofficial_MBTA_subway_map_by_Michael_Kvrivishvili.png)
 
