@@ -4,7 +4,8 @@ I was hooked on electronics at a very young age, and one of things that always a
 
 ![MagField](https://upload.wikimedia.org/wikipedia/commons/0/0d/VFPt_Solenoid_correct2.svg)
 
-+ The electric current flowing through a wire creates a corresponding circular magnetic field outside the wire. 
++ The electric [current{I}](https://en.wikipedia.org/wiki/Direct_current) flowing through a wire creates a corresponding circular  [magnetic field](https://en.wikipedia.org/wiki/Magnetic_field) outside the wire. 
+
 + The direction of the magnetic field (clockwise-north pole or counter-clockwise-south pole) depends on the direction of the current flowing in the wire.
 
 ![MagDirection](https://upload.wikimedia.org/wikipedia/commons/9/91/Electromagnetism.svg)
