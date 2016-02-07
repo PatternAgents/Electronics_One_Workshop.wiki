@@ -19,7 +19,7 @@
 # Counting Charge (Coulombs)
 
 
-## [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Sources-of-Energy)
+## [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Sources-of-Electricity)
 
 ==================================
 ## Further (Links)
