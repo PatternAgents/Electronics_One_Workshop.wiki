@@ -9,7 +9,7 @@
 ![ResistorTypes](http://sub.allaboutcircuits.com/images/01046.png)
 
 + If you have ever used a light dimmer, you have used a variable resistor to control the lamp brightness.
-  So, both [Rheostats](https://en.wikipedia.org/wiki/Rheostat) and [Potentiometers](https://en.wikipedia.org/wiki/Potentiometer) are variable resistors, so what is the difference between them, can you tell? (Hint: A Potentiometer can be wired to be a Rheostat...)
+  Both [Rheostats](https://en.wikipedia.org/wiki/Rheostat) and [Potentiometers](https://en.wikipedia.org/wiki/Potentiometer) are variable resistors, so what is the difference between them, can you tell? (Hint: A Potentiometer can be wired to be a Rheostat...)
 
 + Why use symbols like resistors? Because it is much easier for most engineers to draw a resistor symbol, than it is to draw a picture on an actual resistor. So what do the actual, physical  resistors look like?
 
