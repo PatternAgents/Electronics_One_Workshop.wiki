@@ -5,3 +5,4 @@ and the more current that flows, the bigger the magnetic field.
 
 ![MagField](https://upload.wikimedia.org/wikipedia/commons/0/0d/VFPt_Solenoid_correct2.svg)
 
+## [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/AC-Circuits)
