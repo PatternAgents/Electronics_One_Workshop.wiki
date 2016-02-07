@@ -22,11 +22,13 @@ I was hooked on electronics at a very young age, and one of things that always a
 ![Relay](http://www.electronics-tutorials.ws/io/io23.gif)
 
 ## Sensing Magnetic Fields
-+ There are a number of different ways to sense and measure magnetic fields, the most simple being a coil of wire
++ There are a number of different ways to sense and measure magnetic fields, the most simple being a coil of wire. these are refered to as [Hall Sensors](https://en.wikipedia.org/wiki/Hall_effect_sensor)
 
 ![Hall Sensor](https://upload.wikimedia.org/wikipedia/commons/0/06/RAZC-GENARRv1.jpg)
 
 ## [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/AC-Circuits)
+
+![EarthsField](https://en.wikipedia.org/wiki/Earth%27s_magnetic_field#/media/File:Geodynamo_Between_Reversals.gif)
 
 ==================================================
 ## Further (Links)
