@@ -17,7 +17,7 @@
 
 Above you can see several of the different types of "fixed-value" resistors, and they all use the same basic "fixed-value" [schematic symbol](https://en.wikipedia.org/wiki/Schematic). So how do we tell them apart? By their manufacturers part number, which will be unique to each component type and value at each manufacturer.
 
-The unit of measurement of [electrical resistance](https://en.wikipedia.org/wiki/Electrical_resistance_and_conductance) is called the ["Ohm"](https://en.wikipedia.org/wiki/Ohm) (and yes, you can chant it, "Ohhhmmm! Ohhhmmm!")
+The unit of measurement of [electrical resistance](https://en.wikipedia.org/wiki/Electrical_resistance_and_conductance) is called the ["Ohm"](https://en.wikipedia.org/wiki/Ohm)
 and in one of my favorite little jokes in electronics, the inverse of [electrical resistance](https://en.wikipedia.org/wiki/Electrical_resistance_and_conductance) is [conductance](https://en.wikipedia.org/wiki/Electrical_resistance_and_conductance), where [conductance](https://en.wikipedia.org/wiki/Electrical_resistance_and_conductance) is the measurement of how well something passes electricity though it. The unit of measurement of [conductance](https://en.wikipedia.org/wiki/Electrical_resistance_and_conductance) is known as the ["Mho"](https://en.wikipedia.org/wiki/Siemens_(unit)#Mho) (Yo! it's pronounced "Mo!"), which is ["Ohm"](https://en.wikipedia.org/wiki/Ohm) spelled backwards. Who says engineers don't have a sense of humor...
 
 ## [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Ohms-Law)
