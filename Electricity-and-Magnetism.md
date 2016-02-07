@@ -10,6 +10,9 @@ I was hooked on electronics at a very young age, and one of things that always a
 ![MagDirection](https://upload.wikimedia.org/wikipedia/commons/9/91/Electromagnetism.svg)
 
 + It works the other way also, if a conductor (i.e. a wire) is passed through a magnetic field, then a current is induced to flow in that conductor. That's how your wireless phone charging pad works.
+
+![WirelessCharger](http://29gehj45utv0sltp8ix9e91q.wpengine.netdna-cdn.com/wp-content/uploads/2013/08/how-wireless-charging-works-resonant.jpg)
+
 + Making a coil of wire around an [Iron](https://en.wikipedia.org/wiki/Ferrous) core and passing a current through it creates an [Electromagnet](https://en.wikipedia.org/wiki/Electromagnet). These can be extremely powerful, large enough to lift tons of metal, even whole cars and trucks.
 + 
 ## [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/AC-Circuits)
