@@ -41,3 +41,5 @@ Again, many people find this easier to remember when visualized as a wheel of tr
 + [Ohms Law - Calculator](http://hyperphysics.phy-astr.gsu.edu/hbase/electric/ohmlaw.html#c1)
 + [Watts Law - Calculator](http://www.rapidtables.com/calc/electric/watt-volt-amp-calculator.htm)  
 + [Sparkfun Ohm's Law Tutorial](https://learn.sparkfun.com/tutorials/voltage-current-resistance-and-ohms-law)
++ [Sparkfun Starter Tutorials](https://learn.sparkfun.com/tutorials/where-do-i-start#starter-tutorials)
++ [Adafruit Learning System](http://www.ladyada.net/learn/arduino/)
