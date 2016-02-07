@@ -5,7 +5,7 @@ No, not that [AC~DC](https://en.wikipedia.org/wiki/AC/DC), I'm talking about [Al
 
 + In our examples up to now, we have only considered [Direct Current](https://en.wikipedia.org/wiki/Direct_current). which is current moving in only one direction along the wire, from positive to negative, just like a battery. However, the current can also reverse direction along a wire, and then we call it [Alternating Current](https://en.wikipedia.org/wiki/Alternating_current). 
 
-+ For example, in the U.S.A., the [Alternating Current](https://en.wikipedia.org/wiki/Alternating_current) that we get from our wall sockets reverses direction with a frequency of  sixty (60) times every second, all day long. We refer to that as 60 [Hertz](https://en.wikipedia.org/wiki/Hertz) [Alternating Current](https://en.wikipedia.org/wiki/Alternating_current)
++ For example, in the U.S.A., the [Alternating Current](https://en.wikipedia.org/wiki/Alternating_current) that we get from our wall sockets reverses direction with a frequency of  sixty (60) times every second, all day long. We refer to that as [60 Hertz](https://en.wikipedia.org/wiki/Hertz) [Alternating Current](https://en.wikipedia.org/wiki/Alternating_current)
 
 + We refer to current that reverses polarity with a regular [periodicity](https://en.wikipedia.org/wiki/Periodic_function) as [Alternating Current](https://en.wikipedia.org/wiki/Alternating_current), if it is not regular, we refer to it as Pulsating, or just variable current.
 
