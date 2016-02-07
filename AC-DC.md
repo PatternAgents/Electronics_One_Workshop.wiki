@@ -10,7 +10,7 @@ No, not that [AC~DC](https://en.wikipedia.org/wiki/AC/DC), I'm talking about [Al
 + We refer to current that reverses polarity with a regular [periodicity](https://en.wikipedia.org/wiki/Periodic_function) as [Alternating Current](https://en.wikipedia.org/wiki/Alternating_current), if it is not regular, we refer to it as Pulsating, or just variable current.
 
 ## Types of Current Flow
-+ When looking at a [Waveform](https://en.wikipedia.org/wiki/Waveform) plot, like the one below, you will see the magitude (either Voltage or Current) on the [Y-Axis](https://en.wikipedia.org/wiki/Cartesian_coordinate_system) and the passage of [Time](https://en.wikipedia.org/wiki/Time) on the [X-Axis](https://en.wikipedia.org/wiki/Cartesian_coordinate_system)
++ When looking at a [Waveform](https://en.wikipedia.org/wiki/Waveform) plot, like the one below, you will see the magitude (either Current or Voltage) on the [Y-Axis](https://en.wikipedia.org/wiki/Cartesian_coordinate_system) and the passage of [Time](https://en.wikipedia.org/wiki/Time) on the [X-Axis](https://en.wikipedia.org/wiki/Cartesian_coordinate_system)
 
 ![ACurrentAffair](https://upload.wikimedia.org/wikipedia/commons/3/38/Types_of_current.svg)
 
