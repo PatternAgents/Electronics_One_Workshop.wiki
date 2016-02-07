@@ -3,11 +3,11 @@
 
 No, not that [AC~DC](https://en.wikipedia.org/wiki/AC/DC), I'm talking about [Alternating Current](https://en.wikipedia.org/wiki/Alternating_current) and [Direct Current](https://en.wikipedia.org/wiki/Direct_current).
 
-+ In our examples up to now, we have only considered the current moving in one direction along the wire, from positive to negative, just like a battery. However, the current can also reverse direction along a wire, and then we call it [Alternating Current](https://en.wikipedia.org/wiki/Alternating_current). 
++ In our examples up to now, we have only considered [Direct Current](https://en.wikipedia.org/wiki/Direct_current). which is current moving in only one direction along the wire, from positive to negative, just like a battery. However, the current can also reverse direction along a wire, and then we call it [Alternating Current](https://en.wikipedia.org/wiki/Alternating_current). 
 
 + For example, in the U.S., the [Alternating Current](https://en.wikipedia.org/wiki/Alternating_current) that we get from our wall sockets reverses directions sixty (60) times every second, all day long. We refer to that as 60 [Hertz](https://en.wikipedia.org/wiki/Hertz) [Alternating Current](https://en.wikipedia.org/wiki/Alternating_current)
 
-![CurrentAffairs](https://en.wikipedia.org/wiki/Direct_current#/media/File:Types_of_current.svg)
+![ACurrentAffair](https://upload.wikimedia.org/wikipedia/commons/3/38/Types_of_current.svg)
 
 
 [Next]()
