@@ -1,0 +1,1 @@
+![EnergyMatters](http://www.indiana.edu/~geol105b/images/gaia_chapter_7/closys.gif)
