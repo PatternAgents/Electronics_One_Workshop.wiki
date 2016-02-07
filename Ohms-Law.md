@@ -30,7 +30,7 @@ Again, many people find this easier to remember when visualized as a wheel of tr
 
 + So, when you turn on both at the same time, you are demanding 23 Amperes of current from a plug that can only provide 15 Amperes of current; then circuit breaker trips to prevent the wires from getting too hot and possibly melting or causing damage to your home wiring. So, either use them one at a time, or move them to different circuits.
 
-[Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/AC-DC)
+## [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/AC-DC)
 
 -----------------------------------------------------
 ## Further (Links) ##
