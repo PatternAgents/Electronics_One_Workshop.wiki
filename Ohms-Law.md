@@ -11,8 +11,10 @@ We're not going to get too heavy into the math here, but a basic understanding o
 
 + So, One (1) Ampere of Current flows when One (1) Volt of electric potential is applied across a resistance of One (1) Ohm
 + Many people find this easier to remember when visualized as a triangle:
-## 1 Ampere = 1 Volt / 1 Ohm
+
 ![ohms-law](https://s-media-cache-ak0.pinimg.com/736x/99/6d/21/996d21cc8f1823411b3d91d00f9782b2.jpg)
+
+## 1 Ampere = 1 Volt / 1 Ohm
 
 Power (measured in Watts) is also a simple relationship between current and voltage
 
