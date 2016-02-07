@@ -2,4 +2,4 @@
 
 + So far, we have only talked about a single circuit component, the [Resistor {R}](https://en.wikipedia.org/wiki/Resistor). Well, what about [wire](https://en.wikipedia.org/wiki/Wire) you ask? Isn't that a component? Sure it is, and when it gets long enough it begins to add [resistance](https://en.wikipedia.org/wiki/Electrical_resistance_and_conductance) as well. But in general, we'll consider our [wire](https://en.wikipedia.org/wiki/Wire) to be "perfect" in order to simplify our circuit analysis.
 
-+ But there are other physical factors to be considered as well, namely [Capacitors](https://en.wikipedia.org/wiki/Capacitor) and [Inductors](https://en.wikipedia.org/wiki/Inductor).
++ But there are other physical factors to be considered as well, namely [Capacitance](https://en.wikipedia.org/wiki/Capacitor) and [Inductance](https://en.wikipedia.org/wiki/Inductor).
