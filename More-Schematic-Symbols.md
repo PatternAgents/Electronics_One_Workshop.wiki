@@ -4,4 +4,4 @@ So let's get familiar a few more schematic symbols for various uses.
 ## [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/AC-Circuits)
 ===============================
 ## Further (Links)
-+ [Sparkfun Schematics](https://learn.sparkfun.com/tutorials/how-to-read-a-schematic)
++ [Sparkfun - How to Read a Schematic](https://learn.sparkfun.com/tutorials/how-to-read-a-schematic)
