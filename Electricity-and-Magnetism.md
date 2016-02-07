@@ -14,7 +14,9 @@ I was hooked on electronics at a very young age, and one of things that always a
 ![WirelessCharger](http://29gehj45utv0sltp8ix9e91q.wpengine.netdna-cdn.com/wp-content/uploads/2013/08/how-wireless-charging-works-resonant.jpg)
 
 + Making a coil of wire around an [Iron](https://en.wikipedia.org/wiki/Ferrous) core and passing a current through it creates an [Electromagnet](https://en.wikipedia.org/wiki/Electromagnet). These can be extremely powerful, large enough to lift tons of metal, even whole cars and trucks.
-+ 
+
+![Electromagnet](http://www.ceeindustrial.com/public/data/companyProduct1212755592.jpg)
+
 ## [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/AC-Circuits)
 
 ==================================================
