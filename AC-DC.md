@@ -13,7 +13,7 @@ No, not that [AC~DC](https://en.wikipedia.org/wiki/AC/DC), I'm talking about [Al
 ![ACurrentAffair](https://upload.wikimedia.org/wikipedia/commons/3/38/Types_of_current.svg)
 
 
-[Next]()
+## [Next]()
 
 --------------------------------------------------------
 ## Further (Links) ##
