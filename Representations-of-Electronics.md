@@ -11,7 +11,7 @@
 
 ![Schematic Route Map](https://upload.wikimedia.org/wikipedia/commons/d/db/2013_unofficial_MBTA_subway_map_by_Michael_Kvrivishvili.png)
 
-+ We can read a schematic diagram like a Route map, as the electrons must follow the wires, just like the Bus must follow the Route map. Of course, you've likely seen electrons go "off-roading" - anytime you see a electric spark. But they usually keep to the road/wires in most situations.
++ We can read a schematic diagram just like our Bus Route map, as the electrons must follow the wires, just like the Bus must follow the Route map. Of course, you've likely seen electrons go "off-roading" - anytime you see a electric spark. But they usually keep to the Route map (wires) in most situations.
 
 ## [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Basic-Schematic-Symbols)
 
