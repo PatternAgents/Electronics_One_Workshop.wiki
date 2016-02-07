@@ -1,6 +1,6 @@
 I was hooked on electronics at a very young age, and one of things that always amazed me was the relationship between [Electricity and Magnetism](https://en.wikipedia.org/wiki/Electromagnetism). It's as close to magic as electronics gets, and is the fun behind any amusement ride that you have ever been on.
 
-+ The basic idea here, is that when current (i.e. electrons) flow though a conductor (i.e. wire) they generate a [magnetic field](https://en.wikipedia.org/wiki/Magnetic_field), and the more current that flows though the conductor, the larger the [magnetic field](https://en.wikipedia.org/wiki/Magnetic_field) generated.
++ The basic idea here, is that when [current{I}](https://en.wikipedia.org/wiki/Direct_current) (i.e. electrons) flow though a [conductor](https://en.wikipedia.org/wiki/Electrical_conductor) (i.e. wire) they generate a [magnetic field](https://en.wikipedia.org/wiki/Magnetic_field), and the more [current{I}](https://en.wikipedia.org/wiki/Direct_current) that flows though the [conductor](https://en.wikipedia.org/wiki/Electrical_conductor), the larger the [magnetic field](https://en.wikipedia.org/wiki/Magnetic_field) generated.
 
 ![MagField](https://upload.wikimedia.org/wikipedia/commons/0/0d/VFPt_Solenoid_correct2.svg)
 
