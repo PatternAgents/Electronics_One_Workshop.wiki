@@ -1,1 +1,1 @@
-+ Circuits can have differently when 
++ Circuits can behave differently when 
