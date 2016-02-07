@@ -10,8 +10,8 @@
 
 # P Type Semiconductors
 
-# That's Dope
-
+# That's Dope  
+## Doped Semiconductors
 
 ## [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Basic-Electronics-Concepts)
 
