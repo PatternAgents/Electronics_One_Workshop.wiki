@@ -30,7 +30,7 @@ No, not that [AC~DC](https://en.wikipedia.org/wiki/AC/DC), I'm talking about [Al
 
   ![DutyCycle](https://upload.wikimedia.org/wikipedia/commons/0/02/PWM_duty_cycle_with_label.gif)
 
-+ In the [War of Currents](https://en.wikipedia.org/wiki/War_of_Currents) Thomas Edison and Nikola Tesla (and their proxies - Westighouse and General Electric) waged commercial war to see if America would have DC (Edison) or AC (Tesla) in every home. As you likely know, AC won the war, as DC is more lossy to distribute over long distances. Tesla was an amazing engineer, as he would hold complex designs and simulatins in his head before ever putting them down on paper.
++ In the [War of Currents](https://en.wikipedia.org/wiki/War_of_Currents) Thomas Edison and Nikola Tesla (and their proxies - Westighouse and General Electric) waged commercial war to see if America would have DC (Edison) or AC (Tesla) electricity wired to every home. As you likely know, AC won the war, as DC is more lossy to distribute over long distances. Tesla was an amazing engineer, as he would hold complex designs and simulations in his head before ever putting them down on paper.
 
 ![CurrentWars](http://s3.amazonaws.com/ksr/projects/204257/photo-full.jpg)
 
