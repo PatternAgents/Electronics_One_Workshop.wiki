@@ -39,6 +39,8 @@ No, not that [AC~DC](https://en.wikipedia.org/wiki/AC/DC), I'm talking about [Al
 --------------------------------------------------------
 ## Further (Links) ##
 + [Sparkfun AC-DC](https://learn.sparkfun.com/tutorials/alternating-current-ac-vs-direct-current-dc)
++ [Sparkfun Starter Tutorials](https://learn.sparkfun.com/tutorials/where-do-i-start#starter-tutorials)
++ [Adafruit Learning System](http://www.ladyada.net/learn/arduino/)
 + [All About Circuits](http://www.allaboutcircuits.com/textbook/direct-current/chpt-1/electric-circuits/)  
 + [Basic Concepts - MIT](https://www.youtube.com/watch?v=AfQxyVuLeCs)  
 + [Basic Concepts - NYU](http://engineering.nyu.edu/gk12/amps-cbri/pdf/Basic%20Electronics.pdf)  
