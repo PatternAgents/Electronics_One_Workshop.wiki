@@ -7,14 +7,14 @@ The [<a name="Atom">Atom</a>](https://en.wikipedia.org/wiki/Atom) is composed (p
 The concept of energy shells in the atom is important to understanding how different elements behave.
 Electrons orbit around the nucleus in "shells" or layers that correspond to different energy levels.
 
-![Shells](http://www.medbio.info/Horn/Body%20Energy/body_e6.jpg)
+![EnergyShells](http://images.slideplayer.com/17/5286383/slides/slide_5.jpg)
 
 # Photons and Phonons
 
 A discrete quantity of heat energy is called a [Phonon](https://en.wikipedia.org/wiki/Phonon), and a discrete quantity of light energy is called a [Photon](https://en.wikipedia.org/wiki/Photon). Whenever a [Phonon](https://en.wikipedia.org/wiki/Phonon) or [Phonon](https://en.wikipedia.org/wiki/Phonon) is absorbed by an Atom, then one of more electrons can move to an outer shell, and whenever an electron drops from an outer shell to an inner shell it can release a [Phonon](https://en.wikipedia.org/wiki/Phonon) or [Phonon](https://en.wikipedia.org/wiki/Phonon).
 
-![EnergyShells](http://images.slideplayer.com/17/5286383/slides/slide_5.jpg)
 
+![Shells](http://www.medbio.info/Horn/Body%20Energy/body_e6.jpg)
 When Electrons move between shells they absorb or release energy
 
 # Valence
