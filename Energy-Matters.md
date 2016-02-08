@@ -11,6 +11,8 @@ Electrons orbit around the nucleus in "shells" or layers that correspond to diff
 
 ![EnergyShells](http://images.slideplayer.com/17/5286383/slides/slide_5.jpg)
 
++ When Electrons move between shells they absorb or release energy
+
 ![Shells](http://www.medbio.info/Horn/Body%20Energy/body_e6.jpg)
 
 # Photons and Phonons
