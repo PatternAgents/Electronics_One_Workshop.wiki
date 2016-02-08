@@ -9,7 +9,7 @@ Electrons orbit around the nucleus in "shells" or layers that correspond to diff
 
 ![EnergyShells](http://images.slideplayer.com/17/5286383/slides/slide_5.jpg)
 
-# Photons and Phonons
+# <a name="Photons-and-Phonons">Photons and Phonons</a>
 
 A discrete quantity of heat energy is called a [Phonon](https://en.wikipedia.org/wiki/Phonon), and a discrete quantity of light energy is called a [Photon](https://en.wikipedia.org/wiki/Photon). Whenever a [Phonon](https://en.wikipedia.org/wiki/Phonon) or [Phonon](https://en.wikipedia.org/wiki/Phonon) is absorbed by an Atom, then one of more electrons can move to an outer shell, and whenever an electron drops from an outer shell to an inner shell it can release a [Phonon](https://en.wikipedia.org/wiki/Phonon) or [Phonon](https://en.wikipedia.org/wiki/Phonon).
 
@@ -20,8 +20,11 @@ When Electrons move between shells they absorb or release energy
 
 # Valence
 
-The 
+The outermost shell is called the [Valence](https://en.wikipedia.org/wiki/Valence_(chemistry)) Shell, and the number of electrons in the outer shell less than the permitted number is erfered to as the [Valence](https://en.wikipedia.org/wiki/Valence_(chemistry)) of the atom.
+
 # Periodic Table
+
+Elements in the [Periodic Table](https://en.wikipedia.org/wiki/Periodic_table) are organized in groups according to their [Valence](https://en.wikipedia.org/wiki/Valence_(chemistry)), that is to say, group four (IV) Elements have four(4) [Valence](https://en.wikipedia.org/wiki/Valence_(chemistry)) electrons.
 
 # Ionization
 
