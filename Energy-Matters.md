@@ -4,7 +4,7 @@ The [<a name="Atom">Atom</a>](https://en.wikipedia.org/wiki/Atom) is composed (p
 
 # Energy Shells
 
-The concept of energy levels in the atom is important to understanding how different elements behave.
+The concept of energy shells in the atom is important to understanding how different elements behave.
 Electrons orbit around the nucleus in "shells" or layers that correspond to different energy levels.
 
 ![Shells](http://www.medbio.info/Horn/Body%20Energy/body_e6.jpg)
