@@ -7,7 +7,7 @@ The [Atom](https://en.wikipedia.org/wiki/Atom) is composed (primarily) of Electr
 # Energy Shells
 
 The concept of energy levels in the atom is important to understanding how different element behave.
-Electronics orbit around the nucleus in "shells" or layers that correspond to different energy levels.
+Electrons orbit around the nucleus in "shells" or layers that correspond to different energy levels.
 
 ![EnergyShells](http://images.slideplayer.com/17/5286383/slides/slide_5.jpg)
 
