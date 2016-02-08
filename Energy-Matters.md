@@ -2,7 +2,7 @@ The [<a name="Atom">Atom</a>](https://en.wikipedia.org/wiki/Atom) is composed (p
 
 ![TheAtom](http://www.atomicarchive.com/Physics/Images/structure.jpg)
 
-# Energy Shells
+# <a name="Energy-Shells">Energy Shells</a>
 
 The concept of energy shells in the atom is important to understanding how different elements behave.
 Electrons orbit around the nucleus in "shells" or layers that correspond to different energy levels.
@@ -15,10 +15,12 @@ A discrete quantity of heat energy is called a [Phonon](https://en.wikipedia.org
 
 
 ![Shells](http://www.medbio.info/Horn/Body%20Energy/body_e6.jpg)
+
 When Electrons move between shells they absorb or release energy
 
 # Valence
 
+The 
 # Periodic Table
 
 # Ionization
