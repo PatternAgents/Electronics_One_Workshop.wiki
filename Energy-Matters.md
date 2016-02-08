@@ -11,7 +11,7 @@ Electrons orbit around the nucleus in "shells" or layers that correspond to diff
 
 # <a name="Photons-and-Phonons">Photons and Phonons</a>
 
-A discrete quantity of heat energy is called a [Phonon](https://en.wikipedia.org/wiki/Phonon), and a discrete quantity of light energy is called a [Photon](https://en.wikipedia.org/wiki/Photon). Whenever a [Phonon](https://en.wikipedia.org/wiki/Phonon) or [Phonon](https://en.wikipedia.org/wiki/Phonon) is absorbed by an Atom, then one of more electrons can move to an outer shell, and whenever an electron drops from an outer shell to an inner shell it can release a [Phonon](https://en.wikipedia.org/wiki/Phonon) or [Phonon](https://en.wikipedia.org/wiki/Phonon).
+A discrete quantity of heat energy is called a [Phonon](https://en.wikipedia.org/wiki/Phonon), and a discrete quantity of light energy is called a [Photon](https://en.wikipedia.org/wiki/Photon). Whenever a [Phonon](https://en.wikipedia.org/wiki/Phonon) or [Photon](https://en.wikipedia.org/wiki/Photon) is absorbed by an Atom, then one of more electrons can move to an outer shell, and whenever an electron drops from an outer shell to an inner shell it can release a [Phonon](https://en.wikipedia.org/wiki/Phonon) or [Photon](https://en.wikipedia.org/wiki/Photon).
 
 
 ![Shells](http://www.medbio.info/Horn/Body%20Energy/body_e6.jpg)
