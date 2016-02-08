@@ -1,4 +1,4 @@
-# ## <a name="The-Atom">The Atom</a>
+# <a name="The-Atom">The Atom</a>
 
 The [Atom](https://en.wikipedia.org/wiki/Atom) is composed (primarily) of Electrons, Neutrons, and Protons
 
