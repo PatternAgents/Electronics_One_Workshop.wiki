@@ -1,11 +1,15 @@
-![EnergyMatters](http://www.indiana.edu/~geol105b/images/gaia_chapter_7/closys.gif)
+# ## <a name="The-Atom">The Atom</a>
 
-# The Atom
+The [Atom](https://en.wikipedia.org/wiki/Atom) is composed (primarily) of Electron, Neutron, and Protons
+
 ![TheAtom](http://www.atomicarchive.com/Physics/Images/structure.jpg)
 
-https://en.wikipedia.org/wiki/Atom
-
 # Energy Shells
+
+The concept of energy levels in the atom is important to understanding how different element behave.
+Electronics orbit around the nucleus in "shells" or layers that correspond to different energy levels.
+
+![Shells](http://www.medbio.info/Horn/Body%20Energy/body_e6.jpg)
 
 # Photons and Phonons
 
@@ -23,6 +27,8 @@ https://en.wikipedia.org/wiki/Atom
 
 
 ## [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Sources-of-Electricity)
+
+![EnergyMatters](http://www.indiana.edu/~geol105b/images/gaia_chapter_7/closys.gif)
 
 ==================================
 ## Further (Links)
