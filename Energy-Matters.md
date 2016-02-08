@@ -21,7 +21,7 @@ When Electrons move between shells they absorb or release energy
 
 # Valence
 
-The outermost shell is called the [Valence](https://en.wikipedia.org/wiki/Valence_(chemistry)) Shell, and the number of electrons in the outer shell less than the permitted number is erfered to as the [Valence](https://en.wikipedia.org/wiki/Valence_(chemistry)) of the atom.
+The outermost shell is called the [Valence](https://en.wikipedia.org/wiki/Valence_(chemistry)) Shell, and the number of electrons in the outer shell less than the permitted number is referred to as the [Valence](https://en.wikipedia.org/wiki/Valence_(chemistry)) of the atom.
 
 # Periodic Table
 
