@@ -1,4 +1,4 @@
-+ The [<a name="Atom">Atom</a>](https://en.wikipedia.org/wiki/Atom) is composed (primarily) of Electrons, Neutrons, and Protons
+The [<a name="Atom">Atom</a>](https://en.wikipedia.org/wiki/Atom) is composed (primarily) of Electrons, Neutrons, and Protons
 
 ![TheAtom](http://www.atomicarchive.com/Physics/Images/structure.jpg)
 
