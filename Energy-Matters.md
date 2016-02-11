@@ -1,6 +1,6 @@
-The basic building block of all matter is the[<a name="Atom">Atom</a>](https://en.wikipedia.org/wiki/Atom), which is composed (primarily) of Electrons, Neutrons, and Protons
+The basic building block of all matter is the [<a name="Atom">Atom</a>](https://en.wikipedia.org/wiki/Atom), which is composed (primarily) of Electrons, Neutrons, and Protons.
 
-![TheAtom](http://www.atomicarchive.com/Physics/Images/structure.jpg)
+[![TheAtom](http://www.atomicarchive.com/Physics/Images/structure.jpg)](https://en.wikipedia.org/wiki/Atom)
 
 We won't get into the whole [duality of matter and energy](http://einstein.byu.edu/~masong/HTMstuff/textbookpdf/C16.pdf) as it isn't central to understanding the basics of electronics, and electron movement. But it becomes important later in study of light energy and optics.
 
