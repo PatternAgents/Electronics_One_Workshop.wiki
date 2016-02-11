@@ -1,6 +1,8 @@
-The [<a name="Atom">Atom</a>](https://en.wikipedia.org/wiki/Atom) is composed (primarily) of Electrons, Neutrons, and Protons
+The basic building block of all matter is the[<a name="Atom">Atom</a>](https://en.wikipedia.org/wiki/Atom), which is composed (primarily) of Electrons, Neutrons, and Protons
 
 ![TheAtom](http://www.atomicarchive.com/Physics/Images/structure.jpg)
+
+We won't get into the whole [duality of matter and energy](http://einstein.byu.edu/~masong/HTMstuff/textbookpdf/C16.pdf) as it isn't central to understanding the basics of electronics, and electron movement. But it becomes important later in study of light energy and optics.
 
 # <a name="Energy-Shells">Energy Shells</a>
 
@@ -19,7 +21,7 @@ an electron can move to an outer shell, and whenever an electron drops from an o
 
 When Electrons move between shells they absorb or release energy
 
-# Valence
+# <a name="Valence" href="https://en.wikipedia.org/wiki/Valence_(chemistry)">Valence</a>
 
 The outermost shell is called the [Valence](https://en.wikipedia.org/wiki/Valence_(chemistry)) Shell, and the number of electrons in the outer shell less than the permitted number is referred to as the [Valence](https://en.wikipedia.org/wiki/Valence_(chemistry)) of the atom.
 
@@ -29,8 +31,8 @@ Elements in the [Periodic Table](https://en.wikipedia.org/wiki/Periodic_table) a
 
 ![PeriodicTable](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Discovery_of_chemical_elements.svg/500px-Discovery_of_chemical_elements.svg.png)
 
-# Ionization
-
+# [Ionization](https://en.wikipedia.org/wiki/Ionization)
+When the number of electrons(-) and protons(+) are the same, they cancel out, and the overall charge of the atom is neutral (zero). However, if electrons(-) are driven off (by the addition of energy), then the protons(+) outnumber the electrons(-), and the atom is considered to be a positive Ion. When an atom accepts extra electrons(-) 
 # Covalent Bonding
 
 # The Law of Charges
