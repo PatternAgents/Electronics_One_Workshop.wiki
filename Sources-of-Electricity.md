@@ -29,20 +29,26 @@ There are many different chemical reactions possible that will generate electric
 
 A fuel cell is a device that converts the chemical energy from a fuel into electricity through a chemical reaction of positively charged hydrogen ions with oxygen or another oxidizing agent.[1] Fuel cells are different from batteries in that they require a continuous source of fuel and oxygen or air to sustain the chemical reaction, whereas in a battery the chemicals present in the battery react with each other to generate an electromotive force (emf). Fuel cells can produce electricity continuously for as long as these inputs are supplied. Early on, fuel cells were only used by NASA, and other high-end missions, however now they are becoming [commercially available](http://www.doosanfuelcell.com/en/main.do).
 
-#  <a name="Thermal Action" href="https://en.wikipedia.org/wiki/Thermal_power_station"></a>Thermal Action  
+#  <a name="Thermal Action" href="https://en.wikipedia.org/wiki/Thermal_power_station">Thermal Action</a>  
 
 [Thermal action](https://en.wikipedia.org/wiki/Thermal_power_station) can also be used to generate electricity,
 typically through the use of a [steam turbine](https://en.wikipedia.org/wiki/Steam_turbine). The [BioLite](http://www.biolitestove.com/products/biolite-campstove) series is an excellent example of what can be done on a small scale for thermal electricity generation.
 
 ![BioLite](http://cdn.shopify.com/s/files/1/0666/9741/products/CampStove_1_5c9df380-f957-4ae9-bd55-059fc974f6d1_large.jpeg)
   
-#  <a name="Mechanical Action" href="">Mechanical Action</a>  
-##  <a name="Crystals" href="">Crystals</a>  
-##  <a name="Piezoelectric" href="Piezoelectric"></a>  
-  
-#  <a name="Solar Power" href="">Solar Power</a>  
+#  <a name="Mechanical Action" href="https://www.howtosmile.org/resource/smile-000-000-002-823">Mechanical Action</a>
 
-#  <a name="" href=""></a>
+Anything that has physical motion can be harnessed to provide electricity in number of ways, using magnets and electrical wires, or by creating pressure on certain materials, such as crystals.
+ 
+##  <a name="Piezoelectric" href="https://en.wikipedia.org/wiki/Energy_harvesting#Piezoelectric">Piezoelectric</a>  
+
+The piezoelectric effect converts mechanical strain into electric current or voltage. This strain can come from many different sources. Human motion, low-frequency seismic vibrations, and acoustic noise are everyday examples. Except in rare instances the piezoelectric effect operates in AC requiring time-varying inputs at mechanical resonance to be efficient.
+
+Most piezoelectric electricity sources produce power on the order of milliwatts, too small for system application, but enough for hand-held devices such as some commercially available self-winding wristwatches. 
+
+#  <a name="Solar Power" href="https://en.wikipedia.org/wiki/Solar_power">Solar Power</a>  
+
+Solar power is the conversion of sunlight into electricity, either directly using [photovoltaic(https://en.wikipedia.org/wiki/Photovoltaics), or indirectly using [concentrated solar power](https://en.wikipedia.org/wiki/Concentrated_solar_power) (CSP). [Concentrated solar power](https://en.wikipedia.org/wiki/Concentrated_solar_power) systems use lenses or mirrors and tracking systems to focus a large area of sunlight into a small beam. Photovoltaics convert light into an electric current using the photovoltaic effect.
 
 ## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Conductors)
 
