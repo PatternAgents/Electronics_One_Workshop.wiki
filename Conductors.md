@@ -1,4 +1,6 @@
-# Energy Diagrams
+# [Energy Band Diagrams](https://en.wikipedia.org/wiki/Electronic_band_structure)
+
+![EnergyD](https://upload.wikimedia.org/wikipedia/commons/8/81/Metals_and_insulators%2C_quantum_difference_from_band_structure.ogv)
 
 # Conductors
 
