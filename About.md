@@ -11,7 +11,7 @@ And by that I mean, you can jump off and go follow some of the links to other ma
 
 If you'd like to drive for while, just submit a pull request...
 
-## [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Basic-Electronics-Introduction)
+## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Basic-Electronics-Introduction)
 
 ======================================
 [![Further](https://upload.wikimedia.org/wikipedia/commons/d/db/Further_%28original_bus%29.jpg)](https://en.wikipedia.org/wiki/Further_(bus))
