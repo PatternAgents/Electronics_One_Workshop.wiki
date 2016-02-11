@@ -12,7 +12,7 @@ Electrons orbit around the nucleus in "shells" or layers that correspond to diff
 
 ![EnergyShells](http://images.slideplayer.com/17/5286383/slides/slide_5.jpg)
 
-# <a name="Photons-and-Phonons">Photons and Phonons</a>
+# <a name="Photons-and-Phonons" href="https://en.wikipedia.org/wiki/Phonon">Photons and Phonons</a>
 
 A discrete quantity of heat energy is called a [Phonon](https://en.wikipedia.org/wiki/Phonon), and a discrete quantity of light energy is called a [Photon](https://en.wikipedia.org/wiki/Photon). Whenever a [Phonon](https://en.wikipedia.org/wiki/Phonon) or [Photon](https://en.wikipedia.org/wiki/Photon) is absorbed by an Atom, 
 an electron can move to an outer shell, and whenever an electron drops from an outer shell to an inner shell it can release a [Phonon](https://en.wikipedia.org/wiki/Phonon) or [Photon](https://en.wikipedia.org/wiki/Photon).
@@ -26,7 +26,7 @@ When Electrons move between shells they absorb or release energy
 
 The outermost shell is called the [Valence](https://en.wikipedia.org/wiki/Valence_(chemistry)) Shell, and the number of electrons in the outer shell less than the permitted number is referred to as the [Valence](https://en.wikipedia.org/wiki/Valence_(chemistry)) of the atom.
 
-# Periodic Table
+# <a name="Periodic Table" href="https://en.wikipedia.org/wiki/Periodic_table">Periodic Table</a>
 
 Elements in the [Periodic Table](https://en.wikipedia.org/wiki/Periodic_table) are organized in groups according to their [Valence](https://en.wikipedia.org/wiki/Valence_(chemistry)), that is to say, group four (IV) Elements have four(4) [Valence](https://en.wikipedia.org/wiki/Valence_(chemistry)) electrons. You will see that good conductors, like copper, silver, and gold are in the same [Valence](https://en.wikipedia.org/wiki/Valence_(chemistry)) group.
 
@@ -34,14 +34,27 @@ Elements in the [Periodic Table](https://en.wikipedia.org/wiki/Periodic_table) a
 
 # [Ionization](https://en.wikipedia.org/wiki/Ionization)
 When the number of electrons(-) and protons(+) are the same, they cancel out, and the overall charge of the atom is neutral (zero). However, if electrons(-) are driven off (by the addition of energy), then the protons(+) outnumber the electrons(-), and the atom is considered to be a positive Ion. When an atom accepts extra electrons(-) 
-# Covalent Bonding
 
-# The Law of Charges
+# [The Law of Charges](https://en.wikipedia.org/wiki/Coulomb%27s_law)
 
-# Counting Charge (Coulombs)
+So once materials are either positively or negatively [Ionized](https://en.wikipedia.org/wiki/Ionization),
+their [Electrostatic Fields](https://en.wikipedia.org/wiki/Electric_field#Electrostatic_fields) interact with each other.
 
+So, you likely remember these from school:
+1) Like Charges repel each other
+2) Unlike Charges attract each other (opposites attract)
 
-## [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Sources-of-Electricity)
+You'll understand this a bit better after we discuss [Electricity and Magnetism]() later on.
+
+# [Counting Charge](https://en.wikipedia.org/wiki/Coulomb%27s_law)
+
+The amount of charge transferred between individual atoms is too small to work with, so we use a unit of measure known as the [Coulomb](https://en.wikipedia.org/wiki/Coulomb%27s_law), which is 6.24 x 10(18th) electrons, by the way. If you hear of someone [Energy Harvesting](https://en.wikipedia.org/wiki/Energy_harvesting) very small amounts of energy (i.e. from vibration, walking, etc.) they might refer to [Coulomb Counting](https://en.wikipedia.org/wiki/Coulomb%27s_law) such small amounts of energy. 
+
+# [Covalent Bonding](https://en.wikipedia.org/wiki/Covalent_bond)
+
+A [Covalent Bond](https://en.wikipedia.org/wiki/Covalent_bond) is a chemical bond that involves the sharing of electron pairs between atoms. For many molecules, the sharing of electrons allows each atom to attain the equivalent of a full outer shell, corresponding to a stable electronic configuration. The reason this is important to electronics, is that it relates to the structure formed by the atoms that are [Covalently Bonded](https://en.wikipedia.org/wiki/Covalent_bond) together. This is the reason that many materials for electronics are internally shaped in the form of a [Crystal Lattice Structure](https://en.wikipedia.org/wiki/Crystal_structure). This will become important later on, as we talk about how semiconductors and chips are made.
+
+## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Sources-of-Electricity)
 
 ![EnergyMatters](http://www.indiana.edu/~geol105b/images/gaia_chapter_7/closys.gif)
 
