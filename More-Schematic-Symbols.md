@@ -5,6 +5,14 @@ Earlier we covered a few very basic schematic symbols for several resistor types
 
 ![BatterySymbol](https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Battery_symbol2.svg/110px-Battery_symbol2.svg.png)
 
+Now, when you wire a couple of batteries together, you have the option of connecting them in Series (i.e. end to end), as shown below:
+
+![Series](http://sub.allaboutcircuits.com/images/00273.png)
+
+Or they can be wired in Parallelm, as shown below.
+
+![Parallel](http://sub.allaboutcircuits.com/images/00274.png)
+
 ## [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Passive-Circuits)
 ===============================
 ## Further (Links)
