@@ -9,6 +9,6 @@ and add their questions and answers to the discussion here.
 
 Just use the Sidebar (on the right) to navigate the Wiki, or the "Next" link at the bottom of each page.
 
-## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Basic-Electronics-Introduction)
+## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/About)
 
 ![IoT](https://upload.wikimedia.org/wikipedia/commons/0/01/Internet_of_things_signed_by_the_author.jpg)
