@@ -33,7 +33,7 @@ Elements in the [Periodic Table](https://en.wikipedia.org/wiki/Periodic_table) a
 ![PeriodicTable](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Discovery_of_chemical_elements.svg/500px-Discovery_of_chemical_elements.svg.png)
 
 # [Ionization](https://en.wikipedia.org/wiki/Ionization)
-When the number of electrons(-) and protons(+) are the same, they cancel out, and the overall charge of the atom is neutral (zero). However, if electrons(-) are driven off (by the addition of energy), then the protons(+) outnumber the electrons(-), and the atom is considered to be a positive Ion. When an atom accepts extra electrons(-) 
+When the number of electrons(-) and protons(+) are the same, they cancel out, and the overall charge of the atom is neutral (zero). However, if electrons(-) are driven off (by the addition of energy), then the protons(+) outnumber the electrons(-), and the atom is considered to be a positive Ion. When an atom accepts extra electrons(-), then the electrons(-) outnumber the protons(+), and the atom is considered a negative ion. 
 
 # [The Law of Charges](https://en.wikipedia.org/wiki/Coulomb%27s_law)
 
