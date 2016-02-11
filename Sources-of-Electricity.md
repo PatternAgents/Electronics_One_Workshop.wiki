@@ -13,12 +13,13 @@
   
   * Resistance   - analogous to the effective diameter of the pipe  
 
-See, you already have an intrinsic understanding of these physical concepts, now you just need to learn the terms and symbols to “speak” electronics properly.
+See, you already have an intrinsic understanding of these physical concepts, now you just need to learn the terms and symbols to “speak” electronics properly. 
 
 #  <a name="Chemical Action" href="">Chemical Action</a>
 
-If you have ever used a [lemon, or grapefruit to generate electricity](https://en.wikipedia.org/wiki/Lemon_battery) as a battery, then you have made a chemical reaction generate electricity. 
-![Lmon Battery](https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Lemon_Battery_With_LED.svg/220px-Lemon_Battery_With_LED.svg.png)
+If you have ever used a [lemon, or grapefruit to generate electricity](https://en.wikipedia.org/wiki/Lemon_battery) as a battery, then you have made a chemical reaction generate electricity. Two dissimilar metals (copper and zinc - find them on the periodic table...) interact with the acid in the lemon, the copper looses electrons and becomes positively charged, while the zinc accepts electrons and becomes negatively charged. Enough electrons (i.e. current) flows to provide a small amount of electricity.
+
+![Lemon Battery](https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Lemon_Battery_With_LED.svg/220px-Lemon_Battery_With_LED.svg.png)
 
 ##  <a name="Batteries" href="">Batteries</a>  
 
@@ -37,4 +38,3 @@ If you have ever used a [lemon, or grapefruit to generate electricity](https://e
 
 ==================================
 ## Further (Links)
-
