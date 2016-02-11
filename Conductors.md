@@ -6,7 +6,7 @@ As we mentioned earlier, the location of an element in the periodic table (arran
 
 # [Conductors](https://en.wikipedia.org/wiki/Electrical_conductor)
 
-# <a name="Insulators" href="(https://en.wikipedia.org/wiki/Electrical_conductor)">Insulators</a>
+# <a name="Insulators" href="https://en.wikipedia.org/wiki/Electrical_conductor">Insulators</a>
 
 # [Semiconductors](https://en.wikipedia.org/wiki/Semiconductor)
 
