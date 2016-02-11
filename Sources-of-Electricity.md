@@ -21,10 +21,20 @@ If you have ever used a [lemon, or grapefruit to generate electricity](https://e
 
 ![Lemon Battery](https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Lemon_Battery_With_LED.svg/220px-Lemon_Battery_With_LED.svg.png)
 
-##  <a name="Batteries" href="">Batteries</a>  
+##  <a name="Batteries" href="https://en.wikipedia.org/wiki/List_of_battery_types">Batteries</a>
 
-##  <a name="Fuel Cells" href="">Fuel Cells</a>  
-#  <a name="Thermal Action" href=""></a>Thermal Action  
+There are many different chemical reactions possible that will generate electricity, as this [list of battery types](https://en.wikipedia.org/wiki/List_of_battery_types) shows. The most common is the [Lead Acid Battery](https://en.wikipedia.org/wiki/Lead%E2%80%93acid_battery) found in almost all cars and trucks, accounting for almost half of all batteries worldwide. Newer battery types such as [Lithium-Ion](https://en.wikipedia.org/wiki/Lithium-ion_battery) have a greater [power density](https://en.wikipedia.org/wiki/Power_density), and are the fastest growing [battery type](https://en.wikipedia.org/wiki/List_of_battery_types).
+
+##  <a name="Fuel Cells" href="https://en.wikipedia.org/wiki/Fuel_cell">Fuel Cells</a>  
+
+A fuel cell is a device that converts the chemical energy from a fuel into electricity through a chemical reaction of positively charged hydrogen ions with oxygen or another oxidizing agent.[1] Fuel cells are different from batteries in that they require a continuous source of fuel and oxygen or air to sustain the chemical reaction, whereas in a battery the chemicals present in the battery react with each other to generate an electromotive force (emf). Fuel cells can produce electricity continuously for as long as these inputs are supplied. Early on, fuel cells were only used by NASA, and other high-end missions, however now they are becoming [commercially available](http://www.doosanfuelcell.com/en/main.do).
+
+#  <a name="Thermal Action" href="https://en.wikipedia.org/wiki/Thermal_power_station"></a>Thermal Action  
+
+[Thermal action](https://en.wikipedia.org/wiki/Thermal_power_station) can also be used to generate electricity,
+typically through the use of a [steam turbine](https://en.wikipedia.org/wiki/Steam_turbine). The [BioLite](http://www.biolitestove.com/products/biolite-campstove) series is an excellent example of what can be done on a small scale for thermal electricity generation.
+
+![BioLite](http://cdn.shopify.com/s/files/1/0666/9741/products/CampStove_1_5c9df380-f957-4ae9-bd55-059fc974f6d1_large.jpeg)
   
 #  <a name="Mechanical Action" href="">Mechanical Action</a>  
 ##  <a name="Crystals" href="">Crystals</a>  
