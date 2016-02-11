@@ -32,6 +32,8 @@ As opposed to n-type semiconductors, p-type semiconductors have a larger hole co
 
 The conductivity of semiconductors may easily be modified by introducing impurities into their crystal lattice. The process of adding controlled impurities to a semiconductor is known as doping. The amount of impurity, or dopant, added to an intrinsic (pure) semiconductor varies its level of conductivity. Doped semiconductors are referred to as extrinsic. By adding impurity to the pure semiconductors, the electrical conductivity may be varied by factors of thousands or millions.
 
+![Dope](http://www.mpoweruk.com/images/lattice.gif)
+
 ## [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Basic-Electronics-Concepts)
 
 ==================================
