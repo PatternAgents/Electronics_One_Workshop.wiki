@@ -20,6 +20,8 @@ Semiconductor devices can display a range of useful properties such as passing c
 
 The modern understanding of the properties of a semiconductor relies on quantum physics to explain the movement of electrons and holes (collectively known as "charge carriers") in a crystal lattice.[2] Doping greatly increases the number of charge carriers within the crystal. When a doped semiconductor contains mostly free holes it is called "p-type", and when it contains mostly free electrons it is known as "n-type". The semiconductor materials used in electronic devices are doped under precise conditions to control the concentration and regions of p- and n-type dopants. A single semiconductor crystal can have many p- and n-type regions; the p–n junctions between these regions are responsible for the useful electronic behavior.
 
+![Semi[(https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/N_and_p_doping.jpg/300px-N_and_p_doping.jpg)
+
 # [N Type Semiconductors](https://en.wikipedia.org/wiki/Extrinsic_semiconductor#N-type_semiconductors)
 
 N-type semiconductors have a larger electron concentration than hole concentration. The phrase 'n-type' comes from the negative charge of the electron. In n-type semiconductors, electrons are the majority carriers and holes are the minority carriers. N-type semiconductors are created by doping an intrinsic semiconductor with donor impurities (or doping a p-type semiconductor as done in the making of CMOS chips). A common dopant for n-type silicon is phosphorus. In an n-type semiconductor, the Fermi level is greater than that of the intrinsic semiconductor and lies closer to the conduction band than the valence band.
