@@ -3,9 +3,9 @@ The basic building block of all matter is the [Atom](https://en.wikipedia.org/wi
 
 [![TheAtom](http://www.atomicarchive.com/Physics/Images/structure.jpg)](https://en.wikipedia.org/wiki/Atom)
 
-We won't get into the whole [duality of matter and energy](http://einstein.byu.edu/~masong/HTMstuff/textbookpdf/C16.pdf) as it isn't central to understanding the basics of electronics, and electron movement. But it becomes important later in study of light energy and optics.
+We won't get into the whole [duality of matter and energy thing](http://einstein.byu.edu/~masong/HTMstuff/textbookpdf/C16.pdf), as it isn't central to understanding the basics of electronics, and electron movement. But it becomes important later in study of light energy and optics.
 
-# <a name="Energy-Shells">Energy Shells</a>
+# <a name="Energy-Shells" href="https://en.wikipedia.org/wiki/Valence_(chemistry)#Electrons_and_valence">Energy Shells</a>
 
 The concept of energy shells in the atom is important to understanding how different elements behave.
 Electrons orbit around the nucleus in "shells" or layers that correspond to different energy levels.
