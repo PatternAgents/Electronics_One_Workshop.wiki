@@ -1,19 +1,20 @@
-# Potential Difference
+# <a name="Potential Difference" href="https://en.wikipedia.org/wiki/Voltage">Potential Difference</a>
+[Potential Difference](https://en.wikipedia.org/wiki/Voltage">Potential Difference) (or Voltage) can be caused by [electrostatic fields](https://en.wikipedia.org/wiki/Electrostatics), by an [electric current](https://en.wikipedia.org/wiki/Electric_current) through a [magnetic field](https://en.wikipedia.org/wiki/Magnetic_field), by time-varying a [magnetic field](https://en.wikipedia.org/wiki/Magnetic_field), or by some combination of these three.
 
-# Chemical Action  
-## Batteries  
-## Fuel Cells  
-# Thermal Action  
+#  <a name="Chemical Action" href="">Chemical Action</a>  
+##  <a name="Batteries" href="">Batteries</a>  
+##  <a name="Fuel Cells" href="">Fuel Cells</a>  
+#  <a name="Thermal Action" href=""></a>Thermal Action  
   
-# Mechanical Action  
-## Crystals  
-## Piezoelectric  
+#  <a name="Mechanical Action" href="">Mechanical Action</a>  
+##  <a name="Crystals" href="">Crystals</a>  
+##  <a name="Piezoelectric" href="Piezoelectric"></a>  
   
-# Photon Action (Solar)  
+#  <a name="Solar Power" href="">Solar Power</a>  
 
-# 
+#  <a name="" href=""></a>
 
-## [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Conductors)
+## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Conductors)
 
 ==================================
 ## Further (Links)
