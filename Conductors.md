@@ -6,13 +6,27 @@ As we mentioned earlier, the location of an element in the periodic table (arran
 
 # [Conductors](https://en.wikipedia.org/wiki/Electrical_conductor)
 
+In physics and electrical engineering, a conductor is an object or type of material that allow the flow of electrical current in one or more directions. A metal wire is a common electrical conductor.
+
+In metals such as copper or aluminum, the mobile charged particles are electrons. Positive charges may also be mobile, such as the cationic electrolyte(s) of a battery, or the mobile protons of the proton conductor of a fuel cell. Insulators are non-conducting materials with few mobile charges that support only insignificant electric currents.
+
 # <a name="Insulators" href="https://en.wikipedia.org/wiki/Electrical_conductor">Insulators</a>
+
+An electrical insulator is a material whose internal electric charges do not flow freely, and therefore make it nearly impossible to conduct an electric current under the influence of an electric field. This contrasts with other materials, semiconductors and conductors, which conduct electric current more easily. The property that distinguishes an insulator is its resistivity; insulators have higher resistivity than semiconductors or conductors.
 
 # [Semiconductors](https://en.wikipedia.org/wiki/Semiconductor)
 
+Semiconductor devices can display a range of useful properties such as passing current more easily in one direction than the other, showing variable resistance, and sensitivity to light or heat. Because the electrical properties of a semiconductor material can be modified by controlled addition of impurities, or by the application of electrical fields or light, devices made from semiconductors can be used for amplification, switching, and energy conversion.
+
+The modern understanding of the properties of a semiconductor relies on quantum physics to explain the movement of electrons and holes (collectively known as "charge carriers") in a crystal lattice.[2] Doping greatly increases the number of charge carriers within the crystal. When a doped semiconductor contains mostly free holes it is called "p-type", and when it contains mostly free electrons it is known as "n-type". The semiconductor materials used in electronic devices are doped under precise conditions to control the concentration and regions of p- and n-type dopants. A single semiconductor crystal can have many p- and n-type regions; the p–n junctions between these regions are responsible for the useful electronic behavior.
+
 # [N Type Semiconductors](https://en.wikipedia.org/wiki/Extrinsic_semiconductor#N-type_semiconductors)
 
+N-type semiconductors have a larger electron concentration than hole concentration. The phrase 'n-type' comes from the negative charge of the electron. In n-type semiconductors, electrons are the majority carriers and holes are the minority carriers. N-type semiconductors are created by doping an intrinsic semiconductor with donor impurities (or doping a p-type semiconductor as done in the making of CMOS chips). A common dopant for n-type silicon is phosphorus. In an n-type semiconductor, the Fermi level is greater than that of the intrinsic semiconductor and lies closer to the conduction band than the valence band.
+
 # [P Type Semiconductors](https://en.wikipedia.org/wiki/Extrinsic_semiconductor#P-type_semiconductors)
+
+As opposed to n-type semiconductors, p-type semiconductors have a larger hole concentration than electron concentration. The phrase 'p-type' refers to the positive charge of the hole. In p-type semiconductors, holes are the majority carriers and electrons are the minority carriers. P-type semiconductors are created by doping an intrinsic semiconductor with acceptor impurities (or doping a n-type semiconductor). A common p-type dopant for silicon is boron. For p-type semiconductors the Fermi level is below the intrinsic Fermi level and lies closer to the valence band than the conduction band.
 
 # [That's Dope](https://en.wikipedia.org/wiki/Semiconductor#Doping) (Doped Semiconductors)
 
