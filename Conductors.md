@@ -36,7 +36,7 @@ The conductivity of semiconductors may easily be modified by introducing impurit
 
 ![Dope](http://www.mpoweruk.com/images/lattice.gif)
 
-## [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Basic-Electronics-Concepts)
+## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Basic-Electronics-Concepts)
 
 ==================================
 ## Further (Links)
