@@ -17,7 +17,7 @@ See, you already have an intrinsic understanding of these physical concepts, now
 
 #  <a name="Chemical Action" href="">Chemical Action</a>
 
-If you have ever used a [lemon, or grapefruit to generate electricity](https://en.wikipedia.org/wiki/Lemon_battery) as a battery, then you have made a chemical reaction generate electricity. Two dissimilar metals (copper and zinc - find them on the periodic table...) interact with the acid in the lemon, the copper looses electrons and becomes positively charged, while the zinc accepts electrons and becomes negatively charged. Enough electrons (i.e. current) flows to provide a small amount of electricity.
+If you have ever used a [lemon, or grapefruit to generate electricity](https://en.wikipedia.org/wiki/Lemon_battery) as a battery, then you have made a chemical reaction generate electricity. Two dissimilar metals (copper and zinc - find them on the periodic table...) interact with the acid in the lemon, the copper looses electrons and becomes positively charged, while the zinc accepts electrons and becomes negatively charged. Enough electrons (i.e. current) flows to provide a small amount of electricity. This is the basis of how all batteries work.
 
 ![Lemon Battery](https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Lemon_Battery_With_LED.svg/220px-Lemon_Battery_With_LED.svg.png)
 
