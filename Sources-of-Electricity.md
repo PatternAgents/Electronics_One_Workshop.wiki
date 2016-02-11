@@ -46,6 +46,8 @@ Anything that has physical motion can be harnessed to provide electricity in num
 
 The piezoelectric effect converts mechanical strain into electric current or voltage. This strain can come from many different sources. Human motion, low-frequency seismic vibrations, and acoustic noise are everyday examples. Except in rare instances the piezoelectric effect operates in AC requiring time-varying inputs at mechanical resonance to be efficient.
 
+![Piezo](https://upload.wikimedia.org/wikipedia/commons/c/c4/SchemaPiezo.gif)
+
 Most piezoelectric electricity sources produce power on the order of milliwatts, too small for powering any large system applications; but enough for some small hand-held devices, such as a self-winding wrist-watches or exercise monitor. 
 
 #  <a name="Solar Power" href="https://en.wikipedia.org/wiki/Solar_power">Solar Power</a>  
