@@ -20,7 +20,7 @@ Above you can see several of the different types of "fixed-value" resistors, and
 The unit of measurement of [electrical resistance](https://en.wikipedia.org/wiki/Electrical_resistance_and_conductance) is called the ["Ohm"](https://en.wikipedia.org/wiki/Ohm)
 and in one of my favorite little jokes in electronics, the inverse of [electrical resistance](https://en.wikipedia.org/wiki/Electrical_resistance_and_conductance) is [conductance](https://en.wikipedia.org/wiki/Electrical_resistance_and_conductance), where [conductance](https://en.wikipedia.org/wiki/Electrical_resistance_and_conductance) is the measurement of how well something passes electricity though it. The unit of measurement of [conductance](https://en.wikipedia.org/wiki/Electrical_resistance_and_conductance) is known as the ["Mho"](https://en.wikipedia.org/wiki/Siemens_(unit)#Mho) (Yo! it's pronounced "Mo!"), which is ["Ohm"](https://en.wikipedia.org/wiki/Ohm) spelled backwards. Who says engineers don't have a sense of humor...
 
-## [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Ohms-Law)
+## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Ohms-Law)
 
 ![OM](https://lh3.googleusercontent.com/-X4uKNfrtOKY/UJIa2FrE9_I/AAAAAAAECNs/P8MWygTDmkU/s506/400784_10151276217634853_1573373466_n.jpg)
   
