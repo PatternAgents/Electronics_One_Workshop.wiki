@@ -41,7 +41,9 @@ So once materials are either positively or negatively [Ionized](https://en.wikip
 their [Electrostatic Fields](https://en.wikipedia.org/wiki/Electric_field#Electrostatic_fields) interact with each other.
 
 So, you likely remember these from school:
+
 1) Like Charges repel each other
+
 2) Unlike Charges attract each other (opposites attract)
 
 You'll understand this a bit better after we discuss [Electricity and Magnetism]() later on.
