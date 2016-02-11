@@ -1,4 +1,5 @@
-The basic building block of all matter is the [<a name="Atom">Atom</a>](https://en.wikipedia.org/wiki/Atom), which is composed (primarily) of Electrons, Neutrons, and Protons.
+# <a name="Atom">The Atom</a>
+The basic building block of all matter is the [Atom](https://en.wikipedia.org/wiki/Atom), which is composed (primarily) of Electrons, Neutrons, and Protons.
 
 [![TheAtom](http://www.atomicarchive.com/Physics/Images/structure.jpg)](https://en.wikipedia.org/wiki/Atom)
 
