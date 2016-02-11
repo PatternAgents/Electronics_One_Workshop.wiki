@@ -25,7 +25,7 @@ The outermost shell is called the [Valence](https://en.wikipedia.org/wiki/Valenc
 
 # Periodic Table
 
-Elements in the [Periodic Table](https://en.wikipedia.org/wiki/Periodic_table) are organized in groups according to their [Valence](https://en.wikipedia.org/wiki/Valence_(chemistry)), that is to say, group four (IV) Elements have four(4) [Valence](https://en.wikipedia.org/wiki/Valence_(chemistry)) electrons.
+Elements in the [Periodic Table](https://en.wikipedia.org/wiki/Periodic_table) are organized in groups according to their [Valence](https://en.wikipedia.org/wiki/Valence_(chemistry)), that is to say, group four (IV) Elements have four(4) [Valence](https://en.wikipedia.org/wiki/Valence_(chemistry)) electrons. You will see that good conductors, like copper, silver, and gold are in the same [Valence](https://en.wikipedia.org/wiki/Valence_(chemistry)) group.
 
 ![PeriodicTable](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Discovery_of_chemical_elements.svg/500px-Discovery_of_chemical_elements.svg.png)
 
