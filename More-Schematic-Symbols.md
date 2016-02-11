@@ -1,7 +1,7 @@
 Earlier we covered a few very basic schematic symbols for several resistor types and a power source. Well, just like our Route Map, we're not going to get far with only one Bus station, so we need a vocabulary of symbols. When you walk into a new Bus Station, you instantly recognize the symbols for the Restrooms, Ground Transport, Baggage Claim, etc. It's really the same when looking at the schematic diagram for a new piece of equipment; once you begin to recognize the symbols, you quickly "get a read on the place", and know where you are going. I like to present electrical concepts using the schematic diagram as a guide to learning the concepts, our instructional Map, so to speak. So let's get familiar with a few more schematic symbols and their various uses. 
 
 # [Battery](https://en.wikipedia.org/wiki/Battery_(electricity))
- Let's start with some of our power sources, namely [batteries](https://en.wikipedia.org/wiki/Battery_(electricity)).
+ Let's start with some of our power sources, namely [batteries](https://en.wikipedia.org/wiki/Battery_(electricity)). Below is a basic schematic symbol for a battery, you'll see the long side is the positive side.
 
 ![BatterySymbol](https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Battery_symbol2.svg/110px-Battery_symbol2.svg.png)
 
