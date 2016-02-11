@@ -34,7 +34,7 @@ No, not that [AC~DC](https://en.wikipedia.org/wiki/AC/DC), I'm talking about [Al
 
 ![CurrentWars](http://s3.amazonaws.com/ksr/projects/204257/photo-full.jpg)
 
-## [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Electricity-and-Magnetism)
+## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Electricity-and-Magnetism)
 
 --------------------------------------------------------
 ## Further (Links) ##
