@@ -4,15 +4,15 @@ As we mentioned earlier, an elements location in the periodic table (arranged by
 
 ![EnergyD](http://i1.wp.com/www.waxtechmax.com/wp-content/uploads/2015/10/chemwiki.ucdavis.edu_.jpg)
 
-# Conductors
+# [Conductors](https://en.wikipedia.org/wiki/Electrical_conductor)
 
 # <a name="Insulators" href="https://en.wikipedia.org/wiki/Insulator_(electricity)">Insulators</a>
 
-# Semiconductors
+# [Semiconductors](https://en.wikipedia.org/wiki/Semiconductor)
 
-# N Type Semiconductors
+# [N Type Semiconductors](https://en.wikipedia.org/wiki/Extrinsic_semiconductor#N-type_semiconductors)
 
-# P Type Semiconductors
+# [P Type Semiconductors](https://en.wikipedia.org/wiki/Extrinsic_semiconductor#P-type_semiconductors)
 
 # That's Dope  
 ## Doped Semiconductors
