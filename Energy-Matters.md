@@ -46,7 +46,7 @@ So, you likely remember these from school:
 
 2) Unlike Charges attract each other (opposites attract)
 
-You'll understand this a bit better after we discuss [Electricity and Magnetism]() later on.
+You'll understand this a bit better after we discuss [Electricity and Magnetism](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Electricity-and-Magnetism) later on.
 
 # [Counting Charge](https://en.wikipedia.org/wiki/Coulomb%27s_law)
 
