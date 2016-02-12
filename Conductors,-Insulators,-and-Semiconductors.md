@@ -19,8 +19,8 @@ wires that are connected, and omit the "dot" if they merly cross each other.
 
 An electrical insulator is a material whose internal electric charges do not flow freely, and therefore make it nearly impossible to conduct an electric current under the influence of an electric field. This contrasts with other materials, semiconductors and conductors, which conduct electric current more easily. The property that distinguishes an insulator is its resistivity; insulators have higher resistivity than semiconductors or conductors.
 
-There really is not a schematic symbol for an insulator, think of as "everthing else" or the white space on the diagram,
-or perhaps, the air around it...
+There really is not a schematic symbol for the insulator, think of the insulator as "everything else" on the schematic, or the white space on the diagram,
+or perhaps, if feeling very Zen, the air around it...
 
 # [Semiconductors](https://en.wikipedia.org/wiki/Semiconductor)
 
