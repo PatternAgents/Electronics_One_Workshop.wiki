@@ -27,6 +27,8 @@ See, you are already reading schematic diagrams!
 
 # [Sources of Electricity](https://en.wikipedia.org/wiki/Electricity_generation)
 
+Below are some of the more common schematic symbols for sources of electricity:
+
 ![Sources](https://www.ibiblio.org/kuphaldt/electricCircuits/Ref/01045.png)
 
 ## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Passive-Circuits)
