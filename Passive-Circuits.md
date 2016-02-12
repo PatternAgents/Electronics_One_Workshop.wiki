@@ -39,8 +39,13 @@ A [Transformer](https://en.wikipedia.org/wiki/Transformer) is an electrical devi
 
 ![Trans](https://www.ibiblio.org/kuphaldt/electricCircuits/Ref/01051.png)
 
+# [Passive Circuits](https://en.wikipedia.org/wiki/Passivity_(engineering))
 
-## [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Active-Circuits)
+Just as before we could wire our batteries in Series or in Parallel, now we have a number of passive components we can wire together:
+
+![Series](http://www4.uwsp.edu/physastr/kmenning/images/PSE9.33.f.13.png)
+
+## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Active-Circuits)
 
 ========================
 Further (Links)
