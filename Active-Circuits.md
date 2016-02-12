@@ -8,9 +8,11 @@ There are many types of transistors, but the most common are [Bipolar Junction T
 
 ![BJT](https://s-media-cache-ak0.pinimg.com/originals/a0/cc/19/a0cc19b9830bef0524efba6e29df9e97.jpg)
 
-The schematic symbols for [Metal Oxide Semiconductor Field Effect Transistors](https://en.wikipedia.org/wiki/Transistor#Bipolar_junction_transistor_.28BJT.29) are shown as:
+The schematic symbols for [MOSFETs](https://en.wikipedia.org/wiki/Transistor#Bipolar_junction_transistor_.28BJT.29) are shown as:
 
 ![fets](http://i.stack.imgur.com/0H1di.png)
+
+Try this [MOSFET Simulator](http://www-g.eng.cam.ac.uk/mmg/teaching/linearcircuits/loader.swf?device=mosfet.swf) to visulize the operation of a MOSFET.
 
 ## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Logic-Circuits)
 
