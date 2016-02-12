@@ -8,7 +8,7 @@
 
 + [Energy Matters](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Energy-Matters)
 + [Sources of Electricity](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Sources-of-Electricity)
-+ [Conductors](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Conductors)
++ [Conductors, Insulators, and Semiconductors](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Conductors)
 + [Basic Electronics Concepts](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Basic-Electronics-Concepts)
 + [Representations of Electronics](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Representations-of-Electronics)  
 + [Basic Schematic Symbols](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Basic-Schematic-Symbols)  
