@@ -48,6 +48,12 @@ As opposed to n-type semiconductors, p-type semiconductors have a larger hole co
 
 # [P-N Junction, What's your Function?](https://en.wikipedia.org/wiki/P%E2%80%93n_junction)
 
+This is where electronics gets really cool - adding controlled amounts of impurities to create N and P type semiconductors, and putting those together in different configurations, that is really the basis of all modern "chips" or integrated circuits. So, the first device took intrinsic(pure) germanium, and added different impurities to each side, creating both an N type semiconductor and P type semiconductor with a single junction between them. 
+
+# [The Diode](https://en.wikipedia.org/wiki/Diode#Semiconductor_diodes)
+
+What they created first, was a [Diode](https://en.wikipedia.org/wiki/Diode#Semiconductor_diodes), the most simple P-N Junction type device. [The Diode](https://en.wikipedia.org/wiki/Diode#Semiconductor_diodes) is important because it is the component that allow current to flow in only one direction. [The Diode](https://en.wikipedia.org/wiki/Diode#Semiconductor_diodes) is essential for converting Alternating Current into Direct Current. The schematic symbol for [The Diode](https://en.wikipedia.org/wiki/Diode#Semiconductor_diodes) is:
+
 ![pn](https://upload.wikimedia.org/wikipedia/commons/7/79/PN_diode_with_electrical_symbol.svg)
 
 ## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Basic-Electronics-Concepts)
