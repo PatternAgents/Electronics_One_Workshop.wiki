@@ -3,6 +3,10 @@ and are incapable or gain or amplification. A circuit that can generate energy, 
 
 + So far, we have only talked about a single passive circuit component, the [Resistor {R}](https://en.wikipedia.org/wiki/Resistor). Well, what about [wire](https://en.wikipedia.org/wiki/Wire) you ask? Isn't that conductor considered a component? Sure it is, and when it gets long enough it begins to add [resistance](https://en.wikipedia.org/wiki/Electrical_resistance_and_conductance) as well. But in general, we'll consider our [wire](https://en.wikipedia.org/wiki/Wire) to be "perfect" in order to simplify our circuit analysis.
 
+The schematic symbols for various resistor type are shown below:
+
+![Resistors](https://www.ibiblio.org/kuphaldt/electricCircuits/Ref/01046.png)
+
 # [Capacitors](https://en.wikipedia.org/wiki/Capacitor)
 
 A capacitor is a passive two-terminal electrical component that stores electrical energy temporarily in an electric field. The forms of practical capacitors vary widely, but all contain at least two electrical conductors (plates) separated by a dielectric (i.e. an insulator that can store energy by becoming polarized). The schematic symbol for a capacitor is:
