@@ -59,6 +59,8 @@ Most piezoelectric electricity sources produce power on the order of milliwatts,
 
 The schematic symbol for the [Piezoelectric](https://en.wikipedia.org/wiki/Energy_harvesting#Piezoelectric) source is the same as that of a [Crystal](https://en.wikipedia.org/wiki/Crystal_oscillator), as they are similarly constructed.
 
+![PiezoSymbol](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Crystal-oscillator-IEC-Symbol.svg/150px-Crystal-oscillator-IEC-Symbol.svg.png)
+
 #  <a name="Solar Power" href="https://en.wikipedia.org/wiki/Solar_power">Solar Power</a>  
 
 Solar power is the conversion of sunlight into electricity, either directly using [photovoltaics](https://en.wikipedia.org/wiki/Photovoltaics), or indirectly using [concentrated solar power](https://en.wikipedia.org/wiki/Concentrated_solar_power) (CSP). [Concentrated solar power](https://en.wikipedia.org/wiki/Concentrated_solar_power) systems use lenses or mirrors and tracking systems to focus a large area of sunlight into a small beam. Photovoltaics convert light into an electric current using the [photovoltaic effect](https://en.wikipedia.org/wiki/Photovoltaics).
