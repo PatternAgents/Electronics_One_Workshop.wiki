@@ -13,7 +13,7 @@
 
 + We can read a schematic diagram just like our Bus Route map, as the electrons must follow the wires, just like the Bus must follow the Route map. Of course, you've likely seen electrons go "off-roading" - anytime you see a electric spark. But they usually stay on the Bus and follow the Route map (the wires) in most situations.
 
-## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Basic-Schematic-Symbols)
+## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Energy-Matters)
 
 --------------------------------------------------------
 ## Further (Links) ##
