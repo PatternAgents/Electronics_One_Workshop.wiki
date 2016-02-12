@@ -29,13 +29,11 @@ Inductance, the ratio of the voltage to the rate of change of current, which has
 
 # [Transformers](https://en.wikipedia.org/wiki/Transformer)
 
-![bey](http://transformers.hasbro.com/images/bumblebee/bb_still.png)
-
-No, not that kind of transformer...
-
 A [Transformer](https://en.wikipedia.org/wiki/Transformer) is an electrical device that transfers electrical energy between two or more circuits through electromagnetic induction. Electromagnetic induction produces an electromotive force across a conductor which is exposed to time varying magnetic fields. Commonly, transformers are used to increase or decrease the voltages of alternating current in electric power applications. The schematic symbols for trasformers are shown below:
 
 ![Trans](https://www.ibiblio.org/kuphaldt/electricCircuits/Ref/01051.png)
+
+![Trans](http://www.rale.ch/TKProperty01.jpg)
 
 ## [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Active-Circuits)
 
