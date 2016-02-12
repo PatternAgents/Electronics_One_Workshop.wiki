@@ -13,7 +13,7 @@ First we will wire them together in Series (i.e. end to end), as shown below, wi
 
 ![Series](http://sub.allaboutcircuits.com/images/00273.png)
 
-Now batteries wired in [Series](https://en.wikipedia.org/wiki/Series_and_parallel_circuits#Cells_and_batteries_2) add their voltage together. So if the four batteries shown above are our normal AA,AAA, C, D, etc battery cells,
+Now batteries wired in [Series](https://en.wikipedia.org/wiki/Series_and_parallel_circuits#Cells_and_batteries_2) add their [voltages](https://en.wikipedia.org/wiki/Voltage) together. So if the four batteries shown above are our normal AA,AAA, C, D, etc battery cells,
 then each one if 1.5 Volts - so together they would be 4 x 1.5 Volts = 6 Volts total.
 
 The other [circuit topology](https://en.wikipedia.org/wiki/Topology_(electrical_circuits)) we can use wires our batteries in [Parallel](https://en.wikipedia.org/wiki/Topology_(electrical_circuits)#Series_and_parallel_topologies), as shown below.
@@ -21,9 +21,9 @@ The other [circuit topology](https://en.wikipedia.org/wiki/Topology_(electrical_
 ![Parallel](http://sub.allaboutcircuits.com/images/00274.png)
 
 So, if batteries in Series add their Voltages together, what do batteries in Parallel do?
-Well, they add their current (I) capacities together. So if each battery could provide 1.5 Amperes of current, then four (4) of them in Parallel would provide 4 x 1.5 Amps = 6 Amps total
+Well, they add their [current capacities](https://en.wikipedia.org/wiki/Electric_current) together. So if each battery could provide 1.5 Amperes of [current](https://en.wikipedia.org/wiki/Electric_current), then four (4) of them in Parallel would provide 4 x 1.5 Amps = 6 Amps total
  
-See, you are already reading schematic diagrams!
+See, you are already reading [schematic diagrams](https://en.wikipedia.org/wiki/Schematic)!
 
 # [Sources of Electricity](https://en.wikipedia.org/wiki/Electricity_generation)
 
