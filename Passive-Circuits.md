@@ -8,7 +8,8 @@ The schematic symbols for various resistor type are shown below:
 
 ![Resistors](https://www.ibiblio.org/kuphaldt/electricCircuits/Ref/01046.png)
 
-This [Resistance Simulator Applet](http://www4.uwsp.edu/physastr/kmenning/flash/AF_3302.swf) will allow you to visualize changing voltage, current and resistance.
+This [Resistance Simulator Applet](http://www4.uwsp.edu/physastr/kmenning/flash/AF_3302.swf) will allow you to visualize changing voltage, current and resistance, with an Alternating Current input.
+
 # [Capacitors](https://en.wikipedia.org/wiki/Capacitor)
 
 A [Capacitor](https://en.wikipedia.org/wiki/Capacitor) is a passive two-terminal electrical component that stores electrical energy temporarily in an electrostatic  field. The forms of practical capacitors vary widely, but all contain at least two electrical conductors (plates) separated by a dielectric (i.e. an insulator that can store energy by becoming polarized). The schematic symbol for a capacitor is:
@@ -19,6 +20,8 @@ Since a [Capacitor](https://en.wikipedia.org/wiki/Capacitor) has an insulator in
 to block [Direct Current](https://en.wikipedia.org/wiki/Direct_current) and to only allow [Alternating Current](https://en.wikipedia.org/wiki/Alternating_current) to pass.
 
 When it comes to [Direct Current](https://en.wikipedia.org/wiki/Direct_current), think of a [Capacitor](https://en.wikipedia.org/wiki/Capacitor) as [Gandalf](https://en.wikipedia.org/wiki/Gandalf), "You Shall Not Pass!".  Where [Alternating Current](https://en.wikipedia.org/wiki/Alternating_current) is concerned, the [Capacitor](https://en.wikipedia.org/wiki/Capacitor) is more friendly. 
+
+This [Capacitance Simulator Applet] (http://www4.uwsp.edu/physastr/kmenning/flash/AF_3309.swf) will allow you to visualize changing voltage, current and resistance, with an Alternating Current input.
 
 # [Inductors](https://en.wikipedia.org/wiki/Inductor)
 An [Inductor](https://en.wikipedia.org/wiki/Inductor) is a passive two-terminal electrical component which stores Energy in a magnetic field. 
