@@ -21,9 +21,10 @@ The other [circuit topology](https://en.wikipedia.org/wiki/Topology_(electrical_
 ![Parallel](http://sub.allaboutcircuits.com/images/00274.png)
 
 So, if batteries in Series add their Voltages together, what do batteries in Parallel do?
-Well, they add their [current capacities](https://en.wikipedia.org/wiki/Electric_current) together. So if each battery could provide 1.5 Amperes of [current](https://en.wikipedia.org/wiki/Electric_current), then four (4) of them in Parallel would provide 4 x 1.5 Amps = 6 Amps total
+Well, they add their [current capacities](https://en.wikipedia.org/wiki/Electric_current) together. So if each battery could provide 1.5 Amperes of [current](https://en.wikipedia.org/wiki/Electric_current), then four (4) of them in Parallel would provide 4 x 1.5 Amps = 6 Amps total, however at the single cell voltage of 1.5 Volts.
+(i.e. in Parallel, the currents multiply and the Voltage remains constant)
  
-See, you are already reading [schematic diagrams](https://en.wikipedia.org/wiki/Schematic)!
+See, you are reading [schematic diagrams](https://en.wikipedia.org/wiki/Schematic) already!
 
 # [Sources of Electricity](https://en.wikipedia.org/wiki/Electricity_generation)
 
