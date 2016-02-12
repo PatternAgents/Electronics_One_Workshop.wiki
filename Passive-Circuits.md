@@ -41,7 +41,7 @@ A [Transformer](https://en.wikipedia.org/wiki/Transformer) is an electrical devi
 
 # [Passive Circuits](https://en.wikipedia.org/wiki/Passivity_(engineering))
 
-Just as before we could wire our batteries in Series or in Parallel, now we have a number of passive components we can wire together:
+Just as before we could wire our batteries in Series or in Parallel, now we have a number of passive components we can wire together, such as the Series RLC Circuit shown below :
 
 ![Series](http://www4.uwsp.edu/physastr/kmenning/images/PSE9.33.f.13.png)
 
