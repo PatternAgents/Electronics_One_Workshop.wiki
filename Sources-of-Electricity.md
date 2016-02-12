@@ -75,3 +75,4 @@ Solar power is the conversion of sunlight into electricity, either directly usin
 
 ==================================
 ## Further (Links)
+[Schematic Symbols](https://www.fgc.edu/wp-content/uploads/2012/01/symbols-elect.pdf)
