@@ -6,7 +6,7 @@ Logic circuits include such devices as multiplexers, registers, arithmetic logic
 
 An individual function is referred to as a [Logic Gate](https://en.wikipedia.org/wiki/Logic_gate) because the output is "gated" or determined by some logical combination of the inputs. For example, an AND gates output is True only if ALL of it's inputs are True, but an OR gates output is True if ANY of it's inputs are True.
 
-! [logic](http://www.multiwingspan.co.uk/images/comp/as2/lgates.gif)
+![logic](http://www.multiwingspan.co.uk/images/comp/as2/lgates.gif)
 
 ## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Microcontroller-Circuits)
 
