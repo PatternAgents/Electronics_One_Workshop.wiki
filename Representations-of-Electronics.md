@@ -1,6 +1,9 @@
 + We use different representations of electronic systems for different purposes, to convey different types of information quickly and efficiently.  
 
-+ An engineer will begin with just a rough ["Block diagram"](https://en.wikipedia.org/wiki/Block_diagram) sketch of a complete system, and then refine that diagram as design decisions are made. That is usually followed a more detailed [Schematic, or Schematic Diagram](https://en.wikipedia.org/wiki/Schematic) as further design decisions are made.   
++ An engineer will begin with just a rough ["Block diagram"](https://en.wikipedia.org/wiki/Block_diagram) sketch of a complete system, and then refine that diagram as design decisions are made. That is usually followed a more detailed [Schematic, or Schematic Diagram](https://en.wikipedia.org/wiki/Schematic) as further design decisions are made. 
+
+![Atom](http://www.seeedstudio.com/wiki/images/thumb/3/38/Beacon_ATOM_hardware.jpg/600px-Beacon_ATOM_hardware.jpg)
+  
 + A [Schematic, or Schematic Diagram](https://en.wikipedia.org/wiki/Schematic) is a representation of the elements of an electronic system using abstract, graphic symbols rather than realistic pictures. A schematic usually omits all details that are not relevant to the information the schematic is intended to convey, and may add unrealistic elements that aid in comprehension or in conveying the essential [“design intent”](http://link.springer.com/chapter/10.1007%2F978-3-642-31745-3_5)
 
 ![Atom](http://www.seeedstudio.com/wiki/images/thumb/3/38/Beacon_ATOM_hardware.jpg/600px-Beacon_ATOM_hardware.jpg)
@@ -14,6 +17,13 @@
 ![Schematic Route Map](https://upload.wikimedia.org/wikipedia/commons/d/db/2013_unofficial_MBTA_subway_map_by_Michael_Kvrivishvili.png)
 
 + We can read a schematic diagram just like our Bus Route map, as the electrons must follow the wires, just like the Bus must follow the Route map. Of course, you've likely seen electrons go "off-roading" - anytime you see a electric spark. But they usually stay on the Bus and follow the Route map (the wires) in most situations.
+
+# Different Strokes for Different Folks
+
+AS you start to see more electronics and schematic diagrams, you will start to see there are many different
+writing styles, just like writing prose (or computer code). There are many different styles, from basic to highly pictorial. It's more a matter of personal style.
+
+![Pictoral](http://www.deskontrol.net/descargas/proyectos/controlador-dmx/arduino-dmx-controller.png)
 
 ## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Energy-Matters)
 
