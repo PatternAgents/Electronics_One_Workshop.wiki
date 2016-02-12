@@ -51,7 +51,7 @@ typically through the use of a [steam turbine](https://en.wikipedia.org/wiki/Ste
 
 The schematic symbol for a power generator (general) is as follows:
 
-![Gen](https://www.ibiblio.org/kuphaldt/electricCircuits/Ref/01045.png)
+![Gen](http://www.clker.com/cliparts/f/c/d/9/124281286466496590Znacka_Generatoru_3.svg.med.png)
   
 #  <a name="Mechanical Action" href="https://www.howtosmile.org/resource/smile-000-000-002-823">Mechanical Action</a>
 
