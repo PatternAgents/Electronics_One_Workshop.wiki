@@ -10,15 +10,32 @@ The schematic symbols for various resistor type are shown below:
 
 # [Capacitors](https://en.wikipedia.org/wiki/Capacitor)
 
-A capacitor is a passive two-terminal electrical component that stores electrical energy temporarily in an electrostatic  field. The forms of practical capacitors vary widely, but all contain at least two electrical conductors (plates) separated by a dielectric (i.e. an insulator that can store energy by becoming polarized). The schematic symbol for a capacitor is:
+A [Capacitor](https://en.wikipedia.org/wiki/Capacitor) is a passive two-terminal electrical component that stores electrical energy temporarily in an electrostatic  field. The forms of practical capacitors vary widely, but all contain at least two electrical conductors (plates) separated by a dielectric (i.e. an insulator that can store energy by becoming polarized). The schematic symbol for a capacitor is:
 
 ![Capacitor](https://www.ibiblio.org/kuphaldt/electricCircuits/Ref/01049.png) 
+
+Since a [Capacitor](https://en.wikipedia.org/wiki/Capacitor) has an insulator in the middle, it is essentially an "Open-circuit](https://en.wikipedia.org/wiki/Electrical_network) to [Direct Current](https://en.wikipedia.org/wiki/Direct_current), and so, we can use a [Capacitor](https://en.wikipedia.org/wiki/Capacitor)
+to block [Direct Current](https://en.wikipedia.org/wiki/Direct_current) and only aloow [Alternating Current](https://en.wikipedia.org/wiki/Alternating_current) to pass.
+
+When it comes to [Direct Current](https://en.wikipedia.org/wiki/Direct_current), think of a [Capacitor](https://en.wikipedia.org/wiki/Capacitor) as [Gandalf](https://en.wikipedia.org/wiki/Gandalf), "You Shall Not Pass!".  Where [Alternating Current](https://en.wikipedia.org/wiki/Alternating_current) is concerned, the [Capacitor](https://en.wikipedia.org/wiki/Capacitor) is more friendly. 
 
 # [Inductors](https://en.wikipedia.org/wiki/Inductor)
 An [Inductor](https://en.wikipedia.org/wiki/Inductor) is a passive two-terminal electrical component which stores Energy in a magnetic field. It consists of a conductor such as a wire, usually wound into a coil shape. Energy is stored in a magnetic field in the coil as long as the current flows. When the current flowing through an inductor changes, the time-varying magnetic field induces a voltage in the conductor, according to Faraday’s law of electromagnetic induction. 
 The schematic symbol for an [Inductor](https://en.wikipedia.org/wiki/Inductor) is:
 
 ![Inductor](https://www.ibiblio.org/kuphaldt/electricCircuits/Ref/01050.png) 
+
+Inductance, the ratio of the voltage to the rate of change of current, which has units of henries (H). Inductors have values that typically range from 1 µH (10−6H) to 1 H. Many inductors have a magnetic core made of iron or ferrite inside the coil, which serves to increase the magnetic field and thus the inductance.
+
+# [Transformers](https://en.wikipedia.org/wiki/Transformer)
+
+![bey](http://transformers.hasbro.com/images/bumblebee/bb_still.png)
+
+No, not that kind of transformer...
+
+A [Transformer](https://en.wikipedia.org/wiki/Transformer) is an electrical device that transfers electrical energy between two or more circuits through electromagnetic induction. Electromagnetic induction produces an electromotive force across a conductor which is exposed to time varying magnetic fields. Commonly, transformers are used to increase or decrease the voltages of alternating current in electric power applications. The schematic symbols for trasformers are shown below:
+
+![Trans](https://www.ibiblio.org/kuphaldt/electricCircuits/Ref/01051.png)
 
 ## [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Active-Circuits)
 
