@@ -65,11 +65,11 @@ Anything that has physical motion can be harnessed to provide electricity in num
  
 ##  <a name="Piezoelectric" href="https://en.wikipedia.org/wiki/Energy_harvesting#Piezoelectric">Piezoelectric</a>  
 
-The piezoelectric effect converts mechanical strain into electric current or voltage. This strain can come from many different sources. Human motion, low-frequency seismic vibrations, and acoustic noise are everyday examples. Except in rare instances the piezoelectric effect operates in AC requiring time-varying inputs at mechanical resonance to be efficient.
+The [piezoelectric](https://en.wikipedia.org/wiki/Energy_harvesting#Piezoelectric) effect converts mechanical strain into electric current or voltage. This strain can come from many different sources. Human motion, low-frequency seismic vibrations, and acoustic noise are typical examples.
 
 ![Piezo](https://upload.wikimedia.org/wikipedia/commons/c/c4/SchemaPiezo.gif)
 
-Most piezoelectric electricity sources produce power on the order of milliwatts, too small for powering any large system applications; but enough for some small hand-held devices, such as a self-winding wrist-watches or exercise monitor. 
+Most [piezoelectric](https://en.wikipedia.org/wiki/Energy_harvesting#Piezoelectric) electricity sources produce power on the order of milli-Watts (one-thousandth of a Watt), too small for powering any large system applications; but enough for some small hand-held devices, such as a self-winding wrist-watches or exercise monitor, or charging a battery over time. 
 
 The schematic symbol for the [Piezoelectric](https://en.wikipedia.org/wiki/Energy_harvesting#Piezoelectric) source is the same as that of a [Crystal](https://en.wikipedia.org/wiki/Crystal_oscillator), as they are similarly constructed.
 
