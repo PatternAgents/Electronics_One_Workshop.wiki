@@ -68,6 +68,22 @@ The three terminal are known as the Emitter(E), Base(B), and Collector(C), with 
 You can think of the Base(B) as the "gas-pedal" for the bus, the more you forward bias the Base(B) (i.e. push on the pedal), the more current will flow (and the faster you will go...)
 
 ![BJT](https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/NPN_BJT_Basic_Operation_%28Active%29.svg/300px-NPN_BJT_Basic_Operation_%28Active%29.svg.png)
+
+# [Field Effect Transistors (FETs)](https://en.wikipedia.org/wiki/Field-effect_transistor)
+
+While "FETs" existed before the 1960's, they were really only manufactured for consumer use in the mid-1960's, which pretty much revolutionized amplifiers of that period, and saw the rapid decline of the more power hungry and fragile Vacuum-Tube amplifiers.
+
+Where the previous [BJT](https://en.wikipedia.org/wiki/Bipolar_junction_transistor) has two(2) junctions,
+the [Field Effect Transistors (FETs)](https://en.wikipedia.org/wiki/Field-effect_transistor) has a "channel"
+connecting the Source(S) terminal to the Drain(D) terminal, with the Gate(G) terminal in the middle.
+
+![mosfet](https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Lateral_mosfet.svg/220px-Lateral_mosfet.svg.png)
+
+The [MOSFET](https://en.wikipedia.org/wiki/Field-effect_transistor) or Metal-Oxide Semiconductor Field Effect Transistor) has been a big improvement over the older [BJT](https://en.wikipedia.org/wiki/Bipolar_junction_transistor) with lower resistance (i.e. less power wasted) and better performance.
+
+Just as the [BJT](https://en.wikipedia.org/wiki/Bipolar_junction_transistor) had N and P types, the [MOSFET](https://en.wikipedia.org/wiki/Field-effect_transistor) has N-Channel and P-Channel types. If you look at the [MOSFET](https://en.wikipedia.org/wiki/Field-effect_transistor) as a switch, the N-Channel type is "on" when the Gate(G) is at high voltage, and the P-Channel type is "on" when the Gate(G) is a low voltage (Ground).
+You can use them together to either amplify or switch one signal, based on another signal (the Gate).
+
 ## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Basic-Electronics-Concepts)
 
 ==================================
