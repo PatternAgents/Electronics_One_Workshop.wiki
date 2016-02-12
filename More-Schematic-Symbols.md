@@ -5,7 +5,7 @@ Earlier we covered a few very basic schematic symbols for several resistor types
 
 ![BatterySymbol](https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Battery_symbol2.svg/110px-Battery_symbol2.svg.png)
 
-Now, when you wire a couple of batteries together, you have two options for connecting them together, called Series and Parallel, respectively. First we will wire them together in Series (i.e. end to end), as shown below, with a single resistor acting as a load. What does this schematic do? Well nothing actually, the resistor would just dissipate energy as heat. (okay so it's a heater, then...)
+Now, when you wire a couple of batteries together, you have two options for connecting them together, called Series and Parallel, respectively. First we will wire them together in Series (i.e. end to end), as shown below, with a single resistor acting as a load. What does this schematic do? Well nothing actually, the resistor would dissipate energy as heat. (okay so it's just a heater, then...)
 
 ![Series](http://sub.allaboutcircuits.com/images/00273.png)
 
