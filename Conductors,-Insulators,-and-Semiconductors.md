@@ -83,6 +83,9 @@ The [MOSFET](https://en.wikipedia.org/wiki/Field-effect_transistor) or Metal-Oxi
 
 Just as the [BJT](https://en.wikipedia.org/wiki/Bipolar_junction_transistor) had N and P types, the [MOSFET](https://en.wikipedia.org/wiki/Field-effect_transistor) has N-Channel and P-Channel types. If you look at the [MOSFET](https://en.wikipedia.org/wiki/Field-effect_transistor) as a switch, the N-Channel type is "on" when the Gate(G) is at high voltage, and the P-Channel type is "on" when the Gate(G) is a low voltage (Ground).
 You can use them together to either amplify or switch one signal, based on another signal (the Gate).
+The schematic symbol for common FETs are as follows:
+
+![FETS](http://i.stack.imgur.com/0H1di.png)
 
 ## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Basic-Electronics-Concepts)
 
