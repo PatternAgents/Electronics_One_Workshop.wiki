@@ -1,5 +1,5 @@
 # <a name="Potential Difference" href="https://en.wikipedia.org/wiki/Voltage">Potential Difference</a>
-[Potential Difference](https://en.wikipedia.org/wiki/Voltage">Potential Difference) (or Voltage) can be caused by [electrostatic fields](https://en.wikipedia.org/wiki/Electrostatics), by an [electric current](https://en.wikipedia.org/wiki/Electric_current) through a [magnetic field](https://en.wikipedia.org/wiki/Magnetic_field), by time-varying a [magnetic field](https://en.wikipedia.org/wiki/Magnetic_field), or by some combination of these three.
+[Potential Difference](https://en.wikipedia.org/wiki/Voltage">Potential Difference) (or Voltage) can be caused by an [electrostatic field](https://en.wikipedia.org/wiki/Electrostatics), by an [electric current](https://en.wikipedia.org/wiki/Electric_current) flowing through a [magnetic field](https://en.wikipedia.org/wiki/Magnetic_field), by time-varying a [magnetic field](https://en.wikipedia.org/wiki/Magnetic_field), or by some combination of these three.
 
 + It is often easier for people to visualize the physics of electrons by comparing them to moving water in a hose/pipe as an analogy :
 
