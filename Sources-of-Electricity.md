@@ -87,7 +87,7 @@ The schematic symbol for a photo-voltaic solar cell is show below:
 
 ![SolarCell](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Photovoltaic_cell.svg/202px-Photovoltaic_cell.svg.png)
 
-## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Conductors,-Insulators,-and-Semiconductors)
+## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Electricity-and-Magnetism)
 
 ==================================
 ## Further (Links)
