@@ -24,9 +24,17 @@ or perhaps, if feeling very Zen, the air around it...
 
 # [Semiconductors](https://en.wikipedia.org/wiki/Semiconductor)
 
-Semiconductor devices can display a range of useful properties such as passing current more easily in one direction than the other, showing variable resistance, and sensitivity to light or heat. Because the electrical properties of a semiconductor material can be modified by controlled addition of impurities, or by the application of electrical fields or light, devices made from semiconductors can be used for amplification, switching, and energy conversion.
+Semiconductor devices display a range of properties such as passing current more easily in one direction than the other, showing variable resistance, and sensitivity to light or heat. Because the electrical properties of a semiconductor material can be modified by controlled addition of impurities, or by the application of electrical fields or light, devices made from semiconductors can be used for amplification, switching, and energy conversion.
 
-The modern understanding of the properties of a semiconductor relies on quantum physics to explain the movement of electrons and holes (collectively known as "charge carriers") in a crystal lattice.[2] Doping greatly increases the number of charge carriers within the crystal. When a doped semiconductor contains mostly free holes it is called "p-type", and when it contains mostly free electrons it is known as "n-type". The semiconductor materials used in electronic devices are doped under precise conditions to control the concentration and regions of p- and n-type dopants. A single semiconductor crystal can have many p- and n-type regions; the p–n junctions between these regions are responsible for the useful electronic behavior.
+The modern understanding of the properties of a semiconductor relies on quantum physics to explain the movement of electrons and holes (collectively known as "charge carriers") within a crystal lattice structure.
+
+# [That's Dope](https://en.wikipedia.org/wiki/Semiconductor#Doping)
+
+The conductivity of semiconductors may easily be modified by introducing impurities into their crystal lattice structure. The process of adding controlled impurities to a semiconductor is known as doping. The amount of impurity, or dopant, added to an intrinsic (pure) semiconductor varies its level of conductivity. Doped semiconductors are referred to as extrinsic. By adding impurity to the pure semiconductors, the electrical conductivity may be varied by factors of thousands or millions.
+
+![Dope](http://www.mpoweruk.com/images/lattice.gif)
+
+Doping greatly increases the number of charge carriers within the crystal. When a doped semiconductor contains mostly free holes it is called "p-type", and when it contains mostly free electrons it is known as "n-type". The semiconductor materials used in electronic devices are doped under precise conditions to control the concentration and regions of p- and n-type dopants. A single semiconductor crystal can have many p- and n-type regions; the p–n junctions between these regions are responsible for the useful electronic behavior.
 
 ![Semi](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/N_and_p_doping.jpg/300px-N_and_p_doping.jpg)
 
@@ -38,11 +46,7 @@ N-type semiconductors have a larger electron concentration than hole concentrati
 
 As opposed to n-type semiconductors, p-type semiconductors have a larger hole concentration than electron concentration. The phrase 'p-type' refers to the positive charge of the hole. In p-type semiconductors, holes are the majority carriers and electrons are the minority carriers. P-type semiconductors are created by doping an intrinsic semiconductor with acceptor impurities (or doping a n-type semiconductor). A common p-type dopant for silicon is boron. For p-type semiconductors the Fermi level is below the intrinsic Fermi level and lies closer to the valence band than the conduction band.
 
-# [That's Dope](https://en.wikipedia.org/wiki/Semiconductor#Doping) (Doped Semiconductors)
-
-The conductivity of semiconductors may easily be modified by introducing impurities into their crystal lattice. The process of adding controlled impurities to a semiconductor is known as doping. The amount of impurity, or dopant, added to an intrinsic (pure) semiconductor varies its level of conductivity. Doped semiconductors are referred to as extrinsic. By adding impurity to the pure semiconductors, the electrical conductivity may be varied by factors of thousands or millions.
-
-![Dope](http://www.mpoweruk.com/images/lattice.gif)
+# P N Junction, What's your Function?
 
 ## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Basic-Electronics-Concepts)
 
