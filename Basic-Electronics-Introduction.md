@@ -1,6 +1,6 @@
-+ In order to make sure everyone starts on the same page, we’ll briefly cover some basic concepts in physics, mathematics, and electronics 
++ In order to make sure everyone starts on the same page, we’ll briefly cover some basic concepts in physics, mathematics, and electronics. We are not going to get very heavy into the matth or physics here - I'll have extra links below, if you really want the hard-core, nityy-gritty stuff.
 
-+ If you are already familiar with these basics, feel free to skip ahead
++ If you are already familiar with these basics, please feel free to skip ahead, check the index.
 
 + For many people, electronics are literally a “black box”, that they interact with daily, but don't really understand. Let's open the lid, void the warranty, 
 and have a look inside...
