@@ -1,4 +1,4 @@
-In general, [Passive Circuits](https://en.wikipedia.org/wiki/Passivity_(engineering)) are ones that only consume energy,
+[Passive Circuits](https://en.wikipedia.org/wiki/Passivity_(engineering)) are those that only consume energy,
 and are incapable of providing gain or amplification. A circuit that can generate energy, or provide gain or amplification is known as an [Active Circuit](http://www.allaboutcircuits.com/textbook/semiconductors/chpt-1/active-versus-passive-devices/).
 
 # [Resistors](https://en.wikipedia.org/wiki/Resistor)
