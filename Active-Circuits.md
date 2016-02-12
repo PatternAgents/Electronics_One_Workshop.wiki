@@ -20,6 +20,7 @@ This is the basis of how all integrated circuits function.
 
 These are called Active Circuits because they can amplify voltage or current, not just consume it.
 For example, here is a very simple amplifier circuit, that could be used to drive a small speaker.
+It uses a single MOSFET transistor and a few resistors and capacitors, can you follow it's operation?
 
 ![amp](http://www.antonine-education.co.uk/Pages/Electronics_2/Amplifiers/Power_amps/MOSFET_01.gif)
 
