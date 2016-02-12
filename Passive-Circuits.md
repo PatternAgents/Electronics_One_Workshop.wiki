@@ -14,8 +14,8 @@ A [Capacitor](https://en.wikipedia.org/wiki/Capacitor) is a passive two-terminal
 
 ![Capacitor](https://www.ibiblio.org/kuphaldt/electricCircuits/Ref/01049.png) 
 
-Since a [Capacitor](https://en.wikipedia.org/wiki/Capacitor) has an insulator in the middle, it is essentially an "Open-circuit](https://en.wikipedia.org/wiki/Electrical_network) to [Direct Current](https://en.wikipedia.org/wiki/Direct_current), and so, we can use a [Capacitor](https://en.wikipedia.org/wiki/Capacitor)
-to block [Direct Current](https://en.wikipedia.org/wiki/Direct_current) and only aloow [Alternating Current](https://en.wikipedia.org/wiki/Alternating_current) to pass.
+Since a [Capacitor](https://en.wikipedia.org/wiki/Capacitor) has an insulator in the middle, it is essentially an [open-circuit](https://en.wikipedia.org/wiki/Electrical_network) to [Direct Current](https://en.wikipedia.org/wiki/Direct_current), and so, we can use a [Capacitor](https://en.wikipedia.org/wiki/Capacitor)
+to block [Direct Current](https://en.wikipedia.org/wiki/Direct_current) and to only allow [Alternating Current](https://en.wikipedia.org/wiki/Alternating_current) to pass.
 
 When it comes to [Direct Current](https://en.wikipedia.org/wiki/Direct_current), think of a [Capacitor](https://en.wikipedia.org/wiki/Capacitor) as [Gandalf](https://en.wikipedia.org/wiki/Gandalf), "You Shall Not Pass!".  Where [Alternating Current](https://en.wikipedia.org/wiki/Alternating_current) is concerned, the [Capacitor](https://en.wikipedia.org/wiki/Capacitor) is more friendly. 
 
