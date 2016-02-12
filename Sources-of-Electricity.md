@@ -73,7 +73,7 @@ Solar power is the conversion of sunlight into electricity, either directly usin
 
 The schematic symbol for a photo-voltaic solar cell is show below:
 
-![SolarCell](https://en.wikipedia.org/wiki/File:Photovoltaic-cell.png)
+![SolarCell](https://upload.wikimedia.org/wikipedia/en/f/f2/Photovoltaic-cell.png)
 
 ## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Conductors)
 
