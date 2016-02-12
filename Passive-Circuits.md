@@ -21,7 +21,7 @@ to block [Direct Current](https://en.wikipedia.org/wiki/Direct_current) and to o
 
 When it comes to [Direct Current](https://en.wikipedia.org/wiki/Direct_current), think of a [Capacitor](https://en.wikipedia.org/wiki/Capacitor) as [Gandalf](https://en.wikipedia.org/wiki/Gandalf), "You Shall Not Pass!".  Where [Alternating Current](https://en.wikipedia.org/wiki/Alternating_current) is concerned, the [Capacitor](https://en.wikipedia.org/wiki/Capacitor) is more friendly. 
 
-This [Capacitance Simulator Applet] (http://www4.uwsp.edu/physastr/kmenning/flash/AF_3309.swf) will allow you to visualize changing voltage, current and resistance, with an Alternating Current input.
+This [Capacitance Simulator Applet](http://www4.uwsp.edu/physastr/kmenning/flash/AF_3309.swf) will allow you to visualize changing voltage, current and resistance, with an Alternating Current input.
 
 # [Inductors](https://en.wikipedia.org/wiki/Inductor)
 An [Inductor](https://en.wikipedia.org/wiki/Inductor) is a passive two-terminal electrical component which stores Energy in a magnetic field. 
@@ -35,6 +35,7 @@ The schematic symbol for an [Inductor](https://en.wikipedia.org/wiki/Inductor) i
 
 Inductance, the ratio of the voltage to the rate of change of current, which has units of henries (H). Inductors have values that typically range from 1 µH (10−6H) to 1 H. Many inductors have a magnetic core made of iron or ferrite inside the coil, which serves to increase the magnetic field and thus the inductance.
 
+This [Inductance Simulator Applet](http://www4.uwsp.edu/physastr/kmenning/flash/AF_3306.swf) will allow you to visualize changing voltage, current and resistance, with an Alternating Current input.
 
 
 # [Transformers](https://en.wikipedia.org/wiki/Transformer)
