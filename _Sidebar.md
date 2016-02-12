@@ -13,9 +13,8 @@
 + [Conductors, Insulators, and Semiconductors](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Conductors,-Insulators,-and-Semiconductors)
 + [Basic Electronics Concepts](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Basic-Electronics-Concepts)  
 + [Basic Schematic Symbols](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Basic-Schematic-Symbols)  
-+ [Ohm's Law](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Ohms-Law)  
-+ [AC~DC](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/AC-DC)  
-
++ [Ohm's Law](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Ohms-Law)
++ [AC~DC](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/AC-DC)
 + [More Schematic Symbols](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/More-Schematic-Symbols)
 + [Passive Circuits](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Passive-Circuits)
 + [Active Circuits](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Active-Circuits)
