@@ -37,10 +37,10 @@ When the number of electrons(-) and protons(+) are the same, they cancel out, an
 
 # [The Law of Charges](https://en.wikipedia.org/wiki/Coulomb%27s_law)
 
-So once materials are either positively or negatively [Ionized](https://en.wikipedia.org/wiki/Ionization),
-their [Electrostatic Fields](https://en.wikipedia.org/wiki/Electric_field#Electrostatic_fields) interact with each other.
+Once materials are either positively or negatively [Ionized](https://en.wikipedia.org/wiki/Ionization),
+their [Electrostatic Fields](https://en.wikipedia.org/wiki/Electric_field#Electrostatic_fields) can interact with each other.
 
-So, you likely remember these from school:
+So, you likely remember these basic rules from school:
 
 1) Like Charges repel each other
 
@@ -50,7 +50,7 @@ You'll understand this a bit better after we discuss [Electricity and Magnetism]
 
 # [Counting Charge](https://en.wikipedia.org/wiki/Coulomb%27s_law)
 
-The amount of charge transferred between individual atoms is too small to work with, so we use a unit of measure known as the [Coulomb](https://en.wikipedia.org/wiki/Coulomb%27s_law), which is 6.24 x 10(18th) electrons, by the way. If you hear of someone [Energy Harvesting](https://en.wikipedia.org/wiki/Energy_harvesting) very small amounts of energy (i.e. from vibration, walking, etc.) they might refer to [Coulomb Counting](https://en.wikipedia.org/wiki/Coulomb%27s_law) such small amounts of energy. 
+The amount of charge transferred between individual atoms is too small a number to work with, so we use a unit of measure known as the [Coulomb](https://en.wikipedia.org/wiki/Coulomb%27s_law), which is 6.24 x 10(18th) electrons, by the way. If you hear of someone [Energy Harvesting](https://en.wikipedia.org/wiki/Energy_harvesting) very small amounts of energy (i.e. from vibration, walking, etc.) they might refer to [Coulomb Counting](https://en.wikipedia.org/wiki/Coulomb%27s_law) such small amounts of energy. 
 
 # [Covalent Bonding](https://en.wikipedia.org/wiki/Covalent_bond)
 
