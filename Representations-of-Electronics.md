@@ -20,8 +20,8 @@
 
 # Different Strokes for Different Folks
 
-AS you start to see more electronics and schematic diagrams, you will start to see there are many different
-writing styles, just like writing prose (or computer code). There are many different styles, from basic to highly pictorial. It's more a matter of personal style.
+As you encounter more electronics circuits and schematic diagrams, you will start to see there are many different
+writing styles, just like writing prose (or computer code). There are many different styles, from basic sketch to highly pictorial. It's more a matter of personal style.
 
 ![Pictoral](http://www.deskontrol.net/descargas/proyectos/controlador-dmx/arduino-dmx-controller.png)
 
