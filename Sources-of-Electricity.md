@@ -25,7 +25,10 @@ If you have ever used a [lemon, or grapefruit to generate electricity](https://e
 
 There are many different chemical reactions possible that will generate electricity, as this [list of battery types](https://en.wikipedia.org/wiki/List_of_battery_types) shows. The most common is the [Lead Acid Battery](https://en.wikipedia.org/wiki/Lead%E2%80%93acid_battery) found in almost all cars and trucks, accounting for almost half of all batteries worldwide. Newer battery types such as [Lithium-Ion](https://en.wikipedia.org/wiki/Lithium-ion_battery) have a greater [power density](https://en.wikipedia.org/wiki/Power_density), and are the fastest growing [battery type](https://en.wikipedia.org/wiki/List_of_battery_types).
 
-![Battery](http://www.odec.ca/projects/2006/glaz6j2/battery_encarta.JPG)
+Below is a basic schematic symbol for a battery, you'll see the long side is the positive(+) side.
+We typically use the same schematic symbol for all battery types, and specifiy the type as a parameter of the symbol.
+
+![BatterySymbol](https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Battery_symbol2.svg/110px-Battery_symbol2.svg.png)
 
 I've worked with a great variety of batteries, mostly for my electric vehicles, and we have [DIY Instructions](http://www.moxon.com/2010/diy_battery/) for building your own battery system, for your large robot or electric bike.
  
