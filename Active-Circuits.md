@@ -18,6 +18,11 @@ You can think of the [MOSFET](https://en.wikipedia.org/wiki/Transistor#Bipolar_j
 as simple switch, when the Gate pin of the [MOSFET](https://en.wikipedia.org/wiki/Transistor#Bipolar_junction_transistor_.28BJT.29) is active, then current is allowed to flow from the Source pin to the Drain pin of the [MOSFET](https://en.wikipedia.org/wiki/Transistor#Bipolar_junction_transistor_.28BJT.29).
 This is the basis of how all integrated circuits function.
 
+These are called Active Circuits because they can amplify voltage or current, not just consume it.
+For example, here is a very simple amplifier circuit, that could be used to drive a small speaker.
+
+![amp](http://www.antonine-education.co.uk/Pages/Electronics_2/Amplifiers/Power_amps/MOSFET_01.gif)
+
 ## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Logic-Circuits)
 
 ==========================
