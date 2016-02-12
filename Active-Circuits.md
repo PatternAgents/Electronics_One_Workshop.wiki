@@ -8,7 +8,7 @@ There are many types of transistors, but the most common are [Bipolar Junction T
 
 ![BJT](https://s-media-cache-ak0.pinimg.com/originals/a0/cc/19/a0cc19b9830bef0524efba6e29df9e97.jpg)
 
-The The schematic symbols for [Metal Oxide Semiconductor Field Effect Transistors](https://en.wikipedia.org/wiki/Transistor#Bipolar_junction_transistor_.28BJT.29) are shown as:
+The schematic symbols for [Metal Oxide Semiconductor Field Effect Transistors](https://en.wikipedia.org/wiki/Transistor#Bipolar_junction_transistor_.28BJT.29) are shown as:
 
 ![fets](http://i.stack.imgur.com/0H1di.png)
 
