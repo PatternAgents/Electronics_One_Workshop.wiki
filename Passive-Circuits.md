@@ -1,5 +1,5 @@
 In general, [Passive Circuits](https://en.wikipedia.org/wiki/Passivity_(engineering)) are ones that only consume energy,
-and are incapable or gain or amplification. A circuit that can generate energy, or provide gain or amplification is known as an [Active Circuit](http://www.allaboutcircuits.com/textbook/semiconductors/chpt-1/active-versus-passive-devices/).
+and are incapable of providing gain or amplification. A circuit that can generate energy, or provide gain or amplification is known as an [Active Circuit](http://www.allaboutcircuits.com/textbook/semiconductors/chpt-1/active-versus-passive-devices/).
 
 + So far, we have only talked about a single passive circuit component, the [Resistor {R}](https://en.wikipedia.org/wiki/Resistor). Well, what about [wire](https://en.wikipedia.org/wiki/Wire) you ask? Isn't that conductor considered a component? Sure it is, and when it gets long enough it begins to add [resistance](https://en.wikipedia.org/wiki/Electrical_resistance_and_conductance) as well. But in general, we'll consider our [wire](https://en.wikipedia.org/wiki/Wire) to be "perfect" in order to simplify our circuit analysis.
 
