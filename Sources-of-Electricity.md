@@ -57,6 +57,8 @@ The piezoelectric effect converts mechanical strain into electric current or vol
 
 Most piezoelectric electricity sources produce power on the order of milliwatts, too small for powering any large system applications; but enough for some small hand-held devices, such as a self-winding wrist-watches or exercise monitor. 
 
+The schematic symbol for the [Piezoelectric](https://en.wikipedia.org/wiki/Energy_harvesting#Piezoelectric) source is the same as that of a [Crystal](https://en.wikipedia.org/wiki/Crystal_oscillator), as they are similarly constructed.
+
 #  <a name="Solar Power" href="https://en.wikipedia.org/wiki/Solar_power">Solar Power</a>  
 
 Solar power is the conversion of sunlight into electricity, either directly using [photovoltaics](https://en.wikipedia.org/wiki/Photovoltaics), or indirectly using [concentrated solar power](https://en.wikipedia.org/wiki/Concentrated_solar_power) (CSP). [Concentrated solar power](https://en.wikipedia.org/wiki/Concentrated_solar_power) systems use lenses or mirrors and tracking systems to focus a large area of sunlight into a small beam. Photovoltaics convert light into an electric current using the [photovoltaic effect](https://en.wikipedia.org/wiki/Photovoltaics).
