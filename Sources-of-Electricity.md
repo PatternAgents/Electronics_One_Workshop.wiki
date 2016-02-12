@@ -48,6 +48,10 @@ The schematic symbol for a fuel cell is shown below:
 typically through the use of a [steam turbine](https://en.wikipedia.org/wiki/Steam_turbine). The [BioLite](http://www.biolitestove.com/products/biolite-campstove) series is an excellent example of what can be done on a small scale for thermal electricity generation.
 
 ![BioLite](http://cdn.shopify.com/s/files/1/0666/9741/products/CampStove_1_5c9df380-f957-4ae9-bd55-059fc974f6d1_large.jpeg)
+
+The schematic symbol for a power generator (general) is as follows:
+
+![Gen](https://www.ibiblio.org/kuphaldt/electricCircuits/Ref/01045.png)
   
 #  <a name="Mechanical Action" href="https://www.howtosmile.org/resource/smile-000-000-002-823">Mechanical Action</a>
 
