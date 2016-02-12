@@ -10,7 +10,7 @@ An individual function is referred to as a [Logic Gate](https://en.wikipedia.org
 
 We summarize the operation of Logic gates in something known as a "truth table", the equations of which can be solved using [Boolean Algebra](https://en.wikipedia.org/wiki/Boolean_algebra) 
 
-![truthtable[(https://vicgrout.files.wordpress.com/2014/07/truthtables.gif)
+![truthtable](https://vicgrout.files.wordpress.com/2014/07/truthtables.gif)
 
 ## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Microcontroller-Circuits)
 
