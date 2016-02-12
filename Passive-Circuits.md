@@ -20,14 +20,18 @@ to block [Direct Current](https://en.wikipedia.org/wiki/Direct_current) and to o
 When it comes to [Direct Current](https://en.wikipedia.org/wiki/Direct_current), think of a [Capacitor](https://en.wikipedia.org/wiki/Capacitor) as [Gandalf](https://en.wikipedia.org/wiki/Gandalf), "You Shall Not Pass!".  Where [Alternating Current](https://en.wikipedia.org/wiki/Alternating_current) is concerned, the [Capacitor](https://en.wikipedia.org/wiki/Capacitor) is more friendly. 
 
 # [Inductors](https://en.wikipedia.org/wiki/Inductor)
-An [Inductor](https://en.wikipedia.org/wiki/Inductor) is a passive two-terminal electrical component which stores Energy in a magnetic field. It consists of a conductor such as a wire, usually wound into a coil shape. Energy is stored in a magnetic field in the coil as long as the current flows. When the current flowing through an inductor changes, the time-varying magnetic field induces a voltage in the conductor, according to Faraday’s law of electromagnetic induction. 
+An [Inductor](https://en.wikipedia.org/wiki/Inductor) is a passive two-terminal electrical component which stores Energy in a magnetic field. 
+
+![Magfield](https://i0.wp.com/www.bugman123.com/Physics/Solenoid.gif)
+
+It consists of a conductor such as a wire, usually wound into a coil shape. Energy is stored in a magnetic field in the coil as long as the current flows. When the current flowing through an inductor changes, the time-varying magnetic field induces a voltage in the conductor, according to Faraday’s law of electromagnetic induction. 
 The schematic symbol for an [Inductor](https://en.wikipedia.org/wiki/Inductor) is:
 
 ![Inductor](https://www.ibiblio.org/kuphaldt/electricCircuits/Ref/01050.png) 
 
 Inductance, the ratio of the voltage to the rate of change of current, which has units of henries (H). Inductors have values that typically range from 1 µH (10−6H) to 1 H. Many inductors have a magnetic core made of iron or ferrite inside the coil, which serves to increase the magnetic field and thus the inductance.
 
-![Magfield](https://i0.wp.com/www.bugman123.com/Physics/Solenoid.gif)
+
 
 # [Transformers](https://en.wikipedia.org/wiki/Transformer)
 
