@@ -15,9 +15,9 @@ Don't worry, we'll explain each of these in more detail as we go along.
   * Resistance   - analogous to the effective diameter of the pipe  
 
 See, you already have an intrinsic understanding of these physical concepts:
-+ a bigger pipe can carry more water, and a bigger wire can carry more electric current
-+ a clogged pipe has more resistance to the flow of water, an imperfect wire has more resistance to the flow of electric current
-+ a broken pipe delivers no water, as a broken wire delivers no electric current
++ a bigger pipe can carry more water, just as a bigger wire can carry more electric current
++ a clogged pipe has more resistance to the flow of water, just as an imperfect wire has more resistance to the flow of electric current
++ a broken pipe delivers no water, just as a broken wire (an "open" circuit) delivers no electric current
 
 Now you just need to learn the terms and symbols to “speak” electronics properly. 
 
