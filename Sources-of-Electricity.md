@@ -38,6 +38,10 @@ A fuel cell is a device that converts the chemical energy from a fuel into elect
 
 ![FuelCell](https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Solid_oxide_fuel_cell_protonic.svg/220px-Solid_oxide_fuel_cell_protonic.svg.png)
 
+The schematic symbol for a fuel cell is shown below:
+
+![FuelCell](http://faculty.washington.edu/stuve/figs2/fc_pem.gif)
+
 #  <a name="Thermal Action" href="https://en.wikipedia.org/wiki/Thermal_power_station">Thermal Action</a>  
 
 [Thermal action](https://en.wikipedia.org/wiki/Thermal_power_station) can also be used to generate electricity,
