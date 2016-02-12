@@ -1,8 +1,19 @@
-+ Circuits can behave differently when [Alternating Current](https://en.wikipedia.org/wiki/Alternating_current) and [Direct Current](https://en.wikipedia.org/wiki/Direct_current) are applied to them.
+In general [Passive Circuits](https://en.wikipedia.org/wiki/Passivity_(engineering)) are ones that only consume energy,
+and are incapable or gain or amplification. A circuit that can generate energy, or provide gain or amplification is known as an [Active Circuit](http://www.allaboutcircuits.com/textbook/semiconductors/chpt-1/active-versus-passive-devices/).
 
-+ So far, we have only talked about a single circuit component, the [Resistor {R}](https://en.wikipedia.org/wiki/Resistor). Well, what about [wire](https://en.wikipedia.org/wiki/Wire) you ask? Isn't that a component? Sure it is, and when it gets long enough it begins to add [resistance](https://en.wikipedia.org/wiki/Electrical_resistance_and_conductance) as well. But in general, we'll consider our [wire](https://en.wikipedia.org/wiki/Wire) to be "perfect" in order to simplify our circuit analysis.
++ So far, we have only talked about a single passive circuit component, the [Resistor {R}](https://en.wikipedia.org/wiki/Resistor). Well, what about [wire](https://en.wikipedia.org/wiki/Wire) you ask? Isn't that conductor considered a component? Sure it is, and when it gets long enough it begins to add [resistance](https://en.wikipedia.org/wiki/Electrical_resistance_and_conductance) as well. But in general, we'll consider our [wire](https://en.wikipedia.org/wiki/Wire) to be "perfect" in order to simplify our circuit analysis.
 
-+ But there are other physical factors to be considered, namely [Capacitance{C}](https://en.wikipedia.org/wiki/Capacitor) and [Inductance{H}](https://en.wikipedia.org/wiki/Inductor).
+# [Capacitors](https://en.wikipedia.org/wiki/Capacitor)
+
+A capacitor is a passive two-terminal electrical component that stores electrical energy temporarily in an electric field. The forms of practical capacitors vary widely, but all contain at least two electrical conductors (plates) separated by a dielectric (i.e. an insulator that can store energy by becoming polarized). The schematic symbol for a capacitor is:
+
+![Capacitor](https://www.ibiblio.org/kuphaldt/electricCircuits/Ref/01049.png) 
+
+# [Inductors](https://en.wikipedia.org/wiki/Inductor)
+
+The schematic symbol for an [Inductor](https://en.wikipedia.org/wiki/Inductor) is:
+
+![Inductor](https://www.ibiblio.org/kuphaldt/electricCircuits/Ref/01050.png) 
 
 ## [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Active-Circuits)
 
