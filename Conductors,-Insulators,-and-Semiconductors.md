@@ -46,7 +46,9 @@ N-type semiconductors have a larger electron concentration than hole concentrati
 
 As opposed to n-type semiconductors, p-type semiconductors have a larger hole concentration than electron concentration. The phrase 'p-type' refers to the positive charge of the hole. In p-type semiconductors, holes are the majority carriers and electrons are the minority carriers. P-type semiconductors are created by doping an intrinsic semiconductor with acceptor impurities (or doping a n-type semiconductor). A common p-type dopant for silicon is boron. For p-type semiconductors the Fermi level is below the intrinsic Fermi level and lies closer to the valence band than the conduction band.
 
-# P N Junction, What's your Function?
+# [P-N Junction, What's your Function?](https://en.wikipedia.org/wiki/P%E2%80%93n_junction)
+
+![pn](https://upload.wikimedia.org/wikipedia/commons/7/79/PN_diode_with_electrical_symbol.svg)
 
 ## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Basic-Electronics-Concepts)
 
