@@ -6,7 +6,7 @@
 and have a look inside...
 
 
-## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Energy-Matters)
+## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Representations-of-Electronics)
 
 ![Arduino in Box](http://www.microbot.it/images/ebay/Arduino-Box4.jpg)
 --------------------------------------------------------
