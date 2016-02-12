@@ -19,3 +19,5 @@ Try this [MOSFET Simulator](http://www-g.eng.cam.ac.uk/mmg/teaching/linearcircui
 
 ==========================
 ## Further (Links)
+
++ [Transistor Video](https://www.youtube.com/watch?v=Te5YYVZiOKs)
