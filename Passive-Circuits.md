@@ -10,12 +10,12 @@ The schematic symbols for various resistor type are shown below:
 
 # [Capacitors](https://en.wikipedia.org/wiki/Capacitor)
 
-A capacitor is a passive two-terminal electrical component that stores electrical energy temporarily in an electric field. The forms of practical capacitors vary widely, but all contain at least two electrical conductors (plates) separated by a dielectric (i.e. an insulator that can store energy by becoming polarized). The schematic symbol for a capacitor is:
+A capacitor is a passive two-terminal electrical component that stores electrical energy temporarily in an electrostatic  field. The forms of practical capacitors vary widely, but all contain at least two electrical conductors (plates) separated by a dielectric (i.e. an insulator that can store energy by becoming polarized). The schematic symbol for a capacitor is:
 
 ![Capacitor](https://www.ibiblio.org/kuphaldt/electricCircuits/Ref/01049.png) 
 
 # [Inductors](https://en.wikipedia.org/wiki/Inductor)
-
+An [Inductor](https://en.wikipedia.org/wiki/Inductor) is a passive two-terminal electrical component which stores Energy in a magnetic field. It consists of a conductor such as a wire, usually wound into a coil shape. Energy is stored in a magnetic field in the coil as long as the current flows. When the current flowing through an inductor changes, the time-varying magnetic field induces a voltage in the conductor, according to Faraday’s law of electromagnetic induction. 
 The schematic symbol for an [Inductor](https://en.wikipedia.org/wiki/Inductor) is:
 
 ![Inductor](https://www.ibiblio.org/kuphaldt/electricCircuits/Ref/01050.png) 
