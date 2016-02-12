@@ -10,6 +10,8 @@
 
 + The final physical representation, known as the [Layout](https://en.wikipedia.org/wiki/Printed_circuit_board), is typically in the form of a etched, [Printed Circuit Board](https://en.wikipedia.org/wiki/Printed_circuit_board) which connects all the physical components together, usually with melted metals, known as [solder](https://en.wikipedia.org/wiki/Solder), during fabrication. We'll cover this process of converting from a [Schematic representation](https://en.wikipedia.org/wiki/Schematic) to a [Layout Representation](https://en.wikipedia.org/wiki/Printed_circuit_board) in detail, later on.
 
+![PCB](https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/PCB_design_and_realisation_smt_and_through_hole.png/250px-PCB_design_and_realisation_smt_and_through_hole.png)
+
 ## The Electronics Schematic is your Route Map
 
 + Sometimes is it easier to think of an electronics [schematic diagram](https://en.wikipedia.org/wiki/Schematic) as a map for the electrons, it describes where they will go, and the stops along the way 
