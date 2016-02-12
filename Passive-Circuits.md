@@ -27,6 +27,8 @@ The schematic symbol for an [Inductor](https://en.wikipedia.org/wiki/Inductor) i
 
 Inductance, the ratio of the voltage to the rate of change of current, which has units of henries (H). Inductors have values that typically range from 1 µH (10−6H) to 1 H. Many inductors have a magnetic core made of iron or ferrite inside the coil, which serves to increase the magnetic field and thus the inductance.
 
+![Magfield](https://i0.wp.com/www.bugman123.com/Physics/Solenoid.gif)
+
 # [Transformers](https://en.wikipedia.org/wiki/Transformer)
 
 A [Transformer](https://en.wikipedia.org/wiki/Transformer) is an electrical device that transfers electrical energy between two or more circuits through electromagnetic induction. Electromagnetic induction produces an electromotive force across a conductor which is exposed to time varying magnetic fields. Commonly, transformers are used to increase or decrease the voltages of alternating current in electric power applications. The schematic symbols for trasformers are shown below:
