@@ -50,10 +50,16 @@ Just as before we could wire our batteries in Series or in Parallel, now we have
 
 ![Series](http://www.math24.net/images/circuit1.jpg)
 
-To get an idea of how this circuit functions, try out this [Cool RLC Applet]
-(http://www4.uwsp.edu/physastr/kmenning/flash/AF_3313.swf) from the Univ. of Wisconsin, or that allows you to vary all the component values and visualize the response. Or this [Circuit Simulator](http://www.falstad.com/circuit/)
+This [Series RLC Simulator Applet](http://www4.uwsp.edu/physastr/kmenning/flash/AF_3313.swf) will allow you to visualize changing voltage, current and resistance, with an Alternating Current input. Or try this [Circuit Simulator](http://www.falstad.com/circuit/)
 
 ![Parallel](http://www.math24.net/images/circuit2.jpg)
+
+This [Parallel RLC Calculator Applet](http://hyperphysics.phy-astr.gsu.edu/hbase/electric/rlcpar.html#c1)
+will allow you to try out different component values and alternating current frequencies.
+
+I'm not going to get too deeply into circuit analysis or [Kirchhoff](https://en.wikipedia.org/wiki/Kirchhoff%27s_circuit_laws) laws, that is beyond the scope of
+this simple introduction, but we might might get to it in later/advanced classes.
+
 
 ## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Active-Circuits)
 
