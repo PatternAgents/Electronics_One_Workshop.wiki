@@ -23,7 +23,13 @@ The other [circuit topology](https://en.wikipedia.org/wiki/Topology_(electrical_
 So, if batteries in Series add their Voltages together, what do batteries in Parallel do?
 Well, they add their current (I) capacities together. So if each battery could provide 1.5 Amperes of current, then four (4) of them in Parallel would provide 4 x 1.5 Amps = 6 Amps total
  
-## [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Passive-Circuits)
+See, you are already reading schematic diagrams!
+
+# [Sources of Electricity](https://en.wikipedia.org/wiki/Electricity_generation)
+
+!{Sources](https://www.ibiblio.org/kuphaldt/electricCircuits/Ref/01045.png)
+
+## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Passive-Circuits)
 ===============================
 ## Further (Links)
 + [Sparkfun - How to Read a Schematic](https://learn.sparkfun.com/tutorials/how-to-read-a-schematic)
