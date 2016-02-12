@@ -56,6 +56,12 @@ What they created first, was a [Diode](https://en.wikipedia.org/wiki/Diode#Semic
 
 ![pn](https://upload.wikimedia.org/wikipedia/commons/7/79/PN_diode_with_electrical_symbol.svg)
 
+#[The BJT](https://en.wikipedia.org/wiki/Bipolar_junction_transistor) Bipolar Junction Transistors
+
+Okay, so if one(1) junction makes [the Diode](https://en.wikipedia.org/wiki/Diode#Semiconductor_diodes)
+what does two(2) junctions get us? Well, that is the first transistor, the [BJT](https://en.wikipedia.org/wiki/Bipolar_junction_transistor) (Bipolar Junction Transistor).
+
+![BJT](https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/NPN_BJT_Basic_Operation_%28Active%29.svg/300px-NPN_BJT_Basic_Operation_%28Active%29.svg.png)
 ## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Basic-Electronics-Concepts)
 
 ==================================
