@@ -15,8 +15,8 @@ The schematic symbols for [MOSFETs](https://en.wikipedia.org/wiki/Transistor#Bip
 Try this [MOSFET Simulator](http://www-g.eng.cam.ac.uk/mmg/teaching/linearcircuits/loader.swf?device=mosfet.swf) to visulize the operation of a MOSFET, or this [MOSFET Video](https://www.youtube.com/watch?v=tz62t-q_KEc),
 
 You can think of the [MOSFET](https://en.wikipedia.org/wiki/Transistor#Bipolar_junction_transistor_.28BJT.29)
-as simple switch, when the Gate pin of the [MOSFET](https://en.wikipedia.org/wiki/Transistor#Bipolar_junction_transistor_.28BJT.29) is active, then current is allow to flow from the Source pin to the Drain pin of the [MOSFET](https://en.wikipedia.org/wiki/Transistor#Bipolar_junction_transistor_.28BJT.29).
-This is the basis of all integrated circuits really.
+as simple switch, when the Gate pin of the [MOSFET](https://en.wikipedia.org/wiki/Transistor#Bipolar_junction_transistor_.28BJT.29) is active, then current is allowed to flow from the Source pin to the Drain pin of the [MOSFET](https://en.wikipedia.org/wiki/Transistor#Bipolar_junction_transistor_.28BJT.29).
+This is the basis of how all integrated circuits function.
 
 ## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Logic-Circuits)
 
