@@ -1,6 +1,18 @@
 An active circuit is any type of circuit component with the ability to electrically control electron flow (electricity controlling electricity). In order for a circuit to be properly called electronic, it must contain at least one active device. Components incapable of controlling current by means of another electrical signal are known as passive devices. Resistors, capacitors, inductors, transformers, and even diodes are all considered passive devices. 
 
-## [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Logic-Circuits)
+# [Transistors](https://en.wikipedia.org/wiki/Transistor)
+
+A [Transistor](https://en.wikipedia.org/wiki/Transistor) is a semiconductor device used to amplify or switch electronic signals and electrical power. It is composed of semiconductor material with at least three terminals for connection to an external circuit. A voltage or current applied to one pair of the transistor's terminals changes the current through another pair of terminals. Because the controlled (output) power can be higher than the controlling (input) power, a transistor can amplify a signal. Today, some transistors are packaged individually, but many more are found embedded in integrated circuits.
+
+There are many types of transistors, but the most common are [Bipolar Junction Transistors](https://en.wikipedia.org/wiki/Transistor#Bipolar_junction_transistor_.28BJT.29) and [Metal Oxide Semiconductor Field Effect Transistors](https://en.wikipedia.org/wiki/Transistor#Bipolar_junction_transistor_.28BJT.29), known as MOSFETs, or just "FETs" for short.  The schematic symbols for [Bipolar Junction Transistors](https://en.wikipedia.org/wiki/Transistor#Bipolar_junction_transistor_.28BJT.29) are shown below:
+
+![BJT](https://s-media-cache-ak0.pinimg.com/originals/a0/cc/19/a0cc19b9830bef0524efba6e29df9e97.jpg)
+
+The The schematic symbols for [Metal Oxide Semiconductor Field Effect Transistors](https://en.wikipedia.org/wiki/Transistor#Bipolar_junction_transistor_.28BJT.29) are shown as:
+
+![fets](http://i.stack.imgur.com/0H1di.png)
+
+## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Logic-Circuits)
 
 ==========================
 ## Further (Links)
