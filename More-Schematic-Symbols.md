@@ -13,8 +13,8 @@ First we will wire them together in Series (i.e. end to end), as shown below, wi
 
 ![Series](http://sub.allaboutcircuits.com/images/00273.png)
 
-Now batteries wired in [Series](https://en.wikipedia.org/wiki/Series_and_parallel_circuits#Cells_and_batteries_2) add their [voltages](https://en.wikipedia.org/wiki/Voltage) together. So if the four batteries shown above are our normal AA,AAA, C, D, etc battery cells,
-then each one if 1.5 Volts - so together they would be 4 x 1.5 Volts = 6 Volts total.
+Now batteries wired in [Series](https://en.wikipedia.org/wiki/Series_and_parallel_circuits#Cells_and_batteries_2) add their [voltages](https://en.wikipedia.org/wiki/Voltage) together. So if the four batteries shown above are our normal AA,AAA, C, D, etc. battery cells,
+then each cell is 1.5 Volts - so together they would be 4 x 1.5 Volts = 6 Volts total.
 
 The other [circuit topology](https://en.wikipedia.org/wiki/Topology_(electrical_circuits)) we can use wires our batteries in [Parallel](https://en.wikipedia.org/wiki/Topology_(electrical_circuits)#Series_and_parallel_topologies), as shown below.
 
