@@ -5,14 +5,24 @@ Earlier we covered a few very basic schematic symbols for several resistor types
 
 ![BatterySymbol](https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Battery_symbol2.svg/110px-Battery_symbol2.svg.png)
 
-Now, when you wire a couple of batteries together, you have two options for connecting them together, called Series and Parallel, respectively. First we will wire them together in Series (i.e. end to end), as shown below, with a single resistor acting as a load. What does this schematic do? Well nothing actually, the resistor would dissipate energy as heat. (okay so it's just a heater, then...)
+# [Series and Parallel](https://en.wikipedia.org/wiki/Series_and_parallel_circuits)
+
+Now, when you wire a couple of batteries together, you have two options for connecting them together, called [Series and Parallel](https://en.wikipedia.org/wiki/Series_and_parallel_circuits), respectively. 
+
+First we will wire them together in Series (i.e. end to end), as shown below, with a single resistor acting as a load. What does this schematic do? Well nothing actually, the resistor would dissipate energy as heat. (okay so it's just a heater, then...)
 
 ![Series](http://sub.allaboutcircuits.com/images/00273.png)
 
-Or they can be wired in Parallelm, as shown below.
+Now batteries wired in [Series](https://en.wikipedia.org/wiki/Series_and_parallel_circuits#Cells_and_batteries_2) add their voltage together. So if the four batteries shown above are our normal AA,AAA, C, D, etc battery cells,
+then each one if 1.5 Volts - so together they would be 4 x 1.5 Volts = 6 Volts total.
+
+The other [circuit topology](https://en.wikipedia.org/wiki/Topology_(electrical_circuits)) we can use is to wire our batteries in Parallel, as shown below.
 
 ![Parallel](http://sub.allaboutcircuits.com/images/00274.png)
 
+So, if batteries in Series add their Voltages together, what do batteries in Parallel do?
+Well, they add their current (I) capacities together. So if each battery could provide 1.5 Amperes of current, then four (4) of them in Parallel would provide 4 x 1.5 Amps = 6 Amps total
+ 
 ## [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Passive-Circuits)
 ===============================
 ## Further (Links)
