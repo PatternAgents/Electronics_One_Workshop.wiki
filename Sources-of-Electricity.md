@@ -40,7 +40,9 @@ I've worked with a great variety of batteries, mostly for my electric vehicles, 
  
 ##  <a name="Fuel Cells" href="https://en.wikipedia.org/wiki/Fuel_cell">Fuel Cells</a>  
 
-A fuel cell is a device that converts the chemical energy from a fuel into electricity through a chemical reaction of positively charged hydrogen ions with oxygen or another oxidizing agent.[1] Fuel cells are different from batteries in that they require a continuous source of fuel and oxygen or air to sustain the chemical reaction, whereas in a battery the chemicals present in the battery react with each other to generate an electromotive force (emf). Fuel cells can produce electricity continuously for as long as these inputs are supplied. Early on, fuel cells were only used by NASA, and other high-end missions, however now they are becoming [commercially available](http://www.doosanfuelcell.com/en/main.do).
+A fuel cell is a device that converts the chemical energy from a fuel into electricity through a chemical reaction of positively charged hydrogen ions with oxygen or some other oxidizing agent. Fuel cells are different from batteries in that they require a continuous source of fuel and oxygen or air to sustain the chemical reaction. Fuel cells can produce electricity continuously only for as long as these fuel inputs are supplied. 
+
+Early on, fuel cells were only used by NASA, and other high-end, space missions, however now they are becoming [commercially available](http://www.doosanfuelcell.com/en/main.do), and system that "crack" Propane of Natural Gas into Hydrogen and Oxygen will fuel the cell.
 
 ![FuelCell](https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Solid_oxide_fuel_cell_protonic.svg/220px-Solid_oxide_fuel_cell_protonic.svg.png)
 
