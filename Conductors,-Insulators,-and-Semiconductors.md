@@ -11,7 +11,7 @@ In physics and electrical engineering, a conductor is an object or type of mater
 In metals such as copper or aluminum, the mobile charged particles are electrons. Positive charges may also be mobile, such as the cationic electrolyte(s) of a battery, or the mobile protons of the proton conductor of a fuel cell. Insulators are non-conducting materials with few mobile charges that support only insignificant electric currents.
 
 The schematic symbol for a conductor is just a straight line (i.e. a wire). It is customary to put a "dot" between two
-wires that are connected, and omit the "dot" if they merly cross each other.
+wires that are connected, and omit the "dot" if they merely cross each other.
 
 ![Wire](https://www.ibiblio.org/kuphaldt/electricCircuits/Ref/01047.png)
 
