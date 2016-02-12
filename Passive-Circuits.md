@@ -57,8 +57,8 @@ This [Series RLC Simulator Applet](http://www4.uwsp.edu/physastr/kmenning/flash/
 This [Parallel RLC Calculator Applet](http://hyperphysics.phy-astr.gsu.edu/hbase/electric/rlcpar.html#c1)
 will allow you to try out different component values and alternating current frequencies.
 
-I'm not going to get too deeply into circuit analysis or [Kirchhoff](https://en.wikipedia.org/wiki/Kirchhoff%27s_circuit_laws) laws, that is beyond the scope of
-this simple introduction, but we might might get to it in later/advanced classes.
+I'm not going to get too deeply into circuit analysis or [Kirchhoff's](https://en.wikipedia.org/wiki/Kirchhoff%27s_circuit_laws) laws, that is beyond the scope of
+this simple introduction, but we might might get to it in later, more advanced classes.
 
 
 ## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Active-Circuits)
