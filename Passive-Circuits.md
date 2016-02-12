@@ -44,6 +44,14 @@ A [Transformer](https://en.wikipedia.org/wiki/Transformer) is an electrical devi
 
 ![Trans](https://www.ibiblio.org/kuphaldt/electricCircuits/Ref/01051.png)
 
+# [Diode](https://en.wikipedia.org/wiki/Diode)
+
+A [Diode](https://en.wikipedia.org/wiki/Diode) is a two-terminal electronic component that conducts primarily in one direction (asymmetric conductance); it has low (ideally zero) resistance to the flow of current in one direction, and high (ideally infinite) resistance in the other. A semiconductor diode, the most common type today, is a crystalline piece of semiconductor material with a p–n junction connected to two electrical terminals.
+
+The schematic symbols for common diodes are shown below:
+
+![diode](http://sub.allaboutcircuits.com/images/01056.png)
+
 # [Passive Circuits](https://en.wikipedia.org/wiki/Passivity_(engineering))
 
 Just as before we could wire our batteries in Series or in Parallel, now we have a number of passive components we can wire together, such as the Series RLC Circuit shown below :
