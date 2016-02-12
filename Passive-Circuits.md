@@ -8,6 +8,7 @@ The schematic symbols for various resistor type are shown below:
 
 ![Resistors](https://www.ibiblio.org/kuphaldt/electricCircuits/Ref/01046.png)
 
+This [Resistance Simulator Applet](http://www4.uwsp.edu/physastr/kmenning/flash/AF_3302.swf) will allow you to visualize changing voltage, current and resistance.
 # [Capacitors](https://en.wikipedia.org/wiki/Capacitor)
 
 A [Capacitor](https://en.wikipedia.org/wiki/Capacitor) is a passive two-terminal electrical component that stores electrical energy temporarily in an electrostatic  field. The forms of practical capacitors vary widely, but all contain at least two electrical conductors (plates) separated by a dielectric (i.e. an insulator that can store energy by becoming polarized). The schematic symbol for a capacitor is:
@@ -43,7 +44,12 @@ A [Transformer](https://en.wikipedia.org/wiki/Transformer) is an electrical devi
 
 Just as before we could wire our batteries in Series or in Parallel, now we have a number of passive components we can wire together, such as the Series RLC Circuit shown below :
 
-![Series](http://www4.uwsp.edu/physastr/kmenning/images/PSE9.33.f.13.png)
+![Series](http://www.math24.net/images/circuit1.jpg)
+
+To get an idea of how this circuit functions, try out this [Cool RLC Applet]
+(http://www4.uwsp.edu/physastr/kmenning/flash/AF_3313.swf) from the Univ. of Wisconsin, or that allows you to vary all the component values and visualize the response. Or this [Circuit Simulator](http://www.falstad.com/circuit/)
+
+![Parallel](http://www.math24.net/images/circuit2.jpg)
 
 ## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Active-Circuits)
 
