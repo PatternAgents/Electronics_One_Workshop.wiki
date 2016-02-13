@@ -19,6 +19,15 @@ See, you already have an intrinsic understanding of these physical concepts:
 + a clogged pipe has more resistance to the flow of water, just as an imperfect wire has more resistance to the flow of electric current
 + a broken pipe delivers no water, just as a broken wire (an "open" circuit) delivers no electric current
 
+The [electrical resistance](https://en.wikipedia.org/wiki/Electrical_resistance_and_conductance) of an electrical conductor is a measure of the difficulty to pass an electric current through that conductor.
+
+![ResistanceAsWater](http://users.wpi.edu/~rbe1001book/Circuit_Pictures/WaterResistance.png)
+
+Just as a larger diameter pipe can carry more water than a smaller one,
+a larger diameter wire can carry more [electrical current](https://en.wikipedia.org/wiki/Electric_current) than a smaller one.
+ 
+![CurrentasWater](https://cdn.sparkfun.com/assets/6/f/b/5/3/5113d1c3ce395fcc7d000000.png)
+
 Now you just need to learn the terms and symbols to “speak” electronics properly. 
 
 #  <a name="Chemical Action" href="">Chemical Action</a>
@@ -89,6 +98,12 @@ The schematic symbol for a photo-voltaic solar cell is show below:
 
 ## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Electricity-and-Magnetism)
 
-==================================
-## Further (Links)
-[Schematic Symbols](https://www.fgc.edu/wp-content/uploads/2012/01/symbols-elect.pdf)
+--------------------------------------------------------
+## Further (Links) ##
++ [Schematic Symbols](https://www.fgc.edu/wp-content/uploads/2012/01/symbols-elect.pdf)
++ [JavaScript on Things (JSoT) Glossary](https://github.com/lyzadanger/JSoT)
++ [Sparkfun Starter Tutorials](https://learn.sparkfun.com/tutorials/where-do-i-start#starter-tutorials)
++ [Adafruit Learning System](http://www.ladyada.net/learn/arduino/)
++ [All About Circuits](http://www.allaboutcircuits.com/textbook/direct-current/chpt-1/electric-circuits/)  
++ [Basic Concepts - MIT](https://www.youtube.com/watch?v=AfQxyVuLeCs)  
++ [Basic Concepts - NYU](http://engineering.nyu.edu/gk12/amps-cbri/pdf/Basic%20Electronics.pdf)  
