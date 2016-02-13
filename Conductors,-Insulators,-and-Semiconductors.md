@@ -87,7 +87,7 @@ The schematic symbol for common FETs are as follows:
 
 ![FETS](http://i.stack.imgur.com/0H1di.png)
 
-## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Basic-Electronics-Concepts)
+## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Basic-Schematic-Symbols)
 
 ==================================
 ## Further (Links)
