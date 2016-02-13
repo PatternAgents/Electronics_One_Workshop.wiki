@@ -10,7 +10,7 @@ and have a look inside...
 
 ![Arduino in Box](http://www.microbot.it/images/ebay/Arduino-Box4.jpg)
 
-### Arduino Microprocessor and Arduino Network Interface Card
+### Arduino Microprocessor with Network Interface
 
 --------------------------------------------------------
 ## Further (Links) ##
