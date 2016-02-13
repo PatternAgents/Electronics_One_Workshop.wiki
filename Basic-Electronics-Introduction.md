@@ -1,4 +1,4 @@
-+ In order to make sure everyone starts on the same page, we’ll briefly cover some basic concepts in physics, mathematics, and electronics. We are not going to get very heavy into the matth or physics here - I'll have extra links below, if you really want the hard-core, nityy-gritty stuff.
++ In order to make sure everyone starts on the same page, we’ll briefly cover some basic concepts in physics, mathematics, and electronics. We are not going to get very heavy into the math or physics here - I'll have extra links below, if you'd to get into some of the MIT, NYU, and other college-level coursework. This brief introduction is intended for students and others without high-level mathematics and physics (yet).
 
 + If you are already familiar with these basics, please feel free to skip ahead, check the index.
 
