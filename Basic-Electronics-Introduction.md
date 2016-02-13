@@ -9,6 +9,9 @@ and have a look inside...
 ## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Representations-of-Electronics)
 
 ![Arduino in Box](http://www.microbot.it/images/ebay/Arduino-Box4.jpg)
+
+# Arduino Microprocessor and Arduino Network Interface Card
+
 --------------------------------------------------------
 ## Further (Links) ##
 + [JavaScript on Things (JSoT) Glossary](https://github.com/lyzadanger/JSoT)
