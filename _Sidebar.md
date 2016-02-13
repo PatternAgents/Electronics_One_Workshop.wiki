@@ -11,7 +11,6 @@
 + [Sources of Electricity](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Sources-of-Electricity)
 + [Electricity and Magnetism](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Electricity-and-Magnetism)
 + [Conductors, Insulators, and Semiconductors](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Conductors,-Insulators,-and-Semiconductors)
-+ [Basic Electronics Concepts](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Basic-Electronics-Concepts)  
 + [Basic Schematic Symbols](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Basic-Schematic-Symbols)  
 + [Ohm's Law](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Ohms-Law)
 + [AC~DC](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/AC-DC)
