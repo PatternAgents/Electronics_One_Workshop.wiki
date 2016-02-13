@@ -27,6 +27,12 @@ I was hooked on electronics at a very young age, and one of things that always a
 
 ![Hall Sensor](https://upload.wikimedia.org/wikipedia/commons/0/06/RAZC-GENARRv1.jpg)
 
+The schematic symbol for a [Hall Sensor)() is as follows:
+
+![Halls](https://upload.wikimedia.org/wikipedia/commons/1/1e/Common_Hall_Sensor_Symbol.png)
+
+[Hall Sensors](https://en.wikipedia.org/wiki/Hall_effect_sensor) are very useful for robotics and automation. For example any time you'd like a mechanical arm to travel only so far, you can place a magnet and a hall sensor at that location, and the signal from hall sensor can be used to stop the arm movement. Most laptops (or the older flip phones) use a hall sensor and magnet to know whether the lid is open or closed. 
+
 + Why do we want to measure Magnetic Fields? There are a number of uses, including measuring the amount of current flowing in another wire, or what direction you are facing on the Earth. Yes, the Earth itself has magnetic field that we can measure, which is how the magnetic compass in your phone or your car works.
 
 ![EarthsField](http://www.nasa.gov/sites/default/files/thumbnails/image/geomagnetic-field-orig_full.jpg)
