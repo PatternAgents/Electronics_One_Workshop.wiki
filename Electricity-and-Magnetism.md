@@ -29,10 +29,17 @@ I was hooked on electronics at a very young age, and one of things that always a
 
 + Why do we want to measure Magnetic Fields? There are a number of uses, including measuring the amount of current flowing in a wire, or what direction you are facing. Yes, the Earth itself has magnetic field that we can measure, which is how the magnetic compass in your phone or your car works.
 
-## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Conductors,-Insulators,-and-Semiconductors)
-
 ![EarthsField](http://www.nasa.gov/sites/default/files/thumbnails/image/geomagnetic-field-orig_full.jpg)
 
+# [Ground](https://en.wikipedia.org/wiki/Ground_(electricity)) Zero...
+
+Which brings me to Ground, and I do mean literally, as the Earth is considered Ground.
+
+In electronics, ground or earth is the reference point in an electrical circuit from which voltages are measured, a common return path for electric current, or a direct physical connection to the Earth.
+
+![ground](http://i.stack.imgur.com/fuPYB.png)
+
+## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Conductors,-Insulators,-and-Semiconductors)
 ==================================================
 ## Further (Links)
 + [Physics for Kids](http://www.physics4kids.com/files/elec_intro.html)  
