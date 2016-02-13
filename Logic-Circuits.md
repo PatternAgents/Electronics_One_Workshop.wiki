@@ -1,4 +1,17 @@
-Logic gates are primarily implemented using diodes or transistors acting as electronic switches, but can also be constructed using vacuum tubes, electromagnetic relays (relay logic), fluidic logic, pneumatic logic, optics, molecules, or even mechanical elements. A logic gate is an elementary building block of a digital circuit. 
+# [Analog](https://en.wikipedia.org/wiki/Analog_signal) or [Digital](https://en.wikipedia.org/wiki/Digital_signal)  
+
+Up to now, we have been talking primarily about [Analog](https://en.wikipedia.org/wiki/Analog_signal) Signals,
+or signals that vary their Voltage or Current over Time. Your wires to your headphones are an example of an [Analog](https://en.wikipedia.org/wiki/Analog_signal) Signals. 
+
+[Digital](https://en.wikipedia.org/wiki/Digital_signal) Signals are said to one of two states, either "On" or "Off",
+in contrast to [Analog](https://en.wikipedia.org/wiki/Analog_signal) Signals, that have many states.
+
+![DAC](http://vignette1.wikia.nocookie.net/bmet/images/d/d4/Digitalsignal.gif/revision/latest?cb=20100606210420)
+
+# [Logic Threshold]()
+
+Different families of digital components can have different voltages 
+Digital Logic gates are primarily implemented using diodes or transistors acting as electronic switches, but can also be constructed using vacuum tubes, electromagnetic relays (relay logic), fluidic logic, pneumatic logic, optics, molecules, or even mechanical elements. A logic gate is an elementary building block of a digital circuit. 
 
 Logic circuits include such devices as multiplexers, registers, arithmetic logic units (ALUs), and computer memory, all the way up through complete microprocessors, which may contain more than 100 million gates. In modern practice, most gates are made from field-effect transistors (FETs), particularly MOSFETs (metal–oxide–semiconductor field-effect transistors).
 
