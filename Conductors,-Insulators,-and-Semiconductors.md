@@ -52,7 +52,7 @@ This is where electronics gets really cool - adding controlled amounts of impuri
 
 # [The Diode](https://en.wikipedia.org/wiki/Diode#Semiconductor_diodes)
 
-What they created first, was a [Diode](https://en.wikipedia.org/wiki/Diode#Semiconductor_diodes), the most simple P-N Junction type device. [The Diode](https://en.wikipedia.org/wiki/Diode#Semiconductor_diodes) is important because it is the component that allow current to flow in only one direction. [The Diode](https://en.wikipedia.org/wiki/Diode#Semiconductor_diodes) is essential for converting Alternating Current into Direct Current. The schematic symbol for [The Diode](https://en.wikipedia.org/wiki/Diode#Semiconductor_diodes) is:
+What they created first, was a [Diode](https://en.wikipedia.org/wiki/Diode#Semiconductor_diodes), the most simple P-N Junction type device. [The Diode](https://en.wikipedia.org/wiki/Diode#Semiconductor_diodes) is important because it is the component that allows current to flow in only one direction. [The Diode](https://en.wikipedia.org/wiki/Diode#Semiconductor_diodes) is essential for converting Alternating Current into Direct Current. The schematic symbol for [The Diode](https://en.wikipedia.org/wiki/Diode#Semiconductor_diodes) is:
 
 ![pn](https://upload.wikimedia.org/wikipedia/commons/7/79/PN_diode_with_electrical_symbol.svg)
 
