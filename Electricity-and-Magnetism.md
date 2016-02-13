@@ -23,11 +23,11 @@ I was hooked on electronics at a very young age, and one of things that always a
 ![Relay](http://www.electronics-tutorials.ws/io/io23.gif)
 
 ## Sensing Magnetic Fields
-+ There are a number of different ways to sense and measure magnetic fields, the most simple being a coil of wire. these are referred to as [Hall Sensors](https://en.wikipedia.org/wiki/Hall_effect_sensor)
++ There are a number of different ways to sense and measure magnetic fields, the most simple being a coil of wire brought in close proximity to the magnetic field. These are referred to as [Hall Sensors](https://en.wikipedia.org/wiki/Hall_effect_sensor) and they measure the current induced to flow in the coil of wire as a measure of the strength of the magnetic field surrounding the coil of wire.
 
 ![Hall Sensor](https://upload.wikimedia.org/wikipedia/commons/0/06/RAZC-GENARRv1.jpg)
 
-+ Why do we want to measure Magnetic Fields? There are a number of uses, including measuring the amount of current flowing in a wire, or what direction you are facing. Yes, the Earth itself has magnetic field that we can measure, which is how the magnetic compass in your phone or your car works.
++ Why do we want to measure Magnetic Fields? There are a number of uses, including measuring the amount of current flowing in another wire, or what direction you are facing on the Earth. Yes, the Earth itself has magnetic field that we can measure, which is how the magnetic compass in your phone or your car works.
 
 ![EarthsField](http://www.nasa.gov/sites/default/files/thumbnails/image/geomagnetic-field-orig_full.jpg)
 
