@@ -4,7 +4,7 @@ Up to now, we have been talking primarily about [Analog](https://en.wikipedia.or
 or signals that vary their Voltage or Current over Time. The wires to your headphones are an example of two(2) [Analog](https://en.wikipedia.org/wiki/Analog_signal) Signals, namely, Right and Left Analog Audio Channels.
 
 [Digital](https://en.wikipedia.org/wiki/Digital_signal) Signals are said to one of two states, either "On" or "Off",
-in contrast to [Analog](https://en.wikipedia.org/wiki/Analog_signal) Signals, that have many states.
+in contrast to [Analog](https://en.wikipedia.org/wiki/Analog_signal) Signals, that have many states. The [USB](https://en.wikipedia.org/wiki/USB) cable you use for you phone, or keyboard, or mouse are examples of [Digital](https://en.wikipedia.org/wiki/Digital_signal) Signals.
 
 ![DAC](http://vignette1.wikia.nocookie.net/bmet/images/d/d4/Digitalsignal.gif/revision/latest?cb=20100606210420)
 
