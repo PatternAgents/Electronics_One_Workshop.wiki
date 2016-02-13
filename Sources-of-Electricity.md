@@ -45,7 +45,7 @@ We typically use the same schematic symbol for all battery types, and specifiy t
 
 ![BatterySymbol](https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Battery_symbol2.svg/110px-Battery_symbol2.svg.png)
 
-I've worked with a great variety of batteries, mostly for my electric vehicles, and we have [DIY Instructions](http://www.moxon.com/2010/diy_battery/) for building your own battery system, for your large robot or electric bike.
+I've worked with a great variety of batteries, mostly for my electric vehicles, and we have [DIY Instructions for building your own High Performance Battery System](http://www.moxon.com/2010/diy_battery/) , suitable for a large robot or an electric bicycle, or other electric vehicle.
  
 ##  <a name="Fuel Cells" href="https://en.wikipedia.org/wiki/Fuel_cell">Fuel Cells</a>  
 
