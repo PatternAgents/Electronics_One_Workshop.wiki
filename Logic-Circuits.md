@@ -27,6 +27,14 @@ We summarize the operation of Logic gates in something known as a "truth table",
 All Digital Signals are actually Analog Signals also, it is just that there is some agreement as to what Voltage range constitutes "ON", and which Voltage range constitutes "OFF". These Voltages are referred to as the Threshold Voltages, and you will see them abbreviated on data sheets as things like Vil and Vih (the Voltage Input considered to be Low "0", and the Voltage Input considered to be High "1"). That is the difference you will see between different logic families, like CMOS, Low Voltage CMOS, TTL, etc. , what voltages they operate on (3.3 volts of 5 volts) and what Voltages are considered to be "ON' and "OFF".
 
 # [Three State Logic Gates](https://en.wikipedia.org/wiki/Logic_gate#Three-state_logic_gates)
+
+[Three-States](https://en.wikipedia.org/wiki/Three-state_logic) you say? "ON", "OFF", and ?
+
+The third state is "Not Driven". Normally to get an "ON" or an "OFF" one output needs to be active and "driving" that wire. Well, how about if it disconnects from the wire completely? We call that a "third-state", also know as "Tri-State". [Three-State Logic](https://en.wikipedia.org/wiki/Three-state_logic) allows an output port to assume a high impedance state in addition to the 0 and 1 logic levels, effectively removing the output from the circuit.
+The control pin of a three-state gate is refered to as the "enable"(EN) pin or Output Enable (OE) pin on most devices.
+
+![ts](http://i.stack.imgur.com/z4Z0B.png)
+
 ## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Microcontroller-Circuits)
 
 ==========================
