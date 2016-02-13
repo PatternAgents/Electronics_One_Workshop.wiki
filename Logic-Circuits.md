@@ -1,7 +1,7 @@
 # [Analog](https://en.wikipedia.org/wiki/Analog_signal) or [Digital](https://en.wikipedia.org/wiki/Digital_signal)  
 
 Up to now, we have been talking primarily about [Analog](https://en.wikipedia.org/wiki/Analog_signal) Signals,
-or signals that vary their Voltage or Current over Time. The wires to your headphones are an example of an [Analog](https://en.wikipedia.org/wiki/Analog_signal) Signals. 
+or signals that vary their Voltage or Current over Time. The wires to your headphones are an example of two(2) [Analog](https://en.wikipedia.org/wiki/Analog_signal) Signals, namely, Right and Left.
 
 [Digital](https://en.wikipedia.org/wiki/Digital_signal) Signals are said to one of two states, either "On" or "Off",
 in contrast to [Analog](https://en.wikipedia.org/wiki/Analog_signal) Signals, that have many states.
