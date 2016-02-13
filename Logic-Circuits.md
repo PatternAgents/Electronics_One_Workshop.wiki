@@ -31,9 +31,12 @@ All Digital Signals are actually Analog Signals also, it is just that there is s
 [Three-States](https://en.wikipedia.org/wiki/Three-state_logic) you say? "ON", "OFF", and ?
 
 The third state is "Not Driven". Normally to get an "ON" or an "OFF" one output needs to be active and "driving" that wire. Well, how about if it disconnects from the wire completely? We call that a "third-state", also know as "Tri-State". [Three-State Logic](https://en.wikipedia.org/wiki/Three-state_logic) allows an output port to assume a high impedance state in addition to the 0 and 1 logic levels, effectively removing the output from the circuit.
-The control pin of a three-state gate is refered to as the "enable"(EN) pin or Output Enable (OE) pin on most devices.
+The control pin of a three-state gate is refered to as the "enable"(EN) pin or "Output Enable"(OE) pin on most devices.
 
 ![ts](http://i.stack.imgur.com/z4Z0B.png)
+
+When the the "enable"(EN) pin or "Output Enable"(OE) pin is inactive, then the Gate output is disconnected.
+In order to signify this state, we use "Z" to indicate the "Not-Driven" state,
 
 ## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Microcontroller-Circuits)
 
