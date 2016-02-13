@@ -12,6 +12,11 @@ We summarize the operation of Logic gates in something known as a "truth table",
 
 ![truthtable](https://vicgrout.files.wordpress.com/2014/07/truthtables.gif)
 
+# [Logic Thresholds](https://en.wikipedia.org/wiki/Multi-threshold_CMOS)
+
+
+
+# [Three State Logic Gates](https://en.wikipedia.org/wiki/Logic_gate#Three-state_logic_gates)
 ## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Microcontroller-Circuits)
 
 ==========================
