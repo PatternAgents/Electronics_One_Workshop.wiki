@@ -22,6 +22,22 @@ We summarize the operation of Logic gates in something known as a "truth table",
 
 ![truthtable](https://vicgrout.files.wordpress.com/2014/07/truthtables.gif)
 
+# [Multiplexors](https://en.wikipedia.org/wiki/Multiplexer)
+
+A multiplexer (or "mux") is a device that selects one of several input signals and forwards the selected input into a single output. In the olden days, a switchboard operator would manually connect two telephone line together on a patch panel, today that work is all done automaticlly using mutliplexors. Multiplexers are mainly used to increase the amount of data that can be sent over a wire within a certain amount of time and bandwidth. A multiplexer is also called a data selector, or selectors, since they select one input to be routed to one output. There are a number of different multiplexer types, both analog and digital only multiplexers, as well as bidirectional (current can flow in either direction) and unidirectional (current can flow in only one direction) multiplexers.
+
+An electronic multiplexer makes it possible for several signals to share one wire or resource, for example one A/D converter or one communication line, instead of requiring one wire per input signal path.
+
+![Mux](https://en.wikipedia.org/wiki/Multiplexer#/media/File:Multiplexer2.png)
+
+# [Demultiplexers](https://en.wikipedia.org/wiki/Binary_decoder) (Decoders)
+
+A [Demultiplexer](https://en.wikipedia.org/wiki/Binary_decoder) (or Decoder) is the opposite of a multiplexer,
+demultiplexers take one data input and a number of selection inputs, and they have several outputs that the input signal can be routed to, based on the selection inputs. [Demultiplexer](https://en.wikipedia.org/wiki/Binary_decoder)  forward the data input to one of the outputs depending on the values of the selection inputs. 
+
+![dec](https://en.wikipedia.org/wiki/Multiplexer#/media/File:Telephony_multiplexer_system.gif)
+
+
 # [Logic Thresholds](https://en.wikipedia.org/wiki/Multi-threshold_CMOS)
 
 All Digital Signals are actually Analog Signals also, it is just that there is some agreement as to what Voltage range constitutes "ON", and which Voltage range constitutes "OFF". These Voltages are referred to as the Threshold Voltages, and you will see them abbreviated on data sheets as things like Vil and Vih (the Voltage Input considered to be Low "0", and the Voltage Input considered to be High "1"). That is the difference you will see between different logic families, like CMOS, Low Voltage CMOS, TTL, etc. , what voltages they operate on (3.3 volts of 5 volts) and what Voltages are considered to be "ON' and "OFF".
@@ -38,6 +54,10 @@ The control pin of a three-state gate is refered to as the "enable"(EN) pin or "
 When the the "enable"(EN) pin or "Output Enable"(OE) pin is inactive, then the Gate output is disconnected.
 In order to signify this state, we use "Z" to indicate the "Not-Driven" state,
 
+# [Tri-State Multiplexor](https://en.wikipedia.org/wiki/Three-state_logic#Tri-state_Buffer)
+
+
+![tris](http://www.edwardbosworth.com/CPSC2105/MyTextbook2105_HTM/MyText2105_Ch04_V06_files/image091.jpg)
 ## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Microcontroller-Circuits)
 
 ==========================
