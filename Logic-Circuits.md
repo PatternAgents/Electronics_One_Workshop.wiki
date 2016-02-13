@@ -8,14 +8,11 @@ in contrast to [Analog](https://en.wikipedia.org/wiki/Analog_signal) Signals, th
 
 ![DAC](http://vignette1.wikia.nocookie.net/bmet/images/d/d4/Digitalsignal.gif/revision/latest?cb=20100606210420)
 
-# [Logic Threshold]()
+# [Digital Logic Gates](https://en.wikipedia.org/wiki/Logic_gate)
 
-Different families of digital components can have different voltages 
-Digital Logic gates are primarily implemented using diodes or transistors acting as electronic switches, but can also be constructed using vacuum tubes, electromagnetic relays (relay logic), fluidic logic, pneumatic logic, optics, molecules, or even mechanical elements. A logic gate is an elementary building block of a digital circuit. 
+[Digital Logic Gates](https://en.wikipedia.org/wiki/Logic_gate) are primarily implemented using diodes or transistors acting as electronic switches, but can also be constructed using vacuum tubes, electromagnetic relays (relay logic), fluidic logic, pneumatic logic, optics, molecules, or even mechanical elements. A logic gate is an elementary building block of a digital circuit. 
 
 Logic circuits include such devices as multiplexers, registers, arithmetic logic units (ALUs), and computer memory, all the way up through complete microprocessors, which may contain more than 100 million gates. In modern practice, most gates are made from field-effect transistors (FETs), particularly MOSFETs (metal–oxide–semiconductor field-effect transistors).
-
-# [Logic Gates](https://en.wikipedia.org/wiki/Logic_gate)
 
 An individual function is referred to as a [Logic Gate](https://en.wikipedia.org/wiki/Logic_gate) because the output is "gated" or determined by some logical combination of the inputs. For example, an AND gates output is True only if ALL of it's inputs are True, but an OR gates output is True if ANY of it's inputs are True.
 
