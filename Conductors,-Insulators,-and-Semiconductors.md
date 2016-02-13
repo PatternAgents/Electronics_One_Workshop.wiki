@@ -6,7 +6,7 @@ As we mentioned earlier, the location of an element in the periodic table (arran
 
 # [Conductors](https://en.wikipedia.org/wiki/Electrical_conductor)
 
-In physics and electrical engineering, a conductor is an object or type of material that allow the flow of electrical current in one or more directions. A metal wire is a common electrical conductor.
+In physics and electrical engineering, a conductor is an object or type of material that allows the flow of electrical current in one or more directions. A metal wire is a common electrical conductor.
 
 In metals such as copper or aluminum, the mobile charged particles are electrons. Positive charges may also be mobile, such as the cationic electrolyte(s) of a battery, or the mobile protons of the proton conductor of a fuel cell. Insulators are non-conducting materials with few mobile charges that support only insignificant electric currents.
 
