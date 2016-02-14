@@ -68,7 +68,14 @@ This is an important concept in modern embedded electronics, as it is an inexpen
 
 # [Open-Collector Logic](https://en.wikipedia.org/wiki/Open_collector)
 
+[Three-State Logic](https://en.wikipedia.org/wiki/Three-state_logic) enabled us to have several different circuits sharing the same wire, by disconnecting all other circuits but the one allowed to use it. [Open-Collector Logic](https://en.wikipedia.org/wiki/Open_collector) also allows several outputs to share the same wire,
+but it's more of "party line" since they are all talking at once.
+  
 ![oc](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/OpencollectorV3.png/300px-OpencollectorV3.png)
+
+![oc1](http://i20.servimg.com/u/f20/11/80/59/89/open_c10.png)
+
+![i2c](http://learn.parallax.com/sites/default/files/content/propeller-c-tutorials/Protocols/DIY%20I2C/i2cBusExample.png)
 
 # [Storage]() The Flip-Flop
 
