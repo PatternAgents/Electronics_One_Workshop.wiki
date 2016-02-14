@@ -31,7 +31,7 @@ A microcontroller is a small computer on a single integrated circuit containing 
 
 ![mu](http://www.atmel.com/Images/samd20_overview_img1.png)
 
-Since this is intended to primarily an electronics hardware primer, I'm not going to get into the specifics of the microprocessor Instruction Set Architectures, and how to write programs, that will be [covered in the the programming introduction](https://www.youtube.com/watch?v=jRqLFn9rDJs).
+Since this is intended to primarily an electronics hardware primer, I'm not going to get into the specifics of the microprocessor Instruction Set Architectures, and how to write programs, that will be [covered separately in the Arduino IDE introduction](https://www.youtube.com/watch?v=jRqLFn9rDJs).
 
 ## [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Input-Output-Circuits)
 
