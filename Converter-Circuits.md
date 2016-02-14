@@ -4,9 +4,11 @@
 
 + An analog-to-digital converter (ADC, A/D, or A to D) is a device that converts a continuous physical quantity (usually voltage) to a digital number that represents the quantity's amplitude.
 
-+ The conversion involves quantization of the input, so it necessarily introduces a small amount of error. Furthermore, instead of continuously performing the conversion, an ADC does the conversion periodically, sampling the input. The result is a sequence of digital values that have been converted from a continuous-time and continuous-amplitude analog signal to a discrete-time and discrete-amplitude digital signal.
++ The conversion involves quantization of the input, so it necessarily introduces a small amount of error. The ADC does this conversion periodically (its take some time), sampling the input instead of continuously performing the conversion. The result is a sequence of digital values that have been converted from a continuous-time and continuous-amplitude analog signal to a discrete-time and discrete-amplitude digital signal.
 
 ![adc](http://users.ece.utexas.edu/~valvano/Volume1/E-Book/C14_ADCdataAcquisition_files/Fig14_1.jpg)
+
++ You can see from the above example of a 12-bit Analog-to-Digital converter, which produces numbers from 0 to 4095.
 
 ## <a name="DAC">DAC</a> 
 
