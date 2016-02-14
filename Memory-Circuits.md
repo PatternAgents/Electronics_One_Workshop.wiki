@@ -33,7 +33,8 @@ The amount of memory we can devote to holding a function, and the maximum speed 
 ![digiwave](http://www.ni.com/cms/images/devzone/tut/1fig_qual.gif)
 
 If we wanted to produce a Sine Waveform,
-we would just need to count out the locations of the [Lookup Tables](https://en.wikipedia.org/wiki/Lookup_table) in order.
+we would just need to count out the locations of the [Lookup Tables](https://en.wikipedia.org/wiki/Lookup_table) in order,
+and send them to a Digital-to-Analog converter, which converts the raw digital numbers into an output voltage.
 
 ![DAC](http://image1.slideserve.com/2999751/example-function-generator-using-a-rom-and-a-dac-n.jpg)
 
