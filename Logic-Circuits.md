@@ -87,7 +87,7 @@ The schematic symbol for the "D" Type Flip Flop:
 
 ![seq](http://hades.mech.northwestern.edu/images/c/cd/D_flipflop_timing.gif)
 
-You'll see that the Input (D) is only "sampled" when the clock transitions from a Low Voltage(0) to a High Voltage (1) and effects the Output (Q).  
+You'll see that the Input (D) is only "sampled" when the clock transitions from a Low Voltage(0) to a High Voltage (1) and effects the Output (Q).  The transitions on the Input(D) that are a higher frequency than the Clock are lost.
 
 # [Complex Logic Gates](https://en.wikipedia.org/wiki/Logic_gate#Universal_logic_gates)
 
