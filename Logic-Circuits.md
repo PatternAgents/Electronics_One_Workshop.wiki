@@ -66,6 +66,10 @@ you can see how we can make multiplexer using [Three-State Logic](https://en.wik
 
 This is an important concept in modern embedded electronics, as it is an inexpensive way to share wiring (or pins).
 
+# [Open-Collector Logic](https://en.wikipedia.org/wiki/Open_collector)
+
+![oc](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/OpencollectorV3.png/300px-OpencollectorV3.png)
+
 # [Storage]() The Flip-Flop
 
 By configuring two transistors in a cross wired topology, we can make a circuit the "sticks" in the "On" or "Off" state, which means it remembers it's state, and can act as storage. This is the basis of all memory systems.
