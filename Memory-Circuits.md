@@ -17,6 +17,7 @@ So what do some of these memory acronyms mean?
 Then we have subtypes, that usually are based on a different manufacturing process.
 
 + [OTP](https://en.wikipedia.org/wiki/Programmable_read-only_memory) One-Time Programmable, you can write it exactly once, better get it right!
++ [UV]() Erases with Ultraviolet Light
 + {S or D)(https://en.wikipedia.org/wiki/Random-access_memory#Types_of_RAM) Static or Dynamic(which needs to be "refreshed")
 + [F](https://en.wikipedia.org/wiki/Ferroelectric_RAM) Ferrous - uses magnetic fields
 + [M](https://en.wikipedia.org/wiki/Magnetoresistive_random-access_memory) Magnetic - a different variety of magnetic storage
