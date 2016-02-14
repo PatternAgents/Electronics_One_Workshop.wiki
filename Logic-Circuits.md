@@ -22,7 +22,7 @@ We summarize the operation of Logic gates in something known as a "truth table",
 
 ![truthtable](https://vicgrout.files.wordpress.com/2014/07/truthtables.gif)
 
-# [Multiplexors](https://en.wikipedia.org/wiki/Multiplexer)
+# [Multiplexors](https://en.wikipedia.org/wiki/Multiplexer) (Selectors)
 
 A multiplexer (or "mux") is a device that selects one of several input signals and forwards the selected input into a single output. In the olden days, a switchboard operator would manually connect two telephone line together on a patch panel, today that work is all done automaticlly using mutliplexors. Multiplexers are mainly used to increase the amount of data that can be sent over a wire within a certain amount of time and bandwidth. A multiplexer is also called a data selector, or selectors, since they select one input to be routed to one output. There are a number of different multiplexer types, both analog and digital only multiplexers, as well as bidirectional (current can flow in either direction) and unidirectional (current can flow in only one direction) multiplexers.
 
