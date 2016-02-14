@@ -71,7 +71,7 @@ You can think of the Base(B) as the "gas-pedal" for the bus, the more you forwar
 
 # [Field Effect Transistors (FETs)](https://en.wikipedia.org/wiki/Field-effect_transistor)
 
-While "FETs" existed before the 1960's, they were really only manufactured for consumer use in the mid-1960's, which pretty much revolutionized amplifiers of that period, and saw the rapid decline of the more power hungry and fragile Vacuum-Tube amplifiers.
+While "FETs" existed before the 1960's, they were really only manufactured for consumer use in the mid-1960's, which pretty much revolutionized amplifiers of that period, and saw the rapid decline of the more power hungry and fragile [Vacuum-Tube](https://en.wikipedia.org/wiki/Vacuum_tube) amplifiers.
 
 Where the previous [BJT](https://en.wikipedia.org/wiki/Bipolar_junction_transistor) has two(2) junctions,
 the [Field Effect Transistors (FETs)](https://en.wikipedia.org/wiki/Field-effect_transistor) has a "channel"
