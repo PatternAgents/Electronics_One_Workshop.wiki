@@ -29,9 +29,13 @@ There is not really a good distinction between a [Microprocessor](https://en.wik
 
 A microcontroller is a small computer on a single integrated circuit containing a processor core, memory, and programmable input/output peripherals. Program memory (FLASH) is also often included on chip, as well as a typically small amount of RAM. Microcontrollers are designed for embedded applications, in contrast to the microprocessors used in personal computers or other general purpose applications consisting of various discrete chips and having an order of magnitude more memory.
 
-![mu](http://www.atmel.com/Images/samd20_overview_img1.png)
-
 Since this is intended to primarily an electronics hardware primer, I'm not going to get into the specifics of the microprocessor Instruction Set Architectures, and how to write programs, that will be [covered separately in the Arduino IDE introduction](https://www.youtube.com/watch?v=jRqLFn9rDJs).
+
+# [System-On-Chip](https://en.wikipedia.org/wiki/System_on_a_chip)
+
+A system on a chip or system on chip (SoC or SOC) is an integrated circuit (IC) that integrates all components of a computer or other electronic system into a single chip. It may contain digital, analog, mixed-signal, and often radio-frequency functions—all on a single chip substrate. SoCs are very common in the mobile electronics market because of their low power consumption.[1] A typical application is in the area of embedded systems.
+
+The contrast with a microcontroller is one of degree. Microcontrollers typically have under 100 KB of RAM (often just a few kilobytes) and often really are single-chip-systems, whereas the term SoC is typically used for more powerful processors, capable of running software such as the desktop versions of Windows and Linux, which need external memory chips (flash, RAM) to be useful, and which are used with various external peripherals
 
 ## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Input-Output-Circuits)
 
