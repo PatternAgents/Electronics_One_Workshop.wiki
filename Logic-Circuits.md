@@ -109,8 +109,13 @@ You'll see that the Input (D) is only "sampled" when the clock transitions from 
 
 # [Frequency Division and Counting](https://en.wikipedia.org/wiki/Counter_(digital))
 
+One of the things we can do with Flip-Flops and Sequential Logic, is to make counters and dividers.
+For example, if we feedback the output of the flip-flop to itself, we can cut the clock frequency in half.
+
 ![Count](http://www.electronics-tutorials.ws/counter/cou1.gif?81223b)
 
+Similarly we can chain Flip-Flops together to make counters and dividers of any number of bits.
+ 
 # [Complex Logic Gates](https://en.wikipedia.org/wiki/Logic_gate#Universal_logic_gates)
 
 Given the above simple logic gates, (i.e. NAND, NOR, or AND,OR, and NOT), you can make every function that you might ever want. But Integrated Circuits began to get more specialized, in order to make them smaller and more power efficient, so more [Complex Logic Gates](https://en.wikipedia.org/wiki/Logic_gate#Universal_logic_gates) were designed. These include components like, adders, subtractors, arithmetic logic units (ALUs) and more.
