@@ -26,7 +26,7 @@ When it comes to [Direct Current](https://en.wikipedia.org/wiki/Direct_current),
 This [Capacitance Simulator Applet](http://www4.uwsp.edu/physastr/kmenning/flash/AF_3309.swf) will allow you to visualize changing voltage, current and resistance, with an Alternating Current input.
 
 # [Inductors](https://en.wikipedia.org/wiki/Inductor)
-An [Inductor](https://en.wikipedia.org/wiki/Inductor) is a passive two-terminal electrical component which stores Energy in a magnetic field. 
+An [Inductor](https://en.wikipedia.org/wiki/Inductor) is a passive two-terminal electrical component which stores Energy in a magnetic field. As the current through the [Inductor](https://en.wikipedia.org/wiki/Inductor) changes, the strength of the magnetic field changes:
 
 ![Magfield](https://i0.wp.com/www.bugman123.com/Physics/Solenoid.gif)
 
