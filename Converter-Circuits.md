@@ -18,7 +18,7 @@ The schematic symbol for an [ADC](https://en.wikipedia.org/wiki/Analog-to-digita
 
 ## <a name="DELSIG" href="https://en.wikipedia.org/wiki/Delta-sigma_modulation#Analog_to_digital_conversion">DELSIG</a> 
 
-+ [Delta-Sigma](https://en.wikipedia.org/wiki/Delta-sigma_modulation#Analog_to_digital_conversion) (or sometimes called Sigma-Delta) modulation ADC is a type of converter that converts the Analog input into a pulse frequency and is also known as Pulse Density modulation or Pulse Frequency modulation.
++ [Delta-Sigma](https://en.wikipedia.org/wiki/Delta-sigma_modulation#Analog_to_digital_conversion) [Analog-to-Digital Converter](https://en.wikipedia.org/wiki/Analog-to-digital_converter) (or sometimes called Sigma-Delta) modulation ADC is a type of converter that converts the Analog input into a pulse frequency; is is also known as Pulse Density modulation or Pulse Frequency modulation.
 
 + The [Delta-Sigma](https://en.wikipedia.org/wiki/Delta-sigma_modulation#Analog_to_digital_conversion) [Analog-to-Digital Converter](https://en.wikipedia.org/wiki/Analog-to-digital_converter) converts the mean of an analog voltage into the mean of an analog pulse frequency and counts the pulses in a known interval so that the pulse count divided by the interval gives an accurate digital representation of the mean analog voltage during the interval. This interval can be chosen to give any desired resolution or accuracy. The method is cheaply produced by modern methods; and it is widely used for lower sampling rate [Analog-to-Digital Converters](https://en.wikipedia.org/wiki/Analog-to-digital_converter). 
 
