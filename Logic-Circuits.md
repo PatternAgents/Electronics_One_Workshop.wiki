@@ -62,7 +62,7 @@ you can see how we can make multiplexer using [Three-State Logic](https://en.wik
 
 ![tris](http://www.edwardbosworth.com/CPSC2105/MyTextbook2105_HTM/MyText2105_Ch04_V06_files/image091.jpg)
 
-
+This is an important concept in modern embedded electronics, as it is an inexpensive way to share wiring (or pins).
 
 # [7400 Logic](https://en.wikipedia.org/wiki/7400_series)
 
