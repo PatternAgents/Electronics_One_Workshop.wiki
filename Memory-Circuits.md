@@ -5,7 +5,7 @@ where [Non-Volatile Memory](https://en.wikipedia.org/wiki/Non-volatile_memory) i
 
 Most computer memory systems use [Volatile Memory](https://en.wikipedia.org/wiki/Volatile_memory), and they store a copy of that memory on a hard disk or other [Non-Volatile Memory](https://en.wikipedia.org/wiki/Non-volatile_memory) when they go to sleep or hibernate.
 
-[Non-Volatile Memory](https://en.wikipedia.org/wiki/Non-volatile_memory) types in Flash memory,  EEPROM, SDCards, FRAM, and NVSRAM. Most microcontrollers have some small amount of [Non-Volatile Memory](https://en.wikipedia.org/wiki/Non-volatile_memory), typically Flash memory.
+[Non-Volatile Memory](https://en.wikipedia.org/wiki/Non-volatile_memory) types include Flash memory,  EEPROM, SDCards, FRAM, and NVSRAM. Most microcontrollers have some small amount of [Non-Volatile Memory](https://en.wikipedia.org/wiki/Non-volatile_memory), typically Flash memory.
 
 ![mem](http://cdn.iopscience.com/images/0034-4885/75/7/076502/Full/rpp405779f01_online.jpg)
 
