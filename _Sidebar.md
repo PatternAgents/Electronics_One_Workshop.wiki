@@ -24,7 +24,7 @@
   * [DELSIG](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Converter-Circuits#DELSIG)
   * [SAR](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Converter-Circuits#SAR)
 + [Memory Circuits](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Memory-Circuits)
-+ [Controller Circuits](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Microcontroller-Circuits)  
++ [MicroController Circuits](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Microcontroller-Circuits)  
 + [Input/Output Circuits](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Input-Output-Circuits)  
 + [Communications Circuits](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Communications)  
   * [UART](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Communications#UART)  
