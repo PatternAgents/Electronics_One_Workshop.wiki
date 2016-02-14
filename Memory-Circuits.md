@@ -13,9 +13,9 @@ Most computer memory systems use [Volatile Memory](https://en.wikipedia.org/wiki
 
 A telephone directory book is a large [Lookup Table](https://en.wikipedia.org/wiki/Lookup_table),
 we access the phone number by looking up the person's name. In a electronic lookup table,
-we use a memory to hold some function, and we use the address of the memory to access that function.
+we program a memory to hold some function, and we use the address of the memory to access that function.
 
-[Lookup Tables](https://en.wikipedia.org/wiki/Lookup_table) are very useful for creating functions using just basic components. For example, we could program a memory to act as a [Lookup Table](https://en.wikipedia.org/wiki/Lookup_table) for a Sine Wave function. If we wanted to produce a Sine Waveform,
+[Lookup Tables](https://en.wikipedia.org/wiki/Lookup_table) are very useful for creating functions using just basic components. For example, we can program a memory to act as a [Lookup Table](https://en.wikipedia.org/wiki/Lookup_table) for a Sine Wave function. If we wanted to produce a Sine Waveform,
 we would just need to count out the locations of the [Lookup Tables](https://en.wikipedia.org/wiki/Lookup_table) in order.
 
 ![DAC](http://image1.slideserve.com/2999751/example-function-generator-using-a-rom-and-a-dac-n.jpg)
