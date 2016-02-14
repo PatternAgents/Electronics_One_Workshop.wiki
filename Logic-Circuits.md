@@ -81,6 +81,11 @@ the signals "Flow" from input to output according to their own timing. A Synchro
 
 Sequential logic is used to construct finite state machines, a basic building block used in all digital circuitry, as well as memory circuits. Virtually all circuits in modern devices are a mixture of combinational and sequential logic.
 
+The schematic symbol for the "D" Type Flip Flop:
+
+![ff1](http://hades.mech.northwestern.edu/images/6/68/D_flipflop_symbol.gif)
+
+
 ![seq](http://hades.mech.northwestern.edu/images/c/cd/D_flipflop_timing.gif)
 
 # [Complex Logic Gates](https://en.wikipedia.org/wiki/Logic_gate#Universal_logic_gates)
