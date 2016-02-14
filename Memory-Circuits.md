@@ -20,6 +20,8 @@ we would just need to count out the locations of the [Lookup Tables](https://en.
 
 ![DAC](http://image1.slideserve.com/2999751/example-function-generator-using-a-rom-and-a-dac-n.jpg)
 
+THis was exactly how early digital drum machines, like the [Linn Drum](https://en.wikipedia.org/wiki/LinnDrum) and the [Drumulator](https://en.wikipedia.org/wiki/E-mu_Drumulator) worked to make those great drum sounds of the '80's.
+
 ## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Microcontroller-Circuits)
 
 -----------------------------------------------------
