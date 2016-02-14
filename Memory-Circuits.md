@@ -11,7 +11,7 @@ Most computer memory systems use [Volatile Memory](https://en.wikipedia.org/wiki
 
 As we get into more complex components, or chips, you will notice that their schematic symbols
 are usually just a simple box or rectangle, with each of the pins labeled. In order to determine
-the function, you'll need to refer to the [Data Sheet](https://en.wikipedia.org/wiki/Datasheet) for the actual component. Each component's function can be found by referencing the  [Data Sheet](https://en.wikipedia.org/wiki/Datasheet) for that part number. Check below if you would like some good tutorials about reading 
+the function, you'll need to refer to the [Data Sheet](https://en.wikipedia.org/wiki/Datasheet) for the actual component. Each component's function can be found by referencing the  [Data Sheet](https://en.wikipedia.org/wiki/Datasheet) for that part number. Check below if you would like some good tutorials about reading a [Data Sheet](https://en.wikipedia.org/wiki/Datasheet).
 
 ![memsym](https://www.ibiblio.org/kuphaldt/electricCircuits/Digital/04215.png)
 
