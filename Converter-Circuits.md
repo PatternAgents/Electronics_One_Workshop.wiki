@@ -37,6 +37,11 @@ is shown below (it's the ADC symbol reversed...)
 
 + A successive approximation ADC is a type of analog-to-digital converter that converts a continuous analog waveform into a discrete digital representation by performing a binary search through all possible quantization levels before finally converging upon a digital output for each conversion. It is much faster (and use more power) than a DELSIG ADC.
 
+# [Control Systems](https://en.wikipedia.org/wiki/Control_system)
+
+[Analog-to-Digital Converters](https://en.wikipedia.org/wiki/Analog-to-digital_converter) and 
+![CS](http://sub.allaboutcircuits.com/images/04251.png) [Digital-to-Analog Converters](https://en.wikipedia.org/wiki/Digital-to-analog_converter) are key to putting together real-time [Control Systems](https://en.wikipedia.org/wiki/Control_system). This allows us to sample a sensor and control an output in response to changes in the sensor input.
+
 ## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Memory-Circuits)
 
 ==========================
