@@ -55,10 +55,13 @@ The control pin of a three-state gate is refered to as the "enable"(EN) pin or "
 When the the "enable"(EN) pin or "Output Enable"(OE) pin is inactive, then the Gate output is disconnected.
 In order to signify this state, we use "Z" to indicate the "Not-Driven" state,
 
-# [Tri-State Multiplexor](https://en.wikipedia.org/wiki/Three-state_logic#Tri-state_Buffer)
+# [Three-State Multiplexer](https://en.wikipedia.org/wiki/Three-state_logic#Tri-state_Buffer)
 
+Now that you know how [Three-State Logic](https://en.wikipedia.org/wiki/Three-state_logic) works,
+you can see how we can make multiplexer using [Three-State Logic](https://en.wikipedia.org/wiki/Three-state_logic)
 
 ![tris](http://www.edwardbosworth.com/CPSC2105/MyTextbook2105_HTM/MyText2105_Ch04_V06_files/image091.jpg)
+
 ## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Microcontroller-Circuits)
 
 ==========================
