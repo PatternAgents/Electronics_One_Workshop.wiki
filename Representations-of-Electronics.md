@@ -1,10 +1,10 @@
 + We use different representations of electronic systems for different purposes, to convey different types of information quickly and efficiently.  
 
-+ An engineer will begin with just a rough ["Block diagram"](https://en.wikipedia.org/wiki/Block_diagram) sketch of a complete system, and then refine that diagram as design decisions are made. That is usually followed a more detailed diagram that shows individual components, known as a [Schematic, or Schematic Diagram](https://en.wikipedia.org/wiki/Schematic). 
++ An engineer will begin with just a rough ["Block diagram"](https://en.wikipedia.org/wiki/Block_diagram) sketch of a complete system, and then refine that diagram as design decisions are made. 
 
 ![Amp](http://www.electronics-tutorials.ws/amplifier/amp37.gif?81223b)
-  
-+ A [Schematic, or Schematic Diagram](https://en.wikipedia.org/wiki/Schematic) is a representation of the elements of an electronic system using abstract, graphic symbols rather than realistic pictures. A schematic usually omits all details that are not relevant to the information the schematic is intended to convey, and may add unrealistic elements that aid in comprehension or in conveying the essential [“design intent”](http://link.springer.com/chapter/10.1007%2F978-3-642-31745-3_5)
+
++ That is usually followed a more detailed diagram that shows individual components, known as a [Schematic, or Schematic Diagram](https://en.wikipedia.org/wiki/Schematic). A [Schematic, or Schematic Diagram](https://en.wikipedia.org/wiki/Schematic) is a representation of the elements of an electronic system using abstract, graphic symbols rather than realistic pictures. A schematic usually omits all details that are not relevant to the information the schematic is intended to convey, and may add unrealistic elements that aid in comprehension or in conveying the essential [“design intent”](http://link.springer.com/chapter/10.1007%2F978-3-642-31745-3_5)
 
 ![Amp](http://www.best-microcontroller-projects.com/image-files/transistor_amp_simple_value.png)
 
