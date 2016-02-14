@@ -86,7 +86,7 @@ any passenger can pull the chain to request a stop. [Open-Collector Logic](https
 
 # [Storage]() The Flip-Flop
 
-By configuring two transistors in a cross wired topology, we can make a circuit the "sticks" in the "On" or "Off" state, which means it remembers it's state, and can act as storage. This is the basis of all memory systems.
+By configuring two transistors in a cross wired topology, we can make a circuit that "sticks" in the "On" or "Off" state, which means it remembers it's state, and can act as storage. This is the basis of all memory systems.
 
 [![FF](https://upload.wikimedia.org/wikipedia/commons/1/14/Transistor_Bistable_interactive_animated_EN.svg)](https://upload.wikimedia.org/wikipedia/commons/1/14/Transistor_Bistable_interactive_animated_EN.svg)
 
