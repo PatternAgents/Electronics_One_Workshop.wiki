@@ -9,6 +9,15 @@ Most computer memory systems use [Volatile Memory](https://en.wikipedia.org/wiki
 
 ![mem](http://cdn.iopscience.com/images/0034-4885/75/7/076502/Full/rpp405779f01_online.jpg)
 
+# [Bits, Nibble, Bytes, and more](https://en.wikipedia.org/wiki/Byte)
+
+A bit, also known as a Shannon, is the basic unit of information in computing and digital communications.[1] A bit can have only one of two values, and may therefore be physically implemented with a two-state device. These values are most commonly represented as either a 0 or 1. The term bit is a portmanteau of binary digit.
+
+The byte is a unit of digital information that consists of eight bits.
+ 
+![Bite](http://www.plcdev.com/files/plcdev/images/01-05%20word%20bytes%20bits.gif)
+
+
 # [Lookup Tables](https://en.wikipedia.org/wiki/Lookup_table)
 
 A telephone directory book is a large [Lookup Table](https://en.wikipedia.org/wiki/Lookup_table),
@@ -21,7 +30,8 @@ we would just need to count out the locations of the [Lookup Tables](https://en.
 ![DAC](http://image1.slideserve.com/2999751/example-function-generator-using-a-rom-and-a-dac-n.jpg)
 
 This was exactly how early digital drum machines, like the [Linn Drum](https://en.wikipedia.org/wiki/LinnDrum) and the [Drumulator](https://en.wikipedia.org/wiki/E-mu_Drumulator) worked to make those great drum sounds of the '80's.
-
+We'll get more into audio and Digital-to-Analog converter in a just a bit.
+ 
 ## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Microcontroller-Circuits)
 
 -----------------------------------------------------
