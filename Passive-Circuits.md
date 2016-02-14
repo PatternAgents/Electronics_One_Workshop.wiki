@@ -2,7 +2,7 @@
 and are incapable of providing gain or amplification. A circuit that can generate energy, or provide gain or amplification is known as an [Active Circuit](http://www.allaboutcircuits.com/textbook/semiconductors/chpt-1/active-versus-passive-devices/).
 
 # [Resistors](https://en.wikipedia.org/wiki/Resistor)
-So far, we have only talked about a single passive circuit component, the [Resistor {R}](https://en.wikipedia.org/wiki/Resistor). Well, what about [wire](https://en.wikipedia.org/wiki/Wire) you ask? Isn't that conductor considered a component? Sure it is, and when it gets long enough it begins to add [resistance](https://en.wikipedia.org/wiki/Electrical_resistance_and_conductance) as well. But in general, we'll consider our [wire](https://en.wikipedia.org/wiki/Wire) to be "perfect" in order to simplify our circuit analysis.
+We have talked biefly about the [Resistor {R}](https://en.wikipedia.org/wiki/Resistor), a passive circuit component. 
 
 The schematic symbols for various resistor type are shown below:
 
@@ -10,6 +10,8 @@ The schematic symbols for various resistor type are shown below:
 
 This [Resistance Simulator Applet](http://www4.uwsp.edu/physastr/kmenning/flash/AF_3302.swf) will allow you to visualize changing voltage, current and resistance, with an Alternating Current input.
 
+# [Wire](https://en.wikipedia.org/wiki/Wire)
+Well, what about [wire](https://en.wikipedia.org/wiki/Wire) you ask? Isn't the conductor itself considered a component? Sure it is, and when it gets long enough it begins to add [resistance](https://en.wikipedia.org/wiki/Electrical_resistance_and_conductance) as well. But for now, we'll consider our [wire](https://en.wikipedia.org/wiki/Wire) to be "perfect" in order to simplify our circuit analysis.
 # [Capacitors](https://en.wikipedia.org/wiki/Capacitor)
 
 A [Capacitor](https://en.wikipedia.org/wiki/Capacitor) is a passive two-terminal electrical component that stores electrical energy temporarily in an electrostatic  field. The forms of practical capacitors vary widely, but all contain at least two electrical conductors (plates) separated by a dielectric (i.e. an insulator that can store energy by becoming polarized). The schematic symbol for a capacitor is:
