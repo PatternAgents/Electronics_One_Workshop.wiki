@@ -116,7 +116,7 @@ Given the above simple logic gates, (i.e. NAND, NOR, or AND,OR, and NOT), you ca
 The 7400 series was one of the earliest standardized Integrated Circuit families for designing computers; it contains hundreds of devices that provide everything from basic logic gates, flip-flops, and counters, to special purpose bus transceivers and arithmetic logic units (ALU). These chips were the basis for some of the first computers.
 
 The early [7400 Logic](https://en.wikipedia.org/wiki/7400_series) series components were designed using BJTs,
-with later families (i.e. 74C00) changing to MOSFETs for lower power usage. There are now a wide variation of 74xx and 54xx families, including 74BCT00 and 74ABT00, with are BICMOS process (Bipolar Transistors and MOSFETS together).
+with later families (i.e. 74C00) changing to MOSFETs for lower power usage. There are now a wide variation of 74xx and 54xx families, including 74BCT00 and 74ABT00, which are both a BICMOS process (Bipolar Transistors and MOSFETS together).
 
 
 ![7400](https://upload.wikimedia.org/wikipedia/commons/2/26/7400.jpg)
