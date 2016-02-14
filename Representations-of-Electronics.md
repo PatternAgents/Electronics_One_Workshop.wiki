@@ -1,6 +1,6 @@
 + We use different representations of electronic systems for different purposes, to convey different types of information quickly and efficiently.  
 
-+ An engineer will begin with just a rough ["Block diagram"](https://en.wikipedia.org/wiki/Block_diagram) sketch of a complete system, and then refine that diagram as design decisions are made. 
++ An engineer will begin with just a rough ["Block diagram"](https://en.wikipedia.org/wiki/Block_diagram) sketch of a complete system, and then refine that ["Block diagram"](https://en.wikipedia.org/wiki/Block_diagram) as design decisions are made, and individual components are selected. 
 
 ![Amp](http://www.electronics-tutorials.ws/amplifier/amp37.gif?81223b)
 
