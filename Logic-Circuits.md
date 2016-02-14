@@ -28,7 +28,8 @@ A multiplexer (or "mux") is a device that selects one of several input signals a
 
 An electronic multiplexer makes it possible for several signals to share one wire or resource, for example one A/D converter or one communication line, instead of requiring one wire per input signal path.
 
-![Mux](https://en.wikipedia.org/wiki/Multiplexer#/media/File:Multiplexer2.png)
+![max](http://www.chem.uoa.gr/applets/appletgates/Images/Image3.gif)
+
 
 # [Demultiplexers](https://en.wikipedia.org/wiki/Binary_decoder) (Decoders)
 
