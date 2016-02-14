@@ -18,6 +18,7 @@
 + [Passive Circuits](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Passive-Circuits)
 + [Active Circuits](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Active-Circuits)
 + [Logic Circuits](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Logic-Circuits)
++ [Memory Circuits](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Memory-Circuits)
 + [Microcontroller Circuits](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Microcontroller-Circuits)  
 + [Input/Output Circuits](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Input-Output-Circuits)  
 + [Converter Circuits](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Converter-Circuits)  
