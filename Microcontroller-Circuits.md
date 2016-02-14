@@ -43,6 +43,8 @@ The contrast with a microcontroller is one of degree. Microcontrollers typically
 These generally include one or more  [System-On-Chip](https://en.wikipedia.org/wiki/System_on_a_chip) devices.
 The new [Raspberry Pi Zero](https://www.raspberrypi.org/products/pi-zero/) is a good example of a [System-On-Module](https://en.wikipedia.org/wiki/Computer-on-module).
 
+![zero](http://zdnet4.cbsistatic.com/hub/i/r/2015/11/30/2935b162-cf12-4153-a8f0-4d08beac88ec/resize/270xauto/bd836add2027339d707756c10181512f/pizero.jpg) 
+
 ## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Input-Output-Circuits)
 
 --------------------------------------------------------
