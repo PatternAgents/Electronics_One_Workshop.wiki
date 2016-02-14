@@ -72,6 +72,17 @@ By configuring two transistors in a cross wired topology, we can make a circuit 
 
 ![FF](https://upload.wikimedia.org/wikipedia/commons/1/14/Transistor_Bistable_interactive_animated_EN.svg)
 
+Flip-flops and latches are used as data storage elements. A flip-flop stores a single bit (binary digit) of data; one of its two states represents a "one" and the other represents a "zero". Flip-flops can be either simple (transparent or opaque) or clocked (synchronous or edge-triggered). Usually we use the term flip-flop for discussing clocked circuits; the simple Flip-flop types (transparent one) are commonly called Latches.
+
+# [Sequential or Clocked Logic](https://en.wikipedia.org/wiki/Sequential_logic)
+
+An Asynchronous circuit, is digital logic circuit which is not governed by a clock circuit;
+the signals "Flow" from input to output according to their own timing. A Synchronous circuit, on the other hand, is a digital logic circuit which IS governed by a clock circuit; and signals can change state only after a "tick" of the clock has elapsed.
+
+Sequential logic is used to construct finite state machines, a basic building block used in all digital circuitry, as well as memory circuits. Virtually all circuits in modern devices are a mixture of combinational and sequential logic.
+
+![seq](http://hades.mech.northwestern.edu/images/c/cd/D_flipflop_timing.gif)
+
 # [Complex Logic Gates](https://en.wikipedia.org/wiki/Logic_gate#Universal_logic_gates)
 
 Given the above simple logic gates, (i.e. NAND, NOR, or AND,OR, and NOT), you can make every function that you might ever want. But Integrated Circuits began to get more specialized, in order to make them smaller and more power efficient, so more [Complex Logic Gates](https://en.wikipedia.org/wiki/Logic_gate#Universal_logic_gates) were designed. These include components like, adders, subtractors, arithmetic logic units (ALUs) and more.
