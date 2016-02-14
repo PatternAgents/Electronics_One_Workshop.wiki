@@ -33,6 +33,7 @@ There is not really a good distinction between a [Microprocessor](https://en.wik
 
 --------------------------------------------------------
 ## Further (Links) ##
++ [Mikroe - Intor to Microcontrollers](http://www.mikroe.com/chapters/view/64/chapter-1-introduction-to-microcontrollers/)
 + [Intro to ARM Cortex](http://users.ece.utexas.edu/~valvano/arm/outline1.htm)
 + [Schematic Symbols](https://www.fgc.edu/wp-content/uploads/2012/01/symbols-elect.pdf)
 + [JavaScript on Things (JSoT) Glossary](https://github.com/lyzadanger/JSoT)
