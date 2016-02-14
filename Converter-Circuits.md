@@ -8,7 +8,13 @@
 
 ![adc](http://users.ece.utexas.edu/~valvano/Volume1/E-Book/C14_ADCdataAcquisition_files/Fig14_1.jpg)
 
-+ You can see from the above example of a 12-bit Analog-to-Digital converter, which produces numbers from 0 to 4095.
++ The above example is a 12-bit Analog-to-Digital converter, which produces numbers from 0 to 4095. So, when the input is at 3.3 Volts the ADC will return a result of 4095. When the input is at Zero (0) Volts, the ADC will return a result of 0.
+
+There are many considerations when choosing or using an ADC component, with the most significant ones typically being [resolution](https://en.wikipedia.org/wiki/Analog-to-digital_converter#Resolution) (how many bits of precision), and the [sampling rate](https://en.wikipedia.org/wiki/Analog-to-digital_converter#Sampling_rate) (how many ADC samples per second), other considerations are [power and accuracy](https://en.wikipedia.org/wiki/Analog-to-digital_converter#Relative_speed_and_precision).
+
+The schematic symbol for an [ADC](https://en.wikipedia.org/wiki/Analog-to-digital_converter)
+
+![adc](https://upload.wikimedia.org/wikipedia/commons/f/f0/ADC_Symbol.svg)
 
 ## <a name="DAC">DAC</a> 
 
