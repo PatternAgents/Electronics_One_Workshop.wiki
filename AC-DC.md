@@ -25,11 +25,24 @@ No, not that [AC~DC](https://en.wikipedia.org/wiki/AC/DC), I'm talking about [Al
 
 ![Waveforms](https://upload.wikimedia.org/wikipedia/commons/7/77/Waveforms.svg)
 
-## Duty Cycle
+# [Duty Cycle](https://en.wikipedia.org/wiki/Duty_cycle)
+
 + In an [Alternating Current](https://en.wikipedia.org/wiki/Alternating_current) [Waveform](https://en.wikipedia.org/wiki/Waveform) the ratio of "On" time to "Off" time (or positive time to negative time) is known as the [Duty Cycle](https://en.wikipedia.org/wiki/Duty_cycle). Changing the [Duty Cycle](https://en.wikipedia.org/wiki/Duty_cycle) modifies the width of the pulses, and is also called [Pulse Width Modulation](https://en.wikipedia.org/wiki/Pulse-width_modulation). We'll be using [Pulse Width Modulation](https://en.wikipedia.org/wiki/Pulse-width_modulation) (or PWM for short) later on, to control things like motors and dim lights using micro-controllers like the Arduino.
 
   ![DutyCycle](https://upload.wikimedia.org/wikipedia/commons/0/02/PWM_duty_cycle_with_label.gif)
 
+# [Impedance](https://en.wikipedia.org/wiki/Electrical_impedance)
+
+Up to this point we have really only talked about Ohm's Law in term of [Direct Current](https://en.wikipedia.org/wiki/Direct_current) circuits, and of course, things get more complicated as you apply [Alternating Current](https://en.wikipedia.org/wiki/Alternating_current) to a circuit. Because the circuit can react differently depending on the frequency of the [Alternating Current](https://en.wikipedia.org/wiki/Alternating_current) applied, we use the term [Impedance](https://en.wikipedia.org/wiki/Electrical_impedance) to describe it.
+
+In quantitative terms, it is the complex ratio of the voltage to the current in an alternating current (AC) circuit. Impedance extends the concept of resistance to AC circuits, and possesses both magnitude and phase, unlike resistance, which has only magnitude. When a circuit is driven with direct current (DC), there is no distinction between impedance and resistance; the latter can be thought of as impedance with zero phase angle.
+
+It is necessary to introduce the concept of impedance in AC circuits because there are two additional impeding mechanisms to be taken into account besides the normal resistance of DC circuits: the induction of voltages in conductors self-induced by the magnetic fields of currents (inductance), and the electrostatic storage of charge induced by voltages between conductors (capacitance). The impedance caused by these two effects is collectively referred to as reactance and forms the imaginary part of complex impedance whereas resistance forms the real part.
+
+The symbol for impedance is usually Z and it may be represented by writing its magnitude and phase in the form |Z|∠θ. However, cartesian complex number representation is often more powerful for circuit analysis purposes.
+
+-----------------------------------------
+# Historical
 + In the [War of Currents](https://en.wikipedia.org/wiki/War_of_Currents) Thomas Edison and Nikola Tesla (and their proxies - Westighouse and General Electric) waged commercial war to see if America would have DC (Edison) or AC (Tesla) electricity wired to every home. As you likely know, AC won the war, as DC is more lossy to distribute over long distances. Tesla was an amazing engineer, as he could hold complete, complex designs and simulations in his head before ever putting them down on paper.
 
 ![CurrentWars](http://s3.amazonaws.com/ksr/projects/204257/photo-full.jpg)
