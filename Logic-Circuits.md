@@ -82,7 +82,7 @@ to pull the bus to a low voltage (or "off" or a "0", or "False").
 ![oc1](http://i20.servimg.com/u/f20/11/80/59/89/open_c10.png)
 
 Think of it as the pull chain on the bus to indicate to the driver that you want to get off at the next stop,
-any passenger can pull the chain to request a stop. [Open-Collector Logic](https://en.wikipedia.org/wiki/Open_collector)is like that.
+any passenger can pull the chain to request a stop. [Open-Collector Logic](https://en.wikipedia.org/wiki/Open_collector) is just like that.
 
 # [Storage]() The Flip-Flop
 
