@@ -107,6 +107,10 @@ The schematic symbol for the "D" Type Flip Flop:
 
 You'll see that the Input (D) is only "sampled" when the clock transitions from a Low Voltage(0) to a High Voltage (1) and effects the Output (Q).  The transitions on the Input(D) that are a higher frequency than the Clock are lost.
 
+# [Frequency Division and Counting](https://en.wikipedia.org/wiki/Counter_(digital))
+
+![Count](http://www.electronics-tutorials.ws/counter/cou1.gif?81223b)
+
 # [Complex Logic Gates](https://en.wikipedia.org/wiki/Logic_gate#Universal_logic_gates)
 
 Given the above simple logic gates, (i.e. NAND, NOR, or AND,OR, and NOT), you can make every function that you might ever want. But Integrated Circuits began to get more specialized, in order to make them smaller and more power efficient, so more [Complex Logic Gates](https://en.wikipedia.org/wiki/Logic_gate#Universal_logic_gates) were designed. These include components like, adders, subtractors, arithmetic logic units (ALUs) and more.
