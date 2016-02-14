@@ -36,8 +36,9 @@ A microcontroller is a small computer on a single integrated circuit containing 
 --------------------------------------------------------
 ## Further (Links) ##
 + [Mikroe - Intro to Microcontrollers](http://www.mikroe.com/chapters/view/64/chapter-1-introduction-to-microcontrollers/)
-+ [Intro to ARM Cortex](http://users.ece.utexas.edu/~valvano/arm/outline1.htm)
-+ [Intro to ARM Cortex M-3](https://www.udemy.com/arm-processor-a-to-z-introduction-part-1/)
++ [Texas - Intro to ARM Cortex](http://users.ece.utexas.edu/~valvano/arm/outline1.htm)
++ [Farnell- Intro to ARM Cortex](https://www.youtube.com/watch?v=S2_KtA_6y80)
++ [Udemy - Intro to ARM Cortex M-3](https://www.udemy.com/arm-processor-a-to-z-introduction-part-1/)
 + [Schematic Symbols](https://www.fgc.edu/wp-content/uploads/2012/01/symbols-elect.pdf)
 + [JavaScript on Things (JSoT) Glossary](https://github.com/lyzadanger/JSoT)
 + [Sparkfun Starter Tutorials](https://learn.sparkfun.com/tutorials/where-do-i-start#starter-tutorials)
