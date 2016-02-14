@@ -20,7 +20,9 @@ Most of the computers, controllers, and micro-controllers we'll be talking about
 
 # [Microprocessor or Microcontroller](https://en.wikipedia.org/wiki/Microprocessor)
 
-There is not really a good distinction between a [Microprocessor](https://en.wikipedia.org/wiki/Microprocessor) and a  [Microcontroller](https://en.wikipedia.org/wiki/Microcontroller) other than size and performance ([Microcontroller](https://en.wikipedia.org/wiki/Microcontroller) are generally smaller and less expensive). Hoever, they both can run programs and interact with the real world using thier input/output pins.
+There is not really a good distinction between a [Microprocessor](https://en.wikipedia.org/wiki/Microprocessor) and a  [Microcontroller](https://en.wikipedia.org/wiki/Microcontroller) other than size and performance ([Microcontroller](https://en.wikipedia.org/wiki/Microcontroller) are generally smaller and less expensive). However, they both can run programs and interact with the real world using their input/output pins.
+
+![ARM](http://images.anandtech.com/doci/5567/The_Total_Processor_Overview_Man_Oct11_WEB.jpg)
 
 ## [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Input-Output-Circuits)
 
