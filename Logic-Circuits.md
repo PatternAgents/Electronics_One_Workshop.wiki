@@ -73,8 +73,8 @@ but it's more of "party line" since they are all talking at once. A typical exam
 
 ![i2c](http://learn.parallax.com/sites/default/files/content/propeller-c-tutorials/Protocols/DIY%20I2C/i2cBusExample.png)
 
-The way that [Open-Collector Logic](https://en.wikipedia.org/wiki/Open_collector) works, is that a Resistor is used to "Pull-Up" the bus to a high voltage (or "on" or a "1", or "True") when no other drivers are active.
-Any other device on the bus can activate it's [Open-Collector Output](https://en.wikipedia.org/wiki/Open_collector)
+The way that [Open-Collector Logic](https://en.wikipedia.org/wiki/Open_collector) works, is that a Resistor is used to "Pull-Up" the bus to a high voltage (or "on" or a "1", or "True") when no other devices are active.
+Any device on the bus can activate it's [Open-Collector Output](https://en.wikipedia.org/wiki/Open_collector)
 to pull the bus to a low voltage (or "off" or a "0", or "False").
 
 ![oc](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/OpencollectorV3.png/300px-OpencollectorV3.png)
