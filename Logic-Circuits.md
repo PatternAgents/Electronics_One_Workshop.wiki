@@ -69,13 +69,20 @@ This is an important concept in modern embedded electronics, as it is an inexpen
 # [Open-Collector Logic](https://en.wikipedia.org/wiki/Open_collector)
 
 [Three-State Logic](https://en.wikipedia.org/wiki/Three-state_logic) enabled us to have several different circuits sharing the same wire, by disconnecting all other circuits but the one allowed to use it. [Open-Collector Logic](https://en.wikipedia.org/wiki/Open_collector) also allows several outputs to share the same wire,
-but it's more of "party line" since they are all talking at once.
-  
+but it's more of "party line" since they are all talking at once. A typical example of an [Open-Collector Logic](https://en.wikipedia.org/wiki/Open_collector) is the Inter-Integrated Circuit Bus, or [I2C](https://en.wikipedia.org/wiki/I%C2%B2C) bus, commonly used in embedded electronics for connecting integrated circuits together.
+
+![i2c](http://learn.parallax.com/sites/default/files/content/propeller-c-tutorials/Protocols/DIY%20I2C/i2cBusExample.png)
+
+The way that [Open-Collector Logic](https://en.wikipedia.org/wiki/Open_collector) works, is that a Resistor is used to "Pull-Up" the bus to a high voltage (or "on" or a "1", or "True") when no other drivers are active.
+Any other device on the bus can activate it's [Open-Collector Output](https://en.wikipedia.org/wiki/Open_collector)
+to pull the bus to a low voltage (or "off" or a "0", or "False").
+
 ![oc](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/OpencollectorV3.png/300px-OpencollectorV3.png)
 
 ![oc1](http://i20.servimg.com/u/f20/11/80/59/89/open_c10.png)
 
-![i2c](http://learn.parallax.com/sites/default/files/content/propeller-c-tutorials/Protocols/DIY%20I2C/i2cBusExample.png)
+Think of it as the pull chain on the bus to indicate to the driver that you want to get off at the next stop,
+any passenger can pull the chain to request a stop. [Open-Collector Logic](https://en.wikipedia.org/wiki/Open_collector)is like that.
 
 # [Storage]() The Flip-Flop
 
