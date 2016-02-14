@@ -73,9 +73,9 @@ You can think of the Base(B) as the "gas-pedal" for the bus, the more you forwar
 
 While "FETs" existed before the 1960's, they were really only manufactured for consumer use in the mid-1960's, which pretty much revolutionized amplifiers of that period, and saw the rapid decline of the more power hungry and fragile [Vacuum-Tube](https://en.wikipedia.org/wiki/Vacuum_tube) amplifiers.
 
-Where the previous [BJT](https://en.wikipedia.org/wiki/Bipolar_junction_transistor) has two(2) junctions,
-the [Field Effect Transistors (FETs)](https://en.wikipedia.org/wiki/Field-effect_transistor) has a "channel"
-connecting the Source(S) terminal to the Drain(D) terminal, with the Gate(G) terminal in the middle.
+Where the previous [BJT](https://en.wikipedia.org/wiki/Bipolar_junction_transistor) has two junctions,
+the [Field Effect Transistor](https://en.wikipedia.org/wiki/Field-effect_transistor) has a "channel"
+connecting the Source(S) terminal to the Drain(D) terminal, with the Gate(G) terminal in the middle. This is a different physical topology in how the transistor is designed and constructed than the [BJT](https://en.wikipedia.org/wiki/Bipolar_junction_transistor). 
 
 ![mosfet](https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Lateral_mosfet.svg/220px-Lateral_mosfet.svg.png)
 
