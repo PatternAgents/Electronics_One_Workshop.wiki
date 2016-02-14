@@ -58,7 +58,7 @@ What they created first, was a [Diode](https://en.wikipedia.org/wiki/Diode#Semic
 
 #[The BJT](https://en.wikipedia.org/wiki/Bipolar_junction_transistor) Bipolar Junction Transistors
 
-Okay, so if one P-N junction made a [ Diode](https://en.wikipedia.org/wiki/Diode#Semiconductor_diodes)
+Okay, so if one P-N junction made a [ Diode](https://en.wikipedia.org/wiki/Diode#Semiconductor_diodes),
 what did two P-N junctions make? Well, that was the first [transistor](https://en.wikipedia.org/wiki/Transistor), the [BJT](https://en.wikipedia.org/wiki/Bipolar_junction_transistor) (Bipolar Junction Transistor). The basic function of a BJT is to amplify current. This allows BJTs to be used as amplifiers or switches, giving them wide applicability in electronic systems. Depending on the order of the doping, you have two types of BJT, namely
 NPN, and PNP
 
