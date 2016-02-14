@@ -75,3 +75,7 @@ this simple introduction, we will cover those concepts as they are needed.
 
 ========================
 Further (Links)
+
++ [Bucknell - Intro to Circuit Analysis](https://www.facstaff.bucknell.edu/mastascu/eLessonsHTML/Circuit/Circuit1.html)
++ [Wikiversity - Intro to Circuit Analysis](https://en.wikiversity.org/wiki/Electric_Circuit_Analysis)
++ [MIT - OpenCourseWare](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-002-circuits-and-electronics-spring-2007/video-lectures/lecture-1/)
