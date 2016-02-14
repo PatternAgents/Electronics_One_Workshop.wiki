@@ -17,6 +17,7 @@ Today, most processors implement such separate signal pathways for performance r
 ![harvard](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Harvard_architecture.svg/320px-Harvard_architecture.svg.png)
 
 Most of the computers, controllers, and micro-controllers we'll be talking about are [Harvard Architecture](https://en.wikipedia.org/wiki/Harvard_architecture), like the Arduino AVR, and the ARM Cortex microcontrollers.
+Raspberry Pi, Beaglebone, etc. are all [Harvard Architecture](https://en.wikipedia.org/wiki/Harvard_architecture) processors.
 
 # [Microprocessor or Microcontroller](https://en.wikipedia.org/wiki/Microprocessor)
 
