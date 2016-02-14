@@ -10,7 +10,17 @@ but with the trend for increasing memory this made sense.
 
 # [Harvard Architecture](https://en.wikipedia.org/wiki/Harvard_architecture)
 
+The Harvard architecture is a computer architecture with physically separate storage and signal pathways for instructions and data. The term originated from the Harvard Mark I relay-based computer, which stored instructions on punched tape (24 bits wide) and data in electro-mechanical relays. These early machines had data storage entirely contained within the central processing unit, and provided no access to the instruction storage as data. Programs needed to be loaded by an operator; the central processing unit could not initialize itself.
+
+Today, most processors implement such separate signal pathways for performance reasons, but actually implement a modified Harvard architecture, so they can support tasks like loading a program from disk storage as data and then executing it.
+
 ![harvard](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Harvard_architecture.svg/320px-Harvard_architecture.svg.png)
+
+Most of the computers, controllers, and micro-controllers we'll be talking about are [Harvard Architecture](https://en.wikipedia.org/wiki/Harvard_architecture), like the Arduino AVR, and the ARM Cortex microcontrollers.
+
+# [Microprocessor or Microcontroller](https://en.wikipedia.org/wiki/Microprocessor)
+
+There is not really a good distinction between a [Microprocessor](https://en.wikipedia.org/wiki/Microprocessor) and a  [Microcontroller](https://en.wikipedia.org/wiki/Microcontroller) other than size and performance ([Microcontroller](https://en.wikipedia.org/wiki/Microcontroller) are generally smaller and less expensive). Hoever, they both can run programs and interact with the real world using thier input/output pins.
 
 ## [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Input-Output-Circuits)
 
