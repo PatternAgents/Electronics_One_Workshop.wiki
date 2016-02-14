@@ -37,6 +37,12 @@ A system on a chip or system on chip (SoC or SOC) is an integrated circuit (IC) 
 
 The contrast with a microcontroller is one of degree. Microcontrollers typically have under 100 KB of RAM (often just a few kilobytes) and often really are single-chip-systems, whereas the term SoC is typically used for more powerful processors, capable of running software such as the desktop versions of Windows and Linux, which need external memory chips (flash, RAM) to be useful, and which are used with various external peripherals
 
+# [System-On-Module](https://en.wikipedia.org/wiki/Computer-on-module)
+
+[System-On-Module](https://en.wikipedia.org/wiki/Computer-on-module) or [Computer-On-Module](https://en.wikipedia.org/wiki/Computer-on-module) refers to a complete System on a small PCB board or module.
+These generally include one or more  [System-On-Chip](https://en.wikipedia.org/wiki/System_on_a_chip) devices.
+The new [Raspberry Pi Zero](https://www.raspberrypi.org/products/pi-zero/) is a good example of a [System-On-Module](https://en.wikipedia.org/wiki/Computer-on-module).
+
 ## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Input-Output-Circuits)
 
 --------------------------------------------------------
