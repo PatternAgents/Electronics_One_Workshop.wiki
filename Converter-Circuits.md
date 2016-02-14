@@ -27,7 +27,9 @@ is shown below (it's the ADC symbol reversed...)
 
 ![DAC](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/DAC_Symbol.jpg/320px-DAC_Symbol.jpg)
 
-## <a name="DELSIG">DELSIG</a> 
+## <a name="DELSIG" href="https://en.wikipedia.org/wiki/Delta-sigma_modulation#Analog_to_digital_conversion">DELSIG</a> 
+
+## ## <a name="SAR" href="https://en.wikipedia.org/wiki/Successive_approximation_ADC">SAR</a> 
 
 ## [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Memory-Circuits)
 
