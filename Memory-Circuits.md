@@ -9,6 +9,12 @@ Most computer memory systems use [Volatile Memory](https://en.wikipedia.org/wiki
 
 ![mem](http://cdn.iopscience.com/images/0034-4885/75/7/076502/Full/rpp405779f01_online.jpg)
 
+So what do some of these memory acronyms mean?
+
++ [OTP](https://en.wikipedia.org/wiki/Programmable_read-only_memory) One-Time-Programmable, you can write it exactly once, better get it write, right!
++ [ROM](https://en.wikipedia.org/wiki/Read-only_memory) Read-Only-Memory, non-volatile.
++ [RAM](https://en.wikipedia.org/wiki/Random-access_memory) Random Access Memory, reads and writes, typically volatile.
+
 As we get into more complex components, or chips, you will notice that their schematic symbols
 are usually just a simple box or rectangle, with each of the pins labeled. In order to determine
 the function, you'll need to refer to the [Data Sheet](https://en.wikipedia.org/wiki/Datasheet) for the actual component. Each component's function can be found by referencing the  [Data Sheet](https://en.wikipedia.org/wiki/Datasheet) for that part number. Check below if you would like some good tutorials about reading a [Data Sheet](https://en.wikipedia.org/wiki/Datasheet).
