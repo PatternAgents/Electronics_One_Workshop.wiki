@@ -36,7 +36,7 @@ An electronic multiplexer makes it possible for several signals to share one wir
 A [Demultiplexer](https://en.wikipedia.org/wiki/Binary_decoder) (or Decoder) is the opposite of a multiplexer,
 demultiplexers take one data input and a number of selection inputs, and they have several outputs that the input signal can be routed to, based on the selection inputs. [Demultiplexer](https://en.wikipedia.org/wiki/Binary_decoder)  forward the data input to one of the outputs depending on the values of the selection inputs. 
 
-![dec](https://en.wikipedia.org/wiki/Multiplexer#/media/File:Telephony_multiplexer_system.gif)
+![dec](https://upload.wikimedia.org/wikipedia/commons/e/e0/Telephony_multiplexer_system.gif)
 
 
 # [Logic Thresholds](https://en.wikipedia.org/wiki/Multi-threshold_CMOS)
