@@ -64,8 +64,8 @@ NPN, and PNP
 
 ![NPN](http://macao.communications.museum/images/exhibits/2_10_3_2_chi.png) ![PNP](http://macao.communications.museum/images/exhibits/2_10_3_3_chi.png)
 
-The three terminal are known as the Emitter(E), Base(B), and Collector(C), with the Base(B) in the middle.
-You can think of the Base(B) as the "gas-pedal" for the bus, the more you forward bias the Base(B) (i.e. push on the pedal), the more current will flow (and the faster you will go...)
+The three terminals are known as the Emitter(E), Base(B), and Collector(C); with the Base(B) in the middle.
+You can think of the Base(B) as the "gas-pedal" for the bus, the more you forward bias the Base(B) (i.e. push on the pedal), the more current will flow (and the faster you will go...) Or, like a water valve, open it (forward bias) and more water flows, close it and less water (current) flows.
 
 ![BJT](https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/NPN_BJT_Basic_Operation_%28Active%29.svg/300px-NPN_BJT_Basic_Operation_%28Active%29.svg.png)
 
