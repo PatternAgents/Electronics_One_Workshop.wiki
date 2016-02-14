@@ -16,7 +16,16 @@ The schematic symbol for an [ADC](https://en.wikipedia.org/wiki/Analog-to-digita
 
 ![adc](https://upload.wikimedia.org/wikipedia/commons/f/f0/ADC_Symbol.svg)
 
-## <a name="DAC">DAC</a> 
+## <a name="DAC" href="https://en.wikipedia.org/wiki/Digital-to-analog_converter">DAC</a> 
+
+The [Digital-to-Analog Converter](https://en.wikipedia.org/wiki/Digital-to-analog_converter) or [DAC](https://en.wikipedia.org/wiki/Digital-to-analog_converter) for short, is the opposite of the  [ADC](https://en.wikipedia.org/wiki/Analog-to-digital_converter); it takes a digital number as input and outputs a Analog signal, either Current or Voltage.
+
+![DAC1](http://www.fiber-optics.info/assets/glossary/images/D-A-converter.gif)
+
+The schematic symbol for the [Digital-to-Analog Converter](https://en.wikipedia.org/wiki/Digital-to-analog_converter)
+is shown below (it's the ADC symbol reversed...)
+
+![DAC](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/DAC_Symbol.jpg/320px-DAC_Symbol.jpg)
 
 ## <a name="DELSIG">DELSIG</a> 
 
