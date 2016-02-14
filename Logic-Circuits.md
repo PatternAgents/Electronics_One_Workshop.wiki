@@ -39,9 +39,9 @@ demultiplexers take one data input and a number of selection inputs, and they ha
 ![dec](https://upload.wikimedia.org/wikipedia/commons/e/e0/Telephony_multiplexer_system.gif)
 
 
-# [Logic Thresholds](https://en.wikipedia.org/wiki/Multi-threshold_CMOS)
+# [Logic Thresholds](https://en.wikipedia.org/wiki/Multi-threshold_CMOS) (What is True?)
 
-All Digital Signals are actually Analog Signals also, it is just that there is some agreement as to what Voltage range constitutes "ON", and which Voltage range constitutes "OFF". These Voltages are referred to as the Threshold Voltages, and you will see them abbreviated on data sheets as things like Vil and Vih (the Voltage Input considered to be Low "0", and the Voltage Input considered to be High "1"). That is the difference you will see between different logic families, like CMOS, Low Voltage CMOS, TTL, etc. , what voltages they operate on (3.3 volts of 5 volts) and what Voltages are considered to be "ON' and "OFF".
+All Digital Signals are actually Analog Signals also, it is just that there is some agreement as to what Voltage range constitutes "ON" or True, and which Voltage range constitutes "OFF", or False. These Voltages are referred to as the Threshold Voltages, and you will see them abbreviated on data sheets as things like Vil and Vih (the Voltage Input considered to be Low "0", and the Voltage Input considered to be High "1"). That is the difference you will see between different logic families, like CMOS, Low Voltage CMOS, TTL, etc. , what voltages they operate on (3.3 volts of 5 volts) and what Voltages are considered to be "ON' and "OFF". It is also the reason we often have to use level translation circuitry when going from 3.3 Volt logic to 5.0 Volt logic, they can have different viewpoints on what constitutes True and False...
 
 # [Three State Logic Gates](https://en.wikipedia.org/wiki/Logic_gate#Three-state_logic_gates)
 
@@ -62,6 +62,11 @@ you can see how we can make multiplexer using [Three-State Logic](https://en.wik
 
 ![tris](http://www.edwardbosworth.com/CPSC2105/MyTextbook2105_HTM/MyText2105_Ch04_V06_files/image091.jpg)
 
+
+
+# [7400 Logic](https://en.wikipedia.org/wiki/7400_series)
+
+The 7400 series was one of the earliest standardized Integrated Circuit families for designing computers; it contains hundreds of devices that provide everything from basic logic gates, flip-flops, and counters, to special purpose bus transceivers and arithmetic logic units (ALU). Specific functions are described in a list of 7400 series integrated circuits.
 ## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Microcontroller-Circuits)
 
 ==========================
