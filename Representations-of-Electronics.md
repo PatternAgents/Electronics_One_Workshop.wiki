@@ -1,6 +1,6 @@
 + We use different representations of electronic systems for different purposes, to convey different types of information quickly and efficiently.  
 
-+ An engineer will begin with just a rough ["Block diagram"](https://en.wikipedia.org/wiki/Block_diagram) sketch of a complete system, and then refine that diagram as design decisions are made. That is usually followed a more detailed [Schematic, or Schematic Diagram](https://en.wikipedia.org/wiki/Schematic) as further design decisions are made. 
++ An engineer will begin with just a rough ["Block diagram"](https://en.wikipedia.org/wiki/Block_diagram) sketch of a complete system, and then refine that diagram as design decisions are made. That is usually followed a more detailed diagram that shows individual components, known as a [Schematic, or Schematic Diagram](https://en.wikipedia.org/wiki/Schematic). 
 
 ![Amp](http://www.electronics-tutorials.ws/amplifier/amp37.gif?81223b)
   
