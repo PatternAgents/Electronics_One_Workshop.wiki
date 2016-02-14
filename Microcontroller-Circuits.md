@@ -29,7 +29,7 @@ There is not really a good distinction between a [Microprocessor](https://en.wik
 
 A microcontroller is a small computer on a single integrated circuit containing a processor core, memory, and programmable input/output peripherals. Program memory (FLASH) is also often included on chip, as well as a typically small amount of RAM. Microcontrollers are designed for embedded applications, in contrast to the microprocessors used in personal computers or other general purpose applications consisting of various discrete chips and having an order of magnitude more memory.
 
-Since this is intended to primarily be an electronics hardware primer, I'm not going to get into the specifics of the microprocessor Instruction Set Architectures, and how to write programs, that will be [covered separately in the Arduino IDE introduction](https://www.youtube.com/watch?v=jRqLFn9rDJs).
+Since this is intended to primarily be an electronics hardware primer for programmers, I'm not going to get into the specifics of the microprocessor Instruction Set Architectures, and how to write programs, as I'm assuming that you have some familiarity with that already.  [There are several good Arduino IDE introduction videos already](https://www.youtube.com/watch?v=jRqLFn9rDJs).
 
 # [System-On-Chip](https://en.wikipedia.org/wiki/System_on_a_chip)
 
