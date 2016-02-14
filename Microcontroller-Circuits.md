@@ -25,10 +25,15 @@ There is not really a good distinction between a [Microprocessor](https://en.wik
 
 ![ARM](http://images.anandtech.com/doci/5567/The_Total_Processor_Overview_Man_Oct11_WEB.jpg)
 
+# Microcontroller Overview()
+
+![mu](http://www.atmel.com/Images/samd20_overview_img1.png)
+
 ## [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Input-Output-Circuits)
 
 --------------------------------------------------------
 ## Further (Links) ##
++ [Intro to ARM Cortex](http://users.ece.utexas.edu/~valvano/arm/outline1.htm)
 + [Schematic Symbols](https://www.fgc.edu/wp-content/uploads/2012/01/symbols-elect.pdf)
 + [JavaScript on Things (JSoT) Glossary](https://github.com/lyzadanger/JSoT)
 + [Sparkfun Starter Tutorials](https://learn.sparkfun.com/tutorials/where-do-i-start#starter-tutorials)
