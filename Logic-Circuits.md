@@ -70,7 +70,7 @@ This is an important concept in modern embedded electronics, as it is an inexpen
 
 By configuring two transistors in a cross wired topology, we can make a circuit the "sticks" in the "On" or "Off" state, which means it remembers it's state, and can act as storage. This is the basis of all memory systems.
 
-![FF](https://upload.wikimedia.org/wikipedia/commons/1/14/Transistor_Bistable_interactive_animated_EN.svg)
+[![FF](https://upload.wikimedia.org/wikipedia/commons/1/14/Transistor_Bistable_interactive_animated_EN.svg)](https://upload.wikimedia.org/wikipedia/commons/1/14/Transistor_Bistable_interactive_animated_EN.svg)
 
 Flip-flops and latches are used as data storage elements. A flip-flop stores a single bit (binary digit) of data; one of its two states represents a "one" and the other represents a "zero". Flip-flops can be either simple (transparent or opaque) or clocked (synchronous or edge-triggered). Usually we use the term flip-flop for discussing clocked circuits; the simple Flip-flop types (transparent one) are commonly called Latches.
 
