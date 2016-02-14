@@ -24,7 +24,13 @@ A telephone directory book is a large [Lookup Table](https://en.wikipedia.org/wi
 we access the phone number by looking up the person's name. In a electronic lookup table,
 we program a memory to hold some function, and we use the address of the memory to access that function.
 
-[Lookup Tables](https://en.wikipedia.org/wiki/Lookup_table) are very useful for creating functions using just basic components. For example, we can program a memory to act as a [Lookup Table](https://en.wikipedia.org/wiki/Lookup_table) for a [Sine Wave function](http://www.daycounter.com/Calculators/Sine-Generator-Calculator.phtml). If we wanted to produce a Sine Waveform,
+[Lookup Tables](https://en.wikipedia.org/wiki/Lookup_table) are very useful for creating functions using just basic components. For example, we can program a memory to act as a [Lookup Table](https://en.wikipedia.org/wiki/Lookup_table) for a [Sine Wave function](http://www.daycounter.com/Calculators/Sine-Generator-Calculator.phtml). 
+
+![sinewave](https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Simple_sine_wave.svg/320px-Simple_sine_wave.svg.png)
+
+1{digiwave](http://www.ni.com/cms/images/devzone/tut/1fig_qual.gif)
+
+If we wanted to produce a Sine Waveform,
 we would just need to count out the locations of the [Lookup Tables](https://en.wikipedia.org/wiki/Lookup_table) in order.
 
 ![DAC](http://image1.slideserve.com/2999751/example-function-generator-using-a-rom-and-a-dac-n.jpg)
