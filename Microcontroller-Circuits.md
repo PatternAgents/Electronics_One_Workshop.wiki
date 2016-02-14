@@ -1,3 +1,4 @@
+![cc](http://cnx.org/resources/1fcb7bc368a6ee12e612d33543e4d808fd747ddc/Picture%201.png)
 
 ## [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Input-Output-Circuits)
 
