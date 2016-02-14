@@ -11,7 +11,7 @@ Most computer memory systems use [Volatile Memory](https://en.wikipedia.org/wiki
 
 # [Bits, Nibble, Bytes, and more](https://en.wikipedia.org/wiki/Byte)
 
-A bit, also known as a Shannon, is the basic unit of information in computing and digital communications.[1] A bit can have only one of two values, and may therefore be physically implemented with a two-state device. These values are most commonly represented as either a 0 or 1. The term bit is a portmanteau of binary digit.
+A bit, also known as a Shannon, is the basic unit of information in computing and digital communications. A bit can have only one of two values, and may therefore be physically implemented with a two-state device. These values are most commonly represented as either a 0 or 1. The term bit is a portmanteau of binary digit.
 
 The byte is a unit of digital information that consists of eight bits.
  
