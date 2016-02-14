@@ -24,7 +24,7 @@ The schematic symbol for an [ADC](https://en.wikipedia.org/wiki/Analog-to-digita
 
 ## <a name="SAR" href="https://en.wikipedia.org/wiki/Successive_approximation_ADC">ADC SAR Type</a> 
 
-+ A [Successive Approximation Result](https://en.wikipedia.org/wiki/Successive_approximation_ADC) ADC is a type of analog-to-digital converter that converts a continuous analog waveform into a discrete digital representation by performing a binary search through all possible quantization levels before finally converging upon a digital output for each conversion. It is much faster (and use more power) than a DELSIG ADC.
++ A [Successive Approximation Result](https://en.wikipedia.org/wiki/Successive_approximation_ADC) ADC is a type of analog-to-digital converter that converts a continuous analog waveform into a discrete digital representation by performing a binary search through all possible quantization levels before finally converging upon a digital output for each conversion. It is much faster (and uses more power) than a DELSIG ADC.
 
 ## <a name="DAC" href="https://en.wikipedia.org/wiki/Digital-to-analog_converter">DAC</a> 
 
