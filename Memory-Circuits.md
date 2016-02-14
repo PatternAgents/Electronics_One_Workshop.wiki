@@ -11,8 +11,8 @@ Most computer memory systems use [Volatile Memory](https://en.wikipedia.org/wiki
 
 So what do some of these memory acronyms mean?
 
-+ [ROM](https://en.wikipedia.org/wiki/Read-only_memory) Read-Only-Memory, non-volatile.
 + [RAM](https://en.wikipedia.org/wiki/Random-access_memory) Random Access Memory, reads and writes, typically volatile.
++ [ROM](https://en.wikipedia.org/wiki/Read-only_memory) Read-Only-Memory, non-volatile.
 
 Then we have subtypes, that usually are based on a different manufacturing process.
 
