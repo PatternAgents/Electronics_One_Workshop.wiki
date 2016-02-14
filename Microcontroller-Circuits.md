@@ -27,6 +27,8 @@ There is not really a good distinction between a [Microprocessor](https://en.wik
 
 # [Microcontroller Overview](https://en.wikipedia.org/wiki/Microcontroller)
 
+A microcontroller is a small computer on a single integrated circuit containing a processor core, memory, and programmable input/output peripherals. Program memory (FLASH) is also often included on chip, as well as a typically small amount of RAM. Microcontrollers are designed for embedded applications, in contrast to the microprocessors used in personal computers or other general purpose applications consisting of various discrete chips and having an order of magnitude more memory.
+
 ![mu](http://www.atmel.com/Images/samd20_overview_img1.png)
 
 ## [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Input-Output-Circuits)
