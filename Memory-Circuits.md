@@ -59,7 +59,6 @@ and send them to a Digital-to-Analog converter, which converts the raw digital n
 ![DAC](http://image1.slideserve.com/2999751/example-function-generator-using-a-rom-and-a-dac-n.jpg)
 
 This was exactly how early digital drum machines, like the [Linn Drum](https://en.wikipedia.org/wiki/LinnDrum) and the [Drumulator](https://en.wikipedia.org/wiki/E-mu_Drumulator) worked to make those great drum sounds of the '80's.
-We'll get more into Analog Conversion and Audio in just a few chapters.
  
 ## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Microcontroller-Circuits)
 
