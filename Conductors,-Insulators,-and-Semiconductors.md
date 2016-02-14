@@ -75,7 +75,7 @@ While "FETs" existed before the 1960's, they were really only manufactured for c
 
 Where the previous [BJT](https://en.wikipedia.org/wiki/Bipolar_junction_transistor) has two junctions,
 the [Field Effect Transistor](https://en.wikipedia.org/wiki/Field-effect_transistor) has a "channel"
-connecting the Source(S) terminal to the Drain(D) terminal, with the Gate(G) terminal in the middle. This is a different physical topology in how the transistor is designed and constructed than the [BJT](https://en.wikipedia.org/wiki/Bipolar_junction_transistor). 
+connecting the Source(S) terminal to the Drain(D) terminal, with the Gate(G) terminal in the middle. This is a different physical topology than the [BJT](https://en.wikipedia.org/wiki/Bipolar_junction_transistor), they are designed and constructed differently, but are both considered transistors. 
 
 ![mosfet](https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Lateral_mosfet.svg/220px-Lateral_mosfet.svg.png)
 
