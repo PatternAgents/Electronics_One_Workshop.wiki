@@ -52,6 +52,8 @@ The control pin of a three-state gate is refered to as the "enable"(EN) pin or "
 
 ![ts](http://i.stack.imgur.com/z4Z0B.png)
 
+![ts1](http://3.bp.blogspot.com/-8-aHS8FEG_M/UzRTSHLBX7I/AAAAAAAAAGA/AJ0vBa93AsY/s1600/04152.png)
+
 When the the "enable"(EN) pin or "Output Enable"(OE) pin is inactive, then the Gate output is disconnected.
 In order to signify this state, we use "Z" to indicate the "Not-Driven" state,
 
