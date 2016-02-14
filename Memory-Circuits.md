@@ -21,6 +21,7 @@ Then we have subtypes, that usually are based on a different manufacturing proce
 + [S or D](https://en.wikipedia.org/wiki/Random-access_memory#Types_of_RAM) Static or Dynamic(which needs to be ["refreshed"](https://en.wikipedia.org/wiki/Dynamic_random-access_memory#Refresh_rate))
 + [F](https://en.wikipedia.org/wiki/Ferroelectric_RAM) Ferrous - uses magnetic fields
 + [M](https://en.wikipedia.org/wiki/Magnetoresistive_random-access_memory) Magnetic - a different variety of magnetic storage
++ [P](https://en.wikipedia.org/wiki/Phase-change_memory) Phase Change Memory
 
 As we get into more complex components, or chips, you will notice that their schematic symbols
 are usually just a simple box or rectangle, with each of the pins labeled. In order to determine
