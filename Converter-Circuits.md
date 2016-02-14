@@ -16,15 +16,15 @@ The schematic symbol for an [ADC](https://en.wikipedia.org/wiki/Analog-to-digita
 
 ![adc](https://upload.wikimedia.org/wikipedia/commons/f/f0/ADC_Symbol.svg)
 
-## <a name="DELSIG" href="https://en.wikipedia.org/wiki/Delta-sigma_modulation#Analog_to_digital_conversion">DELSIG</a> 
+## <a name="DELSIG" href="https://en.wikipedia.org/wiki/Delta-sigma_modulation#Analog_to_digital_conversion">ADC DELSIG Type</a> 
 
 + [Delta-Sigma](https://en.wikipedia.org/wiki/Delta-sigma_modulation#Analog_to_digital_conversion) [Analog-to-Digital Converter](https://en.wikipedia.org/wiki/Analog-to-digital_converter) (or sometimes called Sigma-Delta) modulation ADC is a type of converter that converts the Analog input into a pulse frequency; is is also known as Pulse Density modulation or Pulse Frequency modulation.
 
 + The [Delta-Sigma](https://en.wikipedia.org/wiki/Delta-sigma_modulation#Analog_to_digital_conversion) [Analog-to-Digital Converter](https://en.wikipedia.org/wiki/Analog-to-digital_converter) converts the mean of an analog voltage into the mean of an analog pulse frequency and counts the pulses in a known interval so that the pulse count divided by the interval gives an accurate digital representation of the mean analog voltage during the interval. This interval can be chosen to give any desired resolution or accuracy. The method is cheaply produced by modern methods; and it is widely used for lower sampling rate [Analog-to-Digital Converters](https://en.wikipedia.org/wiki/Analog-to-digital_converter). 
 
-## <a name="SAR" href="https://en.wikipedia.org/wiki/Successive_approximation_ADC">SAR</a> 
+## <a name="SAR" href="https://en.wikipedia.org/wiki/Successive_approximation_ADC">ADC SAR Type</a> 
 
-+ A successive approximation ADC is a type of analog-to-digital converter that converts a continuous analog waveform into a discrete digital representation by performing a binary search through all possible quantization levels before finally converging upon a digital output for each conversion. It is much faster (and use more power) than a DELSIG ADC.
++ A [Successive Approximation Result](https://en.wikipedia.org/wiki/Successive_approximation_ADC) ADC is a type of analog-to-digital converter that converts a continuous analog waveform into a discrete digital representation by performing a binary search through all possible quantization levels before finally converging upon a digital output for each conversion. It is much faster (and use more power) than a DELSIG ADC.
 
 ## <a name="DAC" href="https://en.wikipedia.org/wiki/Digital-to-analog_converter">DAC</a> 
 
