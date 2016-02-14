@@ -3,7 +3,7 @@
 [Volatile Memory](https://en.wikipedia.org/wiki/Volatile_memory) is memory that needs to have power to function,
 where [Non-Volatile Memory](https://en.wikipedia.org/wiki/Non-volatile_memory) is able to retain it's contents without power.
 
-Most computer memory systems use [Volatile](https://en.wikipedia.org/wiki/Volatile_memory), and they store a copy of that memory on a hard disk or other [Non-Volatile Memory](https://en.wikipedia.org/wiki/Non-volatile_memory) when they go to sleep or hibernate.
+Most computer memory systems use [Volatile Memory](https://en.wikipedia.org/wiki/Volatile_memory), and they store a copy of that memory on a hard disk or other [Non-Volatile Memory](https://en.wikipedia.org/wiki/Non-volatile_memory) when they go to sleep or hibernate.
 
 [Non-Volatile Memory](https://en.wikipedia.org/wiki/Non-volatile_memory) types in Flash memory,  EEPROM, SDCards, FRAM, and NVSRAM. Most microcontrollers have some small amount of [Non-Volatile Memory](https://en.wikipedia.org/wiki/Non-volatile_memory), typically Flash memory.
 
