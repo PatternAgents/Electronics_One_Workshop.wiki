@@ -1,7 +1,7 @@
 # [Volatile and Non-Volatile Memory](https://en.wikipedia.org/wiki/Volatile_memory)
 
-[Volatile Memory](https://en.wikipedia.org/wiki/Volatile_memory) is memory that needs to have power to function,
-where [Non-Volatile Memory](https://en.wikipedia.org/wiki/Non-volatile_memory) is able to retain it's contents without power.
+[Volatile Memory](https://en.wikipedia.org/wiki/Volatile_memory) is memory that needs to have power to function(to remember),
+where [Non-Volatile Memory](https://en.wikipedia.org/wiki/Non-volatile_memory) is able to remember and retain it's contents without power.
 
 Most computer memory systems use [Volatile Memory](https://en.wikipedia.org/wiki/Volatile_memory) as their main memory system, and they store a copy of that main memory on a hard disk or other [Non-Volatile Memory](https://en.wikipedia.org/wiki/Non-volatile_memory) when they go to sleep or hibernate. Most computer systems systems also contain some [Non-Volatile Memory](https://en.wikipedia.org/wiki/Non-volatile_memory), which they use to tell them what to do when they first get powered on. This [Non-Volatile Memory](https://en.wikipedia.org/wiki/Non-volatile_memory) usually contains the [BIOS](https://en.wikipedia.org/wiki/BIOS) (Basic Input Output System), that tells the computer how to read it's hard disk, and how to ["Boot"](https://en.wikipedia.org/wiki/Bootstrapping#Computing) the system.
 
