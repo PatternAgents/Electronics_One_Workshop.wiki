@@ -22,6 +22,7 @@
   * [ADC](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Converter-Circuits#ADC)
   * [DAC](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Converter-Circuits#DAC)
   * [DELSIG](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Converter-Circuits#DELSIG)
+  * [SAR](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Converter-Circuits#SAR)
 + [Memory Circuits](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Memory-Circuits)
 + [Micro-controller Circuits](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Microcontroller-Circuits)  
 + [Input/Output Circuits](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Input-Output-Circuits)  
