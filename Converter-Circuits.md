@@ -40,7 +40,9 @@ is shown below (it's the ADC symbol reversed...)
 # [Control Systems](https://en.wikipedia.org/wiki/Control_system)
 
 [Analog-to-Digital Converters](https://en.wikipedia.org/wiki/Analog-to-digital_converter) and 
-![CS](http://sub.allaboutcircuits.com/images/04251.png) [Digital-to-Analog Converters](https://en.wikipedia.org/wiki/Digital-to-analog_converter) are key to putting together real-time [Control Systems](https://en.wikipedia.org/wiki/Control_system). This allows us to sample a sensor and control an output in response to changes in the sensor input.
+[Digital-to-Analog Converters](https://en.wikipedia.org/wiki/Digital-to-analog_converter) are key to putting together real-time [Control Systems](https://en.wikipedia.org/wiki/Control_system). This allows us to sample a sensor and control an output in response to changes in the sensor input.
+
+![CS](http://sub.allaboutcircuits.com/images/04251.png) 
 
 ## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Memory-Circuits)
 
