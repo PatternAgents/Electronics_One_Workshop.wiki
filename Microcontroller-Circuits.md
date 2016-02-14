@@ -8,7 +8,9 @@
 The thinking behind [RISC](https://en.wikipedia.org/wiki/Reduced_instruction_set_computing) was to simplify the computer and reduce the number of instruction to make it go faster. This required slightly more memory for the computer program,
 but with the trend for increasing memory this made sense.
 
-# ![Harvard Instruction Set]()
+# [Harvard Architecture](https://en.wikipedia.org/wiki/Harvard_architecture)
+
+![harvard](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Harvard_architecture.svg/320px-Harvard_architecture.svg.png)
 
 ## [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Input-Output-Circuits)
 
