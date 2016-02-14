@@ -2,7 +2,7 @@
 
 ## <a name="ADC" href="https://en.wikipedia.org/wiki/Analog-to-digital_converter">ADC</a> 
 
-+ An analog-to-digital converter (ADC, A/D, or A to D) is a device that converts a continuous physical quantity (usually voltage) to a digital number that represents the quantity's amplitude.
++ An [Analog-to-Digital Converter](https://en.wikipedia.org/wiki/Analog-to-digital_converter) (ADC, A/D, or A to D) is a device that converts a continuous physical quantity (usually voltage) to a digital number that represents the quantity's amplitude.
 
 + The conversion involves quantization of the input, so it necessarily introduces a small amount of error. The ADC does this conversion periodically (its take some time), sampling the input instead of continuously performing the conversion. The result is a sequence of digital values that have been converted from a continuous-time and continuous-amplitude analog signal to a discrete-time and discrete-amplitude digital signal.
 
@@ -29,11 +29,18 @@ is shown below (it's the ADC symbol reversed...)
 
 ## <a name="DELSIG" href="https://en.wikipedia.org/wiki/Delta-sigma_modulation#Analog_to_digital_conversion">DELSIG</a> 
 
-## ## <a name="SAR" href="https://en.wikipedia.org/wiki/Successive_approximation_ADC">SAR</a> 
++ Delta-Sigma (or sometimes called Sigma-Delta) modulation is a type of converter that converts the Analog input into a pulse frequency and is also known as Pulse Density modulation or Pulse Frequency modulation.
 
-## [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Memory-Circuits)
++ The [Analog-to-Digital Converter](https://en.wikipedia.org/wiki/Analog-to-digital_converter) converts the mean of an analog voltage into the mean of an analog pulse frequency and counts the pulses in a known interval so that the pulse count divided by the interval gives an accurate digital representation of the mean analog voltage during the interval. This interval can be chosen to give any desired resolution or accuracy. The method is cheaply produced by modern methods; and it is widely used for lower sampling rate [Analog-to-Digital Converters](https://en.wikipedia.org/wiki/Analog-to-digital_converter). 
+
+## <a name="SAR" href="https://en.wikipedia.org/wiki/Successive_approximation_ADC">SAR</a> 
+
++ A successive approximation ADC is a type of analog-to-digital converter that converts a continuous analog waveform into a discrete digital representation by performing a binary search through all possible quantization levels before finally converging upon a digital output for each conversion. It is much faster (and use more power) than a DELSIG ADC.
+
+## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Memory-Circuits)
 
 ==========================
 ## Further (Links)
 
 + [UTexas - ADC](https://youtu.be/zilfgmsXeeE) 
++ [DIY DACs](http://courses.ece.msstate.edu/ece3413/exercises/DAC/4BitR2RLadderDAC1file.htm)
