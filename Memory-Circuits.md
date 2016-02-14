@@ -9,8 +9,9 @@ Most computer memory systems use [Volatile Memory](https://en.wikipedia.org/wiki
 
 ![mem](http://cdn.iopscience.com/images/0034-4885/75/7/076502/Full/rpp405779f01_online.jpg)
 
-As we get into more complex components, or chips, you will notive that their schematic symbols
-is usually just a simple box, with all the pins labeled. 
+As we get into more complex components, or chips, you will notice that their schematic symbols
+are usually just a simple box or rectangle, with each of the pins labeled. In order to determine
+the function, you'll need to refer to the [Data Sheet](https://en.wikipedia.org/wiki/Datasheet) for the actual component. Each component's function can be found by referencing the  [Data Sheet](https://en.wikipedia.org/wiki/Datasheet) for that part number. Check below if you would like some good tutorials about reading 
 
 ![memsym](https://www.ibiblio.org/kuphaldt/electricCircuits/Digital/04215.png)
 
@@ -50,7 +51,9 @@ We'll get more into Analog Conversion and Audio in just a few chapters.
 
 -----------------------------------------------------
 ## Further (Links) ##
-
++ [Sparkfun Reading Data Sheets](https://www.sparkfun.com/tutorials/223)
++ [LogicHeads - Read a Data Sheet](https://www.youtube.com/watch?v=DZIFlV6wAZA)
++ [StackExahnge - Read a Data Sheet](http://electronics.stackexchange.com/questions/66643/how-to-read-and-understand-a-data-sheet)
 + [Ohm's Law - Animated](https://www.youtube.com/watch?v=axyT2TFvH_U)
 + [Ohms Law - Calculator](http://hyperphysics.phy-astr.gsu.edu/hbase/electric/ohmlaw.html#c1)
 + [Watts Law - Calculator](http://www.rapidtables.com/calc/electric/watt-volt-amp-calculator.htm)  
