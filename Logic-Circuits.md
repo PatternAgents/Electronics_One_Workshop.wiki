@@ -55,7 +55,7 @@ The control pin of a three-state gate is refered to as the "enable"(EN) pin or "
 ![ts1](http://3.bp.blogspot.com/-8-aHS8FEG_M/UzRTSHLBX7I/AAAAAAAAAGA/AJ0vBa93AsY/s1600/04152.png)
 
 When the the "enable"(EN) pin or "Output Enable"(OE) pin is inactive, then the Gate output is disconnected.
-In order to signify this state, we use "Z" to indicate the "Not-Driven" state,
+In order to signify this state, we use "High-Z", or just "Z", to indicate the "Not-Driven" state,
 
 # [Three-State Multiplexer](https://en.wikipedia.org/wiki/Three-state_logic#Tri-state_Buffer)
 
@@ -65,6 +65,16 @@ you can see how we can make multiplexer using [Three-State Logic](https://en.wik
 ![tris](http://www.edwardbosworth.com/CPSC2105/MyTextbook2105_HTM/MyText2105_Ch04_V06_files/image091.jpg)
 
 This is an important concept in modern embedded electronics, as it is an inexpensive way to share wiring (or pins).
+
+# [Storage]() The Flip-Flop
+
+By configuring two transistors in a cross wired topology, we can make a circuit the "sticks" in the "On" or "Off" state, which means it remembers it's state, and can act as storage. This is the basis of all memory systems.
+
+![FF](https://upload.wikimedia.org/wikipedia/commons/1/14/Transistor_Bistable_interactive_animated_EN.svg)
+
+# [Complex Logic Gates](https://en.wikipedia.org/wiki/Logic_gate#Universal_logic_gates)
+
+Given the above simple logic gates, (i.e. NAND, NOR, or AND,OR, and NOT), you can make every function that you might ever want. But Integrated Circuits began to get more specialized, in order to make them smaller and more power efficient, so more [Complex Logic Gates](https://en.wikipedia.org/wiki/Logic_gate#Universal_logic_gates) were designed. These include components like, adders, subtractors, arithmetic logic units (ALUs) and more.
 
 # [7400 Logic](https://en.wikipedia.org/wiki/7400_series)
 
