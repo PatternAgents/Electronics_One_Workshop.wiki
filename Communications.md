@@ -18,7 +18,9 @@
 
   ![tx](http://old.myhdl.org/lib/exe/fetch.php/projects:rs232image.png?w=320)
 
-+ Example connecting an Arduino UART to a Bluetooth Radio:
++ The speed at which the UART sends and receives data is referred to as the [Baud Rate](https://en.wikipedia.org/wiki/Symbol_rate), typically baud rates are 9600, 19200, 56700, and 115200; although almost any rate can be used, these rates correspond to multiples of common computer clock frequencies.
+
++ An Example connecting an Arduino UART to a Bluetooth Radio:
   ![](https://alselectro.files.wordpress.com/2014/10/ard.png)
 
 ## <a name="I2C" href="https://en.wikipedia.org/wiki/I%C2%B2C">I2C</a>
