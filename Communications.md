@@ -15,9 +15,15 @@ I²C uses only two bidirectional open-drain lines, Serial Data Line (SDA) and Se
 The I²C reference design has a 7-bit or a 10-bit (depending on the device used) address space.[4] Common I²C bus speeds are the 100 kbit/s standard mode and the 10 kbit/s low-speed mode, but arbitrarily low clock frequencies are also allowed. Recent revisions of I²C can host more nodes and run at faster speeds (400 kbit/s Fast mode, 1 Mbit/s Fast mode plus or Fm+, and 3.4 Mbit/s High Speed mode). 
 ## <a name="SPI" href="https://en.wikipedia.org/wiki/Serial_Peripheral_Interface_Bus">SPI</a> 
 
-## <a name="I2S">I2S</a> 
+## <a name="I2S" href="https://en.wikipedia.org/wiki/I%C2%B2S">I2S</a> 
 
-## <a name="USB">USB</a> 
+I²S, also known as Inter-IC Sound, Integrated Interchip Sound, or IIS, is an electrical serial bus interface standard used for connecting digital audio devices together. It is used to communicate PCM audio data between integrated circuits in an electronic device. The I²S bus separates clock and serial data signals, resulting in a lower jitter than is typical of communications systems that recover the clock from the data stream. Despite the name, it is unrelated to the bidirectional I²C bus.
+
+## <a name="USB" href="https://en.wikipedia.org/wiki/USB">USB</a> 
+
+USB, short for Universal Serial Bus, is an industry standard developed in the mid-1990s that defines the cables, connectors and communications protocols used in a bus for connection, communication, and power supply between computers and electronic devices.[2] It is currently developed by the USB Implementers Forum.
+
+USB was designed to standardize the connection of computer peripherals (including keyboards, pointing devices, digital cameras, printers, portable media players, disk drives and network adapters) to personal computers, both to communicate and to supply electric power. It has become commonplace on other devices, such as smartphones, PDAs and video game consoles.[3] USB has effectively replaced a variety of earlier interfaces, such as serial and parallel ports, as well as separate power chargers for portable devices.
 
 ## [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Protocols)
 
