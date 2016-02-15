@@ -17,11 +17,14 @@ Most [General Purpose Inputs and Outputs](https://en.wikipedia.org/wiki/General-
 [internal pull-down resistor](https://en.wikipedia.org/wiki/Pull-down_resistor), or both. This allows us to use a simple switch or push-button to provide an input control to the microprocessor.
 
     pinMode 0 INPUT_PULLUP;
-    button = digitalRead(0);
+    switch = digitalRead(0);
 
 ![pu](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Pullup_Resistor.png/220px-Pullup_Resistor.png)
 
 or a pull-down resistor:
+
+    pinMode 0 INPUT_PULLDOWN;
+    switch = digitalRead(0);
 
 ![pd](http://www.resistorguide.com/pictures/pull-down-resistor.png)
 
