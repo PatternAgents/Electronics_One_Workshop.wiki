@@ -8,13 +8,11 @@
 
 + UARTs are can be either:
   * [Simplex]() - communication in one direction only.
-  * [Half-Duplex](https://en.wikipedia.org/wiki/Duplex_(telecommunications)#Half-duplex) - communication in both directions, but only one direction at a time. 
   * [Full-Duplex](https://en.wikipedia.org/wiki/Duplex_(telecommunications)#Full-duplex) communication in both directions, at the same time. 
+  * [Half-Duplex](https://en.wikipedia.org/wiki/Duplex_(telecommunications)#Half-duplex) - communication in both directions, but only one direction at a time.
 
 ![duplex](http://whatsupnew.com/wp-content/uploads/transmission-modes.jpg?w=320)
 
-
-+ UARTs can also be [half-duplex](https://en.wikipedia.org/wiki/Duplex_(telecommunications)#HALF-DUPLEX), which means they only use one wire, and take turns transmitting and receiving data.
 
 + UARTs send their data in a serial stream, initiated by one or more "Start Bits", followed by 7,8, or 9 bits of data, and the one or more "Stop" Bits.
 
