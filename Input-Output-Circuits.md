@@ -28,10 +28,10 @@ and on others you might see PORT0_0, or PORT0_7 to indicate the exact same thing
 
 ![pu](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Pullup_Resistor.png/220px-Pullup_Resistor.png)
 
-+ Not all chips or devices include a pull-down resistor (AVR doesn't), but it looks like this:
++ Not all chips or devices include a pull-down resistor option (AVR doesn't), but it looks like this:
 
     ```Arduino
-    pinMode(0, INPUT_PULLUP);
+    pinMode(0, INPUT_PULLDOWN);
     switch = digitalRead(0);
     ```
 
