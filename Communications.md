@@ -11,7 +11,7 @@
   * [Half-Duplex](https://en.wikipedia.org/wiki/Duplex_(telecommunications)#Half-duplex) - communication in both directions, but only one direction at a time. 
   * [Full-Duplex](https://en.wikipedia.org/wiki/Duplex_(telecommunications)#Full-duplex) communication in both directions, at the same time. 
 
-![duplex](http://whatsupnew.com/wp-content/uploads/transmission-modes.jpg?w=480)
+![duplex](http://whatsupnew.com/wp-content/uploads/transmission-modes.jpg?w=320)
 
 
 + UARTs can also be [half-duplex](https://en.wikipedia.org/wiki/Duplex_(telecommunications)#HALF-DUPLEX), which means they only use one wire, and take turns transmitting and receiving data.
