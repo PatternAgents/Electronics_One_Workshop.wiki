@@ -21,17 +21,17 @@ and on others you might see PORT0_0, or PORT0_7 to indicate the exact same thing
 
 + Because it is normally [pulled-up by a resistor](https://en.wikipedia.org/wiki/Pull-up_resistor), the pin (#0 in this case) will read as a "1", until it is pressed by the user, then it will read as a "0".
 
-
-    pinMode(0, INPUT_PULLUP);
-    switch = digitalRead(0);
-
+    ```pinMode(0, INPUT_PULLUP);
+       switch = digitalRead(0);
+```
 
 ![pu](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Pullup_Resistor.png/220px-Pullup_Resistor.png)
 
 or a pull-down resistor:
 
-    pinMode(0, INPUT_PULLDOWN);
+    ```pinMode(0, INPUT_PULLDOWN);
     switch = digitalRead(0);
+```
 
 ![pd](http://www.resistorguide.com/pictures/pull-down-resistor.png)
 
@@ -39,8 +39,9 @@ or a pull-down resistor:
 
 + If we want to drive an external signal, we should set our pin mode as "OUTPUT".
 
-    pinMode(9, OUTPUT);
+    ```pinMode(9, OUTPUT);
     digitalWrite(9, LOW);
+```
 
 ![out](http://i.stack.imgur.com/jHIT7.png)
 
@@ -51,8 +52,9 @@ one or more [Analog-to-Digital Converter]() channels, named as A0 though A15. Th
 be used as Digital Inputs or Outputs, but usually not at the same time (pick on). When acting as an 
 [Analog Pin](https://www.arduino.cc/en/Tutorial/AnalogInputPins), the pinMode is set to INPUT.
 
-    pinMode(A0, INPUT);
+    ```pinMode(A0, INPUT);
     analog_in = analogRead(A0);
+```
 
 ![alog](https://www.arduino.cc/en/uploads/Tutorial/if_noLED.png)
 
