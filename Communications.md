@@ -6,6 +6,9 @@
 
 + A UART is usually an individual (or part of an) integrated circuit (IC) used for serial communications over a computer or peripheral device serial port. UARTs are now commonly included in microcontrollers.
 
++ Example connecting an Arduino UART to a Bluetooth Radio:
+  ![](https://alselectro.files.wordpress.com/2014/10/ard.png)
+
 ## <a name="I2C" href="https://en.wikipedia.org/wiki/I%C2%B2C">I2C</a>
 
 + I²C (Inter-Integrated Circuit), pronounced I-squared-C, is a multi-master, multi-slave, single-ended, serial computer bus invented by Philips Semiconductor (now NXP Semiconductors). It is typically used for attaching lower-speed peripheral ICs to processors and microcontrollers.
