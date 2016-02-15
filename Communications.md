@@ -8,7 +8,8 @@
 
 + UARTs are usually full-duplex (One wire for each direction, Transmit and Receive) and can send and receive data at the same time.
 
-![tx](http://old.myhdl.org/lib/exe/fetch.php/projects:rs232image.png?w=500)
+
+![tx](http://old.myhdl.org/lib/exe/fetch.php/projects:rs232image.png?w=320)
 
 +
 + Example connecting an Arduino UART to a Bluetooth Radio:
