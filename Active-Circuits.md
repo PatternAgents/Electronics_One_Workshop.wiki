@@ -24,6 +24,19 @@ It uses a complementary transistor pair (NPN & PNP) to make a [Class AB](https:/
 
 ![amp](https://camo.githubusercontent.com/157fc175c8a8979dc7b953230457c7910e015135/687474703a2f2f7777772e626573742d6d6963726f636f6e74726f6c6c65722d70726f6a656374732e636f6d2f696d6167652d66696c65732f7472616e736973746f725f616d705f73696d706c655f76616c75652e706e67)
 
+# [Operation Amplifiers](https://en.wikipedia.org/wiki/Operational_amplifier)
+
+An operational amplifier (often op-amp or opamp) is a DC-coupled high-gain electronic voltage amplifier with a [differential input](https://en.wikipedia.org/wiki/Differential_signaling) and, usually, a [single-ended output](https://en.wikipedia.org/wiki/Single-ended_signaling).
+
+The schematic symbol for an [OpAmp](https://en.wikipedia.org/wiki/Operational_amplifier) is:
+
+![opamp](https://upload.wikimedia.org/wikipedia/commons/9/97/Op-amp_symbol.svg)
+
+Opamps can be used in a number of Analog amplifier and processing circuits, like active filters.
+The following circuit is an Non-Inverting Amplifier:
+
+![amp](https://upload.wikimedia.org/wikipedia/commons/4/44/Op-Amp_Non-Inverting_Amplifier.svg)
+
 ## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Logic-Circuits)
 
 ==========================
