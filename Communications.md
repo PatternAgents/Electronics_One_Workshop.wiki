@@ -11,7 +11,7 @@
 
 ## <a name="I2C" href="https://en.wikipedia.org/wiki/I%C2%B2C">I2C</a>
 
-+ I²C (Inter-Integrated Circuit), pronounced I-squared-C, is a multi-master, multi-slave, single-ended, serial computer bus invented by Philips Semiconductor (now NXP Semiconductors). It is typically used for attaching lower-speed peripheral ICs to processors and microcontrollers.
++ I²C (Inter-Integrated Circuit), pronounced I-squared-C, is a multi-master, multi-slave, single-ended, serial computer bus [invented by Philips/NXP](https://www.youtube.com/watch?v=qeJN_80CiMU). It is typically used for attaching lower-speed peripheral ICs to processors and microcontrollers.
 
 + I²C uses only two bidirectional open-drain lines, Serial Data Line (SDA) and Serial Clock Line (SCL), pulled up with resistors. Typical voltages used are +5 V or +3.3 V although systems with other voltages are permitted.
 
@@ -46,3 +46,6 @@
 
 ==========================
 ## Further (Links)
+
++ [NXP - Easy I2C Video](https://www.youtube.com/watch?v=qeJN_80CiMU)
++ [Sparkfun - Learn I2C](https://learn.sparkfun.com/tutorials/i2c)
