@@ -30,6 +30,15 @@ or a pull-down resistor:
 
 ![pd](http://www.resistorguide.com/pictures/pull-down-resistor.png)
 
+# [Output Pins](https://en.wikipedia.org/wiki/Programmed_input/output)]
+
+If we want to drive an external signal, we should set our pin mode as "OUTPUT".
+
+    pinMode 9 OUTPUT;
+    digitalWrite(9, LOW);
+
+![out](http://i.stack.imgur.com/jHIT7.png)
+
 ## [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Communications)
 
 ==========================
