@@ -19,8 +19,10 @@ and on others you might see PORT0_0, or PORT0_7 to indicate the exact same thing
 + Most [General Purpose Inputs and Outputs](https://en.wikipedia.org/wiki/General-purpose_input/output) have the ability to enable an [internal pull-up resistor](https://en.wikipedia.org/wiki/Pull-up_resistor),
 [internal pull-down resistor](https://en.wikipedia.org/wiki/Pull-down_resistor), or both. This allows us to use a simple switch or push-button to provide an input control to the microprocessor.
 
+
     pinMode(0, INPUT_PULLUP);
     switch = digitalRead(0);
+
 
 + Because it is normally [pulled-up by a resistor](https://en.wikipedia.org/wiki/Pull-up_resistor), the pin (#0 in this case) will read as a "1", until it is pressed by the user, then it will read as a "0".
 
