@@ -1,18 +1,18 @@
 ## <a name="MIDI" href="https://en.wikipedia.org/wiki/MIDI">MIDI</a> 
 
-MIDI (Musical Instrument Digital Interface) is a technical standard that describes a protocol, digital interface and connectors and allows a wide variety of electronic musical instruments, computers and other related devices to connect and communicate with one another. A single MIDI link can carry up to sixteen channels of information, each of which can be routed to a separate device.
++ MIDI (Musical Instrument Digital Interface) is a technical standard that describes a protocol, digital interface and connectors and allows a wide variety of electronic musical instruments, computers and other related devices to connect and communicate with one another. A single MIDI link can carry up to sixteen channels of information, each of which can be routed to a separate device.
 
-MIDI carries event messages that specify notation, pitch and velocity, control signals for parameters such as volume, vibrato, audio panning, cues, and clock signals that set and synchronize tempo between multiple devices. These messages are sent via a MIDI cable to other devices where they control sound generation and other features. This data can also be recorded into a hardware or software device called a sequencer, which can be used to edit the data and to play it back at a later time.
++ MIDI carries event messages that specify notation, pitch and velocity, control signals for parameters such as volume, vibrato, audio panning, cues, and clock signals that set and synchronize tempo between multiple devices. These messages are sent via a MIDI cable to other devices where they control sound generation and other features. This data can also be recorded into a hardware or software device called a sequencer, which can be used to edit the data and to play it back at a later time.
 
-MIDI technology was standardized in 1983 by a panel of music industry representatives, and is maintained by the MIDI Manufacturers Association (MMA). All official MIDI standards are jointly developed and published by the MMA in Los Angeles, California, US, and for Japan, the MIDI Committee of the Association of Musical Electronics Industry (AMEI) in Tokyo.
++ MIDI technology was standardized in 1983 by a panel of music industry representatives, and is maintained by the MIDI Manufacturers Association (MMA). All official MIDI standards are jointly developed and published by the MMA in Los Angeles, California, US, and for Japan, the MIDI Committee of the Association of Musical Electronics Industry (AMEI) in Tokyo.
 
-We'll cover MIDI because it is the basis for [Firmata](https://www.arduino.cc/en/Reference/Firmata), a method to remotely control small microprocessor systems.
++ We'll cover MIDI because it is the basis for [Firmata](https://www.arduino.cc/en/Reference/Firmata), a method to remotely control small microprocessor systems.
 
 ## <a name="Firmata" href="https://github.com/firmata/protocol">Firmata</a>
 
-Firmata is a protocol for communicating with microcontrollers from software on a computer (or smartphone/tablet, etc). The protocol can be implemented in firmware on any microcontroller architecture as well as software on any computer software package (see list of client libraries below).
++ Firmata is a protocol for communicating with microcontrollers from software on a computer (or smartphone/tablet, etc). The protocol can be implemented in firmware on any microcontroller architecture as well as software on any computer software package (see list of client libraries below).
 
-Firmata is based on the midi message format in that commands bytes are 8 bits and data bytes are 7 bits. For example the midi Channel Pressure (Command: 0xD0) message is 2 bytes long, in Firmata the Command 0xD0 is used to enable reporting for a digital port (collection of 8 pins). Both the midi and Firmata versions are 2 bytes long, but the meaning is obviously different. In Firmata, the number of bytes in a message must conform with the corresponding midi message. Midi System Exclusive (Sysex) messages however, can be any length and are therefore used most prominently throughout the Firmata protocol.
++ Firmata is based on the midi message format in that commands bytes are 8 bits and data bytes are 7 bits. For example the midi Channel Pressure (Command: 0xD0) message is 2 bytes long, in Firmata the Command 0xD0 is used to enable reporting for a digital port (collection of 8 pins). Both the midi and Firmata versions are 2 bytes long, but the meaning is obviously different. In Firmata, the number of bytes in a message must conform with the corresponding midi message. Midi System Exclusive (Sysex) messages however, can be any length and are therefore used most prominently throughout the Firmata protocol.
  
 ## <a name="MODBUS" href="https://en.wikipedia.org/wiki/Modbus">MODBUS</a> 
 
@@ -28,8 +28,9 @@ Firmata is based on the midi message format in that commands bytes are 8 bits an
 
 ## <a name="EMBEDIS" href="https://github.com/thingSoC/embedis">EMBEDIS</a> 
 
-[Embedis](https://github.com/thingSoC/embedis) is an open source library for creating simple embedded dictionary servers. 
-[Embedis](https://github.com/thingSoC/embedis) is used for embedding key-value dictionaries into the 
++ [Embedis](https://github.com/thingSoC/embedis) is an open source library for creating simple embedded dictionary servers. 
+
++ [Embedis](https://github.com/thingSoC/embedis) is used for embedding key-value dictionaries into the 
 SRAM, FLASH, FRAM, NVSRAM, EEPROM, or SDcard memory systems 
 of small, limited resource, embedded computing platforms, 
 such as the Arduino(AVR), Teensy(Cortex-M4), PSoC(Cortex-M0/3), 
