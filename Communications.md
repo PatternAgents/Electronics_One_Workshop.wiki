@@ -17,7 +17,7 @@
 
 + The I²C reference design has a 7-bit or a 10-bit (depending on the device used) address space. Common I²C bus speeds are the 100 kbit/s standard mode and the 10 kbit/s low-speed mode, but arbitrarily low clock frequencies are also allowed. Recent revisions of I²C can host more nodes and run at faster speeds (400 kbit/s Fast mode, 1 Mbit/s Fast mode plus or Fm+, and 3.4 Mbit/s High Speed mode). 
 
-+ An Example connecting two Arduinos using I2C:
++ [An Example connecting two Arduinos using I2C](https://www.arduino.cc/en/Tutorial/MasterReader):
   ![](https://www.arduino.cc/en/uploads/Tutorial/Master_Sender_bb.png)
 
 + But Remember I2C needs Pull-Up Resistors to work correctly:
@@ -29,7 +29,7 @@
 
 + SPI devices communicate in full duplex mode using a master-slave architecture with a single master. The master device originates the frame for reading and writing. Multiple slave devices are supported through selection with individual slave select (SS) lines.
 
-+ An example connecting two Arduinso suing the SPI bus:
++ [An example connecting two Arduinos using the SPI bus](http://arduino-er.blogspot.com/2014/09/communication-betweeen-arduinos-using.html):
   ![](http://1.bp.blogspot.com/-zU87f12PPUk/VBsj5FQddcI/AAAAAAAALjk/pgTwDSbE5AY/s1600/Two_Uno_bb.png)
 
 ## <a name="I2S" href="https://en.wikipedia.org/wiki/I%C2%B2S">I2S</a> 
