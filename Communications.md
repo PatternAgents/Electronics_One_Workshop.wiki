@@ -1,3 +1,4 @@
++ Most Microprocessors have one or more dedicated Communications blocks, for more efficient data transfer than using the [General Purpose Input Output pins (GPIO) to communicate](https://en.wikipedia.org/wiki/Programmed_input/output).
 
 ## <a name="UART">UART</a> 
 
