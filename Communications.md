@@ -17,6 +17,12 @@
 
 + The I²C reference design has a 7-bit or a 10-bit (depending on the device used) address space. Common I²C bus speeds are the 100 kbit/s standard mode and the 10 kbit/s low-speed mode, but arbitrarily low clock frequencies are also allowed. Recent revisions of I²C can host more nodes and run at faster speeds (400 kbit/s Fast mode, 1 Mbit/s Fast mode plus or Fm+, and 3.4 Mbit/s High Speed mode). 
 
++ An Example connecting two Arduinos using I2C:
+  ![](https://www.arduino.cc/en/uploads/Tutorial/Master_Sender_bb.png)
+
++ But Remember I2C needs Pull-Up Resistors to work correctly:
+  ![](http://jvsoft.ru/xwiki/bin/download/Arduino/i2c+arduino+expansion/i2c.PNG)
+
 ## <a name="SPI" href="https://en.wikipedia.org/wiki/Serial_Peripheral_Interface_Bus">SPI</a> 
 
 + The Serial Peripheral Interface (SPI) bus is a synchronous serial communication interface specification used for short distance communication, primarily in embedded systems. The interface was developed by Motorola and has become a de facto standard. Typical applications include Secure Digital cards and liquid crystal displays.
