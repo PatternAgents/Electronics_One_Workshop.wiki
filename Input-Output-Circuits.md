@@ -19,7 +19,7 @@ Most [General Purpose Inputs and Outputs](https://en.wikipedia.org/wiki/General-
     pinMode 0 INPUT_PULLUP;
     switch = digitalRead(0);
 
-Becasue it is normally [pull-up by a resistor](https://en.wikipedia.org/wiki/Pull-up_resistor), the pin (#0 in this case) will read as a "1", until it is pressed by the user, then it will read as a "0".
+Because it is normally [pulled-up by a resistor](https://en.wikipedia.org/wiki/Pull-up_resistor), the pin (#0 in this case) will read as a "1", until it is pressed by the user, then it will read as a "0".
 
 ![pu](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Pullup_Resistor.png/220px-Pullup_Resistor.png)
 
