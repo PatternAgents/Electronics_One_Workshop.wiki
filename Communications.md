@@ -57,6 +57,7 @@
 + [An example connecting two Arduinos using the SPI bus](http://arduino-er.blogspot.com/2014/09/communication-betweeen-arduinos-using.html):
   ![](http://1.bp.blogspot.com/-zU87f12PPUk/VBsj5FQddcI/AAAAAAAALjk/pgTwDSbE5AY/s1600/Two_Uno_bb.png)
 
++ Remember to [place a pull-up resistor on the Chip Select](http://www.dorkbotpdx.org/blog/paul/better_spi_bus_design_in_3_steps) (CS), when using multiple slave devices.
 ## <a name="I2S" href="https://en.wikipedia.org/wiki/I%C2%B2S">I2S</a> 
 
 + I²S, also known as Inter-IC Sound, Integrated Interchip Sound, or IIS, is an electrical serial bus interface standard used for connecting digital audio devices together. It is used to communicate PCM audio data between integrated circuits in an electronic device. The I²S bus separates clock and serial data signals, resulting in a lower jitter than is typical of communications systems that recover the clock from the data stream. Despite the name, it is unrelated to the bidirectional I²C bus.
