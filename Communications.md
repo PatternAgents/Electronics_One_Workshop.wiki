@@ -31,10 +31,11 @@
 
 + I²C uses only two bidirectional open-drain lines, Serial Data Line (SDA) and Serial Clock Line (SCL), pulled up with resistors. Typical voltages used are +5 V or +3.3 V although systems with other voltages are permitted.
 
-+ The I²C bus has either a 7-bit or a 10-bit (depending on the device used) address space. In Arduino, we will generally be using only 7 bit I2C addressing. 
-+ Common I²C bus speeds are the 100 kbit/s standard mode and the 10 kbit/s low-speed mode, but arbitrarily low clock frequencies are also allowed. Recent revisions of I²C can host more nodes and run at faster speeds (400 kbit/s Fast mode, 1 Mbit/s Fast mode plus or Fm+, and 3.4 Mbit/s High Speed mode). 
-
 ![i2cb](http://i.cmpnet.com/planetanalog/2009/08/C0442-Figure1.gif?w=320)
+
++ The I²C bus has either a 7-bit or a 10-bit (depending on the device used) address space. In Arduino, we will generally be using only 7 bit I2C addressing. 
+
++ Common I²C bus speeds are the 100 kbit/s standard mode and the 10 kbit/s low-speed mode, but arbitrarily low clock frequencies are also allowed. Recent revisions of I²C can host more nodes and run at faster speeds (400 kbit/s Fast mode, 1 Mbit/s Fast mode plus or Fm+, and 3.4 Mbit/s High Speed mode). 
 
 + [An Example connecting two Arduinos using I2C](https://www.arduino.cc/en/Tutorial/MasterReader):
   ![](https://www.arduino.cc/en/uploads/Tutorial/Master_Sender_bb.png)
