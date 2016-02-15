@@ -27,7 +27,7 @@ of small, limited resource, embedded computing platforms,
 such as the Arduino(AVR), Teensy(Cortex-M4), PSoC(Cortex-M0/3), 
 and others. 
 
-## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Summary)
+## [Next ->](https://github.com/PatternAgents/)
 
 ==========================
 ## Further (Links)
