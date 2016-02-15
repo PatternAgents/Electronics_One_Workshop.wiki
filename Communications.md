@@ -6,12 +6,13 @@
 
 + A UART is usually an individual (or part of an) integrated circuit (IC) used for serial communications over a computer or peripheral device serial port. UARTs are now commonly included in microcontrollers.
 
-+ UARTs are usually full-duplex (One wire for each direction, Transmit and Receive) and can send and receive data at the same time.
++ UARTs are usually [full-duplex](https://en.wikipedia.org/wiki/Duplex_(telecommunications)#Full-duplex) (One wire for each direction, Transmit and Receive) and can send and receive data at the same time.
 
 
 ![tx](http://old.myhdl.org/lib/exe/fetch.php/projects:rs232image.png?w=320)
 
-+
++ UARTs can also be [half-duplex](https://en.wikipedia.org/wiki/Duplex_(telecommunications)#HALF-DUPLEX), which means they only use one wire, and take turns transmitting and receiving data.
+
 + Example connecting an Arduino UART to a Bluetooth Radio:
   ![](https://alselectro.files.wordpress.com/2014/10/ard.png)
 
