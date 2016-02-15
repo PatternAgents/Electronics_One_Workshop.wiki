@@ -31,7 +31,7 @@ and on others you might see PORT0_0, or PORT0_7 to indicate the exact same thing
 or a pull-down resistor:
 
     ```Arduino
-    pinMode(0, INPUT_PULLDOWN);
+    pinMode(0, INPUT_PULLUP);
     switch = digitalRead(0);
     ```
 
