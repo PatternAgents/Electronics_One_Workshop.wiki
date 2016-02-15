@@ -8,7 +8,7 @@
 
 + UARTs are usually [full-duplex](https://en.wikipedia.org/wiki/Duplex_(telecommunications)#Full-duplex) (One wire for each direction, Transmit and Receive) and can send and receive data at the same time.
 
-![duplex](https://cdn.sparkfun.com/r/600-600/assets/5/c/a/3/0/51adfda8ce395f935d000000.png)
+![duplex](http://whatsupnew.com/wp-content/uploads/transmission-modes.jpg)
 
 
 + UARTs can also be [half-duplex](https://en.wikipedia.org/wiki/Duplex_(telecommunications)#HALF-DUPLEX), which means they only use one wire, and take turns transmitting and receiving data.
