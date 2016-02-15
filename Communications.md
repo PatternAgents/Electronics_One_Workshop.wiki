@@ -6,7 +6,7 @@
 
 + A UART is usually an individual (or part of an) integrated circuit (IC) used for serial communications over a computer or peripheral device serial port. UARTs are now commonly included in microcontrollers.
 
-+ UARTs are can be either:
++ UARTs can be one of several wiring configurations:
   * [Simplex]() - communication in one direction only.
   * [Full-Duplex](https://en.wikipedia.org/wiki/Duplex_(telecommunications)#Full-duplex) communication in both directions, at the same time. 
   * [Half-Duplex](https://en.wikipedia.org/wiki/Duplex_(telecommunications)#Half-duplex) - communication in both directions, but only one direction at a time.
