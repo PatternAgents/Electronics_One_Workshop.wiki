@@ -2,10 +2,15 @@
 
 ## <a name="UART" href="https://en.wikipedia.org/wiki/Universal_asynchronous_receiver/transmitter">UART</a> 
 
-+ A universal asynchronous receiver/transmitter, abbreviated UART, is a computer hardware device that translates data between parallel and serial formats. UARTs are commonly used in conjunction with communication standards such as TIA (formerly EIA) RS-232, RS-422 or RS-485. The universal designation indicates that the data format and transmission speeds are configurable.
++ A universal asynchronous receiver/transmitter, abbreviated UART, is a computer hardware device that translates data between parallel and serial formats. UARTs are commonly used in conjunction with communication standards such as RS-232, or RS-485. The universal designation indicates that the data format and transmission speeds are configurable.
 
 + A UART is usually an individual (or part of an) integrated circuit (IC) used for serial communications over a computer or peripheral device serial port. UARTs are now commonly included in microcontrollers.
 
++ UARTs are usually full-duplex (One wire for each direction, Transmit and Receive) and can send and receive data at the same time.
+
+![tx](http://old.myhdl.org/lib/exe/fetch.php/projects:rs232image.png?w=500)
+
++
 + Example connecting an Arduino UART to a Bluetooth Radio:
   ![](https://alselectro.files.wordpress.com/2014/10/ard.png)
 
