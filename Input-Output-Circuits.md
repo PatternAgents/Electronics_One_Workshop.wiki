@@ -30,7 +30,8 @@ and on others you might see PORT0_0, or PORT0_7 to indicate the exact same thing
 
 or a pull-down resistor:
 
-    ```pinMode(0, INPUT_PULLDOWN);
+    ```Arduino
+    pinMode(0, INPUT_PULLDOWN);
     switch = digitalRead(0);
     ```
 
@@ -40,9 +41,10 @@ or a pull-down resistor:
 
 + If we want to drive an external signal, we should set our pin mode as "OUTPUT".
 
-    ```pinMode(9, OUTPUT);
+    ```Arduino
+    pinMode(9, OUTPUT);
     digitalWrite(9, LOW);
-```
+    ```
 
 ![out](http://i.stack.imgur.com/jHIT7.png)
 
@@ -53,9 +55,10 @@ one or more [Analog-to-Digital Converter]() channels, named as A0 though A15. Th
 be used as Digital Inputs or Outputs, but usually not at the same time (pick on). When acting as an 
 [Analog Pin](https://www.arduino.cc/en/Tutorial/AnalogInputPins), the pinMode is set to INPUT.
 
-    ```pinMode(A0, INPUT);
+    ```Arduino
+    pinMode(A0, INPUT);
     analog_in = analogRead(A0);
-```
+    ```
 
 ![alog](https://www.arduino.cc/en/uploads/Tutorial/if_noLED.png)
 
