@@ -1,10 +1,33 @@
-## <a name="MIDI">MIDI</a> 
+## <a name="MIDI" href="https://en.wikipedia.org/wiki/MIDI">MIDI</a> 
 
-## <a name="MODBUS">MODBUS</a> 
+MIDI (Musical Instrument Digital Interface) is a technical standard that describes a protocol, digital interface and connectors and allows a wide variety of electronic musical instruments, computers and other related devices to connect and communicate with one another. A single MIDI link can carry up to sixteen channels of information, each of which can be routed to a separate device.
 
-## <a name="EMBEDIS">EMBEDIS</a> 
+MIDI carries event messages that specify notation, pitch and velocity, control signals for parameters such as volume, vibrato, audio panning, cues, and clock signals that set and synchronize tempo between multiple devices. These messages are sent via a MIDI cable to other devices where they control sound generation and other features. This data can also be recorded into a hardware or software device called a sequencer, which can be used to edit the data and to play it back at a later time.
 
-## [Next]()
+MIDI technology was standardized in 1983 by a panel of music industry representatives, and is maintained by the MIDI Manufacturers Association (MMA). All official MIDI standards are jointly developed and published by the MMA in Los Angeles, California, US, and for Japan, the MIDI Committee of the Association of Musical Electronics Industry (AMEI) in Tokyo.
+
+## <a name="MODBUS" href="https://en.wikipedia.org/wiki/Modbus">MODBUS</a> 
+
++ Modbus is a serial communications protocol originally published by Modicon (now Schneider Electric) in 1979 for use with its programmable logic controllers (PLCs). Simple and robust, it has since become a de facto standard communication protocol, and it is now a commonly available means of connecting industrial electronic devices.   
+  
+  The main reasons for the use of Modbus in the industrial environment are:
+  * developed with industrial applications in mind
+  * openly published and royalty-free
+  * easy to deploy and maintain
+  * moves raw bits or words without placing many restrictions on vendors
+
++ Modbus enables communication among many devices connected to the same network, for example a system that measures temperature and humidity and communicates the results to a computer. Modbus is often used to connect a supervisory computer with a remote terminal unit (RTU) in supervisory control and data acquisition (SCADA) systems. Many of the data types are named from its use in driving relays: a single-bit physical output is called a coil, and a single-bit physical input is called a discrete input or a contact.
+
+## <a name="EMBEDIS" href="https://github.com/thingSoC/embedis">EMBEDIS</a> 
+
+[Embedis](https://github.com/thingSoC/embedis) is an open source library for creating simple embedded dictionary servers. 
+[Embedis](https://github.com/thingSoC/embedis) is used for embedding key-value dictionaries into the 
+SRAM, FLASH, FRAM, NVSRAM, EEPROM, or SDcard memory systems 
+of small, limited resource, embedded computing platforms, 
+such as the Arduino(AVR), Teensy(Cortex-M4), PSoC(Cortex-M0/3), 
+and others. 
+
+## [Next ->](Summary)
 
 ==========================
 ## Further (Links)
