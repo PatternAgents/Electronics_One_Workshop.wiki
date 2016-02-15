@@ -46,9 +46,14 @@
 
 ## <a name="SPI" href="https://en.wikipedia.org/wiki/Serial_Peripheral_Interface_Bus">SPI</a> 
 
-+ The Serial Peripheral Interface (SPI) bus is a synchronous serial communication interface specification used for short distance communication, primarily in embedded systems. The interface was developed by Motorola and has become a de facto standard. Typical applications include Secure Digital cards and liquid crystal displays.
++ The [Serial Peripheral Interface](https://learn.sparkfun.com/tutorials/serial-peripheral-interface-spi) (SPI) bus is a synchronous serial communication interface specification used for short distance communication, primarily in embedded systems. The interface was developed by Motorola and has become a de facto standard. Typical applications include Secure Digital cards and liquid crystal displays.
+
+![spi1](https://upload.wikimedia.org/wikipedia/commons/e/ed/SPI_single_slave.svg)
 
 + SPI devices communicate in full duplex mode using a master-slave architecture with a single master. The master device originates the frame for reading and writing. Multiple slave devices are supported through selection with individual slave select (SS) lines.
+
+![SPI](https://cdn.sparkfun.com/assets/f/f/e/5/8/52ddb2dbce395fae408b4568.png)
+
 
 + [An example connecting two Arduinos using the SPI bus](http://arduino-er.blogspot.com/2014/09/communication-betweeen-arduinos-using.html):
   ![](http://1.bp.blogspot.com/-zU87f12PPUk/VBsj5FQddcI/AAAAAAAALjk/pgTwDSbE5AY/s1600/Two_Uno_bb.png)
