@@ -40,7 +40,7 @@
 + [An Example connecting two Arduinos using I2C](https://www.arduino.cc/en/Tutorial/MasterReader):
   ![](https://www.arduino.cc/en/uploads/Tutorial/Master_Sender_bb.png)
 
-+ Remember, I2C needs Pull-Up Resistors to work correctly. If the board or device you are using deosn't include them, you will need to add them to make the I2C bus function correctly. [Typically 4,700 Ohm resistors are used](http://www.ti.com.cn/cn/lit/an/slva689/slva689.pdf):
++ Remember, I2C needs Pull-Up Resistors to work correctly. If the board or device you are using doesn't include them, you will need to add them to make the I2C bus function correctly. [Typically 4,700 Ohm resistors are used](http://www.ti.com.cn/cn/lit/an/slva689/slva689.pdf):
 
   ![](http://jvsoft.ru/xwiki/bin/download/Arduino/i2c+arduino+expansion/i2c.PNG)
 
