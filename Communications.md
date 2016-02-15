@@ -29,6 +29,9 @@
 
 + SPI devices communicate in full duplex mode using a master-slave architecture with a single master. The master device originates the frame for reading and writing. Multiple slave devices are supported through selection with individual slave select (SS) lines.
 
++ An example connecting two Arduinso suing the SPI bus:
+  ![](http://1.bp.blogspot.com/-zU87f12PPUk/VBsj5FQddcI/AAAAAAAALjk/pgTwDSbE5AY/s1600/Two_Uno_bb.png)
+
 ## <a name="I2S" href="https://en.wikipedia.org/wiki/I%C2%B2S">I2S</a> 
 
 + I²S, also known as Inter-IC Sound, Integrated Interchip Sound, or IIS, is an electrical serial bus interface standard used for connecting digital audio devices together. It is used to communicate PCM audio data between integrated circuits in an electronic device. The I²S bus separates clock and serial data signals, resulting in a lower jitter than is typical of communications systems that recover the clock from the data stream. Despite the name, it is unrelated to the bidirectional I²C bus.
