@@ -8,10 +8,14 @@
 
 + UARTs are usually [full-duplex](https://en.wikipedia.org/wiki/Duplex_(telecommunications)#Full-duplex) (One wire for each direction, Transmit and Receive) and can send and receive data at the same time.
 
+![duplex](https://cdn.sparkfun.com/r/600-600/assets/5/c/a/3/0/51adfda8ce395f935d000000.png)
 
-![tx](http://old.myhdl.org/lib/exe/fetch.php/projects:rs232image.png?w=320)
 
 + UARTs can also be [half-duplex](https://en.wikipedia.org/wiki/Duplex_(telecommunications)#HALF-DUPLEX), which means they only use one wire, and take turns transmitting and receiving data.
+
++ UARTs send their data in a serial stream, initiated by one or more "Start Bits", followed by 7,8, or 9 bits of data, and the one or more "Stop" Bits.
+
+  ![tx](http://old.myhdl.org/lib/exe/fetch.php/projects:rs232image.png?w=320)
 
 + Example connecting an Arduino UART to a Bluetooth Radio:
   ![](https://alselectro.files.wordpress.com/2014/10/ard.png)
