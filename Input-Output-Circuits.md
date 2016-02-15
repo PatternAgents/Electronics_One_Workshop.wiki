@@ -16,7 +16,7 @@ On most modern microprocessors, the pins can share a number of functions, they c
 Most [General Purpose Inputs and Outputs](https://en.wikipedia.org/wiki/General-purpose_input/output) have the ability to enable an [internal pull-up resistor](https://en.wikipedia.org/wiki/Pull-up_resistor),
 [internal pull-down resistor](https://en.wikipedia.org/wiki/Pull-down_resistor), or both. This allows us to use a simple switch or push-button to provide an input control to the microprocessor.
 
-    pinMode 0 INPUT_PULLUP;
+    pinMode(0, INPUT_PULLUP);
     switch = digitalRead(0);
 
 Because it is normally [pulled-up by a resistor](https://en.wikipedia.org/wiki/Pull-up_resistor), the pin (#0 in this case) will read as a "1", until it is pressed by the user, then it will read as a "0".
@@ -25,7 +25,7 @@ Because it is normally [pulled-up by a resistor](https://en.wikipedia.org/wiki/P
 
 or a pull-down resistor:
 
-    pinMode 0 INPUT_PULLDOWN;
+    pinMode(0, INPUT_PULLDOWN);
     switch = digitalRead(0);
 
 ![pd](http://www.resistorguide.com/pictures/pull-down-resistor.png)
@@ -34,12 +34,22 @@ or a pull-down resistor:
 
 If we want to drive an external signal, we should set our pin mode as "OUTPUT".
 
-    pinMode 9 OUTPUT;
+    pinMode(9, OUTPUT);
     digitalWrite(9, LOW);
 
 ![out](http://i.stack.imgur.com/jHIT7.png)
 
-# [Analog Pins]()
+# [Analog Pins](https://www.arduino.cc/en/Tutorial/AnalogInputPins)
+
+Depending on which Microprocessor family you are using with the Arduino, you will have
+one or more [Analog-to-Digital Converter]() channels, named as A0 though A15. These pins can also
+be used as Digital Inputs or Outputs, but usually not at the same time (pick on). When acting as an 
+[Analog Pin](https://www.arduino.cc/en/Tutorial/AnalogInputPins), the pinMode is set to INPUT.
+
+    pinMode(A0, INPUT);
+    analog_in = analogRead(A0);
+
+![alog](https://www.arduino.cc/en/uploads/Tutorial/if_noLED.png)
 
 ## [Next](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Communications)
 
