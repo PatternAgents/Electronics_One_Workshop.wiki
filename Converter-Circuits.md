@@ -16,6 +16,13 @@ The schematic symbol for an [ADC](https://en.wikipedia.org/wiki/Analog-to-digita
 
 ![adc](https://upload.wikimedia.org/wikipedia/commons/f/f0/ADC_Symbol.svg)
 
++ In the [Arduino IDE](http://www.arduino.cc/), the [Analog-to-Digital Converter](https://en.wikipedia.org/wiki/Analog-to-digital_converter) can have several channels, starting from A0, up to the maximum number of channels (A5-A15), and are accessed using the "analogRead" method. 
+
+    '''Arduino
+    pinMode( A0, Input);
+    ADCchannel_0 = analogRead(A0);
+    '''
+
 ## <a name="DELSIG" href="https://en.wikipedia.org/wiki/Delta-sigma_modulation#Analog_to_digital_conversion">ADC DELSIG Type</a> 
 
 + [Delta-Sigma](https://en.wikipedia.org/wiki/Delta-sigma_modulation#Analog_to_digital_conversion) [Analog-to-Digital Converter](https://en.wikipedia.org/wiki/Analog-to-digital_converter) (or sometimes called Sigma-Delta) modulation ADC is a type of converter that converts the Analog input into a pulse frequency; is is also known as Pulse Density modulation or Pulse Frequency modulation.
