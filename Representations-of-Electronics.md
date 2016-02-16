@@ -12,7 +12,7 @@
 
 ![PCB](https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/PCB_design_and_realisation_smt_and_through_hole.png/250px-PCB_design_and_realisation_smt_and_through_hole.png)
 
-We'll cover this process of converting from a [Schematic representation](https://en.wikipedia.org/wiki/Schematic) to a [Layout Representation](https://en.wikipedia.org/wiki/Printed_circuit_board) later on.
+The process of converting from a [Schematic representation](https://en.wikipedia.org/wiki/Schematic) to a [Layout Representation](https://en.wikipedia.org/wiki/Printed_circuit_board) is usually done with a Computer Aided Design package, such as [EagleCad](https://learn.sparkfun.com/tutorials/using-eagle-schematic), which has a free student version.
 
 ## The Electronics Schematic is your Route Map
 
