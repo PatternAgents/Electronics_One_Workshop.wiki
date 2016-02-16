@@ -12,4 +12,4 @@ Just use the Sidebar (on the right) to navigate the Wiki, or the "Next" link at 
 
 ## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/About)
 
-![IoT](https://upload.wikimedia.org/wikipedia/commons/0/01/Internet_of_things_signed_by_the_author.jpg)
+![IoT](https://html5experts.jp/wp-content/uploads/2015/11/arduino-loves-j5.png)
