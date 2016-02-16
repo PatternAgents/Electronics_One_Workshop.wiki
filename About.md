@@ -13,5 +13,4 @@ If you'd like to drive for while, just submit a pull request...
 
 ## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Basic-Electronics-Introduction)
 
-======================================
 [![Further](http://goingfurthur.com/wp-content/uploads/2014/10/unnamed-2.jpg?w=320)](https://en.wikipedia.org/wiki/Further_(bus))
