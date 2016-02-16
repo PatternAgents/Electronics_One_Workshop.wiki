@@ -130,17 +130,17 @@ with later families (i.e. 74C00) changing to MOSFETs for lower power usage. Ther
 
 ![7400](https://upload.wikimedia.org/wikipedia/commons/2/26/7400.jpg)
 
-# [Your PALS, GALs, and PLAs](https://en.wikipedia.org/wiki/Programmable_Array_Logic) (PLD)
+# [Your PALS, GALs, and PLAs](https://en.wikipedia.org/wiki/Programmable_Array_Logic)
 
 There are a number of different programmable logic device families, allowing the user to "craft" their own hardware by programming the device to function as desired. Internal Fuses (curved lines) are "blown" to program the device to a specific function.
  
 ![PAL](https://upload.wikimedia.org/wikipedia/commons/f/f0/Programmable_Logic_Device.svg)
 
-# [Field Programmable Gate Array](https://en.wikipedia.org/wiki/Field-programmable_gate_array) (FPGA)
+# [Field Programmable Gate Array](https://en.wikipedia.org/wiki/Field-programmable_gate_array)
 
 A field-programmable gate array (FPGA) is an integrated circuit designed to be configured by a customer or a designer after manufacturing – hence "field-programmable". The FPGA configuration is generally specified using a hardware description language (HDL), similar to that used for an application-specific integrated circuit (ASIC).
 
-# [Application Specific Integrated Circuit](https://en.wikipedia.org/wiki/Application-specific_integrated_circuit) (ASIC)
+# [Application Specific Integrated Circuit](https://en.wikipedia.org/wiki/Application-specific_integrated_circuit)
 
 An application-specific integrated circuit (ASIC), is an integrated circuit (IC) customized for a particular use, rather than intended for general-purpose use. For example, a chip designed specifically to run in a digital voice recorder or a high-efficiency Bitcoin miner is an ASIC. 
 
