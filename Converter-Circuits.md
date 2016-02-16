@@ -19,10 +19,10 @@ The schematic symbol for an [ADC](https://en.wikipedia.org/wiki/Analog-to-digita
 + In the [Arduino IDE](http://www.arduino.cc/), the [Analog-to-Digital Converter](https://en.wikipedia.org/wiki/Analog-to-digital_converter) can have several channels, starting from A0, up to the maximum number of channels (A5-A15), depending on the microcontroller device family. The ADC channels are accessed using the "analogRead" method. 
 
     ```Arduino
-    pinMode( A0, Input);
+    pinMode( A0, INPUT);
     ADCchannel_0 = analogRead(A0);
     /* ... */
-    pinMode( A15, Input);
+    pinMode( A15, INPUT);
     ADCchannel_15 = analogRead(A15);
     ```
 
@@ -46,6 +46,16 @@ The schematic symbol for the [Digital-to-Analog Converter](https://en.wikipedia.
 is shown below (it's the ADC symbol reversed...)
 
 ![DAC](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/DAC_Symbol.jpg/320px-DAC_Symbol.jpg)
+
++ In the [Arduino IDE](http://www.arduino.cc/), the [Analog-to-Digital Converter](https://en.wikipedia.org/wiki/Analog-to-digital_converter) can have several channels, starting from A0, up to the maximum number of channels (A5-A15), depending on the microcontroller device family. The ADC channels are accessed using the "analogRead" method. 
+
+    ```Arduino
+    pinMode( A0, OUTPUT);
+    analogWrite(A0, value0);
+    /* ... */
+    pinMode( A15, OUTPUT);
+    analogWrite(A15, value15);
+    ```
 
 # [Control Systems](https://en.wikipedia.org/wiki/Control_system)
 
