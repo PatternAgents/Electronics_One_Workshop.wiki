@@ -1,4 +1,3 @@
-# Electronics for Merry Pranksters
 
 This Wiki is intended to be an online learning tool for several workshops and meet-ups,
 (the link will be sent out beforehand) so people can have a chance to go through it before the workshop.
