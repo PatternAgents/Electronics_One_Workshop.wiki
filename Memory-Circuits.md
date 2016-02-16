@@ -31,7 +31,7 @@ the function, you'll need to refer to the [Data Sheet](https://en.wikipedia.org/
 
 # [Bits, Nibble, Bytes, and more](https://en.wikipedia.org/wiki/Byte)
 
-A bit, also known as a [Shannon](https://en.wikipedia.org/wiki/Information_theory), is the basic unit of information in computing and digital communications. A bit can have only one of two values, and may therefore be physically implemented with a two-state device. These values are most commonly represented as either a 0 or 1 (or LOW & HIGH, or FALSE and TRUE, etc.). The term bit is a [portmanteau](https://en.wikipedia.org/wiki/Portmanteau) of binary digit.
+A [bit](https://en.wikipedia.org/wiki/Bit), also known as a [Shannon](https://en.wikipedia.org/wiki/Information_theory), is the basic unit of information in computing and digital communications. A [bit](https://en.wikipedia.org/wiki/Bit) can have only one of two values, and may therefore be physically implemented with a two-state device. These values are most commonly represented as either a 0 or 1 (or LOW & HIGH, or FALSE and TRUE, etc.). The term [bit](https://en.wikipedia.org/wiki/Bit) is a [portmanteau](https://en.wikipedia.org/wiki/Portmanteau) of binary digit.
 
 The byte is a unit of digital information that consists of eight bits.
  
