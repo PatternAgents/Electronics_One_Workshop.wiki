@@ -48,7 +48,7 @@ we program a memory to hold some function, and we use the address of the memory 
 
 ![sinewave](https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Simple_sine_wave.svg/320px-Simple_sine_wave.svg.png)
 
-The amount of memory we can devote to holding a function, and the maximum speed we can read out that memory will determine how accurately we can create any arbitrary function. We' cover this more under Analog-to-Digital, and Digtial-to-Analog conversion. However, below you can see graphically how different a higher precision (16-bit) lookup table is from the blocky approximation of a low precision (3-bit) lookup table.
+The amount of memory we can devote to holding a function, and the maximum speed we can read out that memory will determine how accurately we can create any arbitrary function. Below you can see graphically how different a higher precision (16-bit) lookup table is from the blocky approximation of a low precision (3-bit) lookup table.
 
 ![digiwave](http://www.ni.com/cms/images/devzone/tut/1fig_qual.gif)
 
