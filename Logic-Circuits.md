@@ -130,6 +130,12 @@ with later families (i.e. 74C00) changing to MOSFETs for lower power usage. Ther
 
 ![7400](https://upload.wikimedia.org/wikipedia/commons/2/26/7400.jpg)
 
+# [Your PALS, GALs, and PLAs](https://en.wikipedia.org/wiki/Programmable_Array_Logic)
+
+There are a number of different programmable logic device families, allowing the user to "craft" their own hardware by programming the device to function as desired.
+
+![PAL](https://upload.wikimedia.org/wikipedia/commons/f/f0/Programmable_Logic_Device.svg)
+
 ## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Converter-Circuits)
 
 ==========================
