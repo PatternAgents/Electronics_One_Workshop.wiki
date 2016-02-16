@@ -16,11 +16,14 @@ The schematic symbol for an [ADC](https://en.wikipedia.org/wiki/Analog-to-digita
 
 ![adc](https://upload.wikimedia.org/wikipedia/commons/f/f0/ADC_Symbol.svg)
 
-+ In the [Arduino IDE](http://www.arduino.cc/), the [Analog-to-Digital Converter](https://en.wikipedia.org/wiki/Analog-to-digital_converter) can have several channels, starting from A0, up to the maximum number of channels (A5-A15), and are accessed using the "analogRead" method. 
++ In the [Arduino IDE](http://www.arduino.cc/), the [Analog-to-Digital Converter](https://en.wikipedia.org/wiki/Analog-to-digital_converter) can have several channels, starting from A0, up to the maximum number of channels (A5-A15), depending on the microcontroller device family. The ADC channels are accessed using the "analogRead" method. 
 
     ```Arduino
     pinMode( A0, Input);
     ADCchannel_0 = analogRead(A0);
+    /* ... */
+    pinMode( A15, Input);
+    ADCchannel_15 = analogRead(A15);
     ```
 
 ## <a name="DELSIG" href="https://en.wikipedia.org/wiki/Delta-sigma_modulation#Analog_to_digital_conversion">ADC DELSIG Type</a> 
