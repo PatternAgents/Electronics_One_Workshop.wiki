@@ -28,15 +28,14 @@
 
 ## <a name="EMBEDIS" href="https://github.com/thingSoC/embedis">EMBEDIS</a> 
 
-+ [Embedis](https://github.com/thingSoC/embedis) is an open source library for creating simple embedded dictionary servers. 
++ [Embedis](https://github.com/thingSoC/embedis) by [PatternAgents](https://github.com/thingSoC/embedis) is an open source library for creating simple embedded dictionary servers. 
 
 + [Embedis](https://github.com/thingSoC/embedis) is used for embedding key-value dictionaries into the 
 SRAM, FLASH, FRAM, NVSRAM, EEPROM, or SDcard memory systems 
 of small, limited resource, embedded computing platforms, 
-such as the Arduino(AVR), Teensy(Cortex-M4), PSoC(Cortex-M0/3), 
-and others. 
+such as the Arduino(AVR), Teensy(Cortex-M4), ESP8266, and others. 
 
-## [Next ->](http://patternagents.com/)
+## [Next ->](http://patternagents.com/news/)
 
 ==========================
 ## Further (Links)
