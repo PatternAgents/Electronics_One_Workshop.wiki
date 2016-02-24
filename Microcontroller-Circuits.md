@@ -1,7 +1,7 @@
 # 
 # <a name="Computer" href="https://en.wikipedia.org/wiki/Computer_architecture">Computer Architectures</a>
 
-+ There are a wide variety of controller and computer architectures, as they have been refined and improved over time, and with changing technology. The two biggest drivers, IMHO were process technology (chips got smaller), and memory technology (memories got way bigger). In the beginning there was the [Von Neumann](https://en.wikipedia.org/wiki/Von_Neumann_architecture) computer architecture, which keep the programming information and the data itself in the same memory. This is because the amount memory was small and expensive (hundreds to thousands of bytes).
++ There are a wide variety of controller and computer architectures, as they have been refined and improved over time, and with changing technology. The two biggest drivers, IMHO were process technology (chips got smaller), and memory technology (memories got way bigger). In the beginning there was the [Von Neumann](https://en.wikipedia.org/wiki/Von_Neumann_architecture) computer architecture, which keep the programming information and the data itself in the same memory. This is because the amount of memory was small and very expensive (hundreds to thousands of bytes).
 
 ![cc](https://upload.wikimedia.org/wikipedia/commons/e/e5/Von_Neumann_Architecture.svg)
 
