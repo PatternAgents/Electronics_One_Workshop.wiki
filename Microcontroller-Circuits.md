@@ -51,8 +51,8 @@ The new [Raspberry Pi Zero](https://www.raspberrypi.org/products/pi-zero/) is a 
 # <a name="Popular" href="http://hackaday.com/2011/02/01/what-development-board-to-use/">Popular Microprocessor Architectures</a>
 
 + There are number of popular microprocessor architectures competing for market share in the embedded product and IoT space today, and we'll cover just a few of the most common ones.  
-  * [AVR](https://en.wikipedia.org/wiki/Atmel_AVR)
-  * [ARM Cortex](https://en.wikipedia.org/wiki/List_of_ARM_microarchitectures)
+  * [AVR](https://en.wikipedia.org/wiki/Atmel_AVR) is a modified Harvard architecture, 8-bit, RISC, single-chip microcontroller, which was developed by Atmel in 1996. The AVR was one of the first microcontroller families to use on-chip flash memory for program storage, as opposed to one-time programmable ROM, EPROM, or EEPROM used by other microcontrollers at the time. When the [Arduino IDE](https://en.wikipedia.org/wiki/Arduino) was first introduced, the only microprocessor that it supported was the [AVR](https://en.wikipedia.org/wiki/Atmel_AVR).  
+  * [ARM Cortex](https://en.wikipedia.org/wiki/List_of_ARM_microarchitectures)  is a modified Harvard architecture, 32-bit (and 64 bit now!), RISC, single-chip microcontroller, which which is produced in a number of variations, by a number of chip manufacturers around the world,; all of whom licensed the architecture from ARM limited.
   * [X86](https://en.wikipedia.org/wiki/X86)
   * [Quark](https://en.wikipedia.org/wiki/Intel_Quark)
   * [ESP8266](https://en.wikipedia.org/wiki/ESP8266) is a low-cost Wi-Fi chip with full TCP/IP stack and microcontroller capability produced by Shanghai-based Chinese manufacturer, Espressif Systems. It is now supported in the Arduino IDE, as well as the Eclipse IDE.
