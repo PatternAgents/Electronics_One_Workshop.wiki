@@ -29,6 +29,8 @@
   * [Von Neumann](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Microcontroller-Circuits#Computer)  
   * [Harvard](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Microcontroller-Circuits#Harvard)  
   * [Microprocessor or Microcontroller](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Microcontroller-Circuits#Microprocessor)
+  * [System-on-Chip](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Microcontroller-Circuits#SOC)  
+  * [System-on-Module](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Microcontroller-Circuits#SOM)  
 + [Input/Output Circuits](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Input-Output-Circuits)  
 + [Communications Circuits](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Communications)  
   * [UART](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Communications#UART)  
