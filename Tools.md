@@ -4,7 +4,7 @@ In electronics, we use a variety of development tools for different purposes. So
 
 ## <a name="Schematics" href="https://en.wikipedia.org/wiki/Schematic">Schematics</a>
 
-The three(3) most popular [Schematic](https://en.wikipedia.org/wiki/Schematic) Tools you might encounter are:
+The three(3) most popular [Schematic](https://en.wikipedia.org/wiki/Schematic) Tools you might encounter in the maker space are:
 
 + [EagleCad](https://en.wikipedia.org/wiki/EAGLE_(program)) is a popular schematic capture and layout tool the runs on 
   a number of different platforms, including Linux, Windos, and MAC/OS. [EagleCad](https://en.wikipedia.org/wiki/EAGLE_(program)) offers a free version that supports limited number of components and printed circuit board sizes, which makes it very popular with the Open Source Hardware Community, even though [EagleCad](https://en.wikipedia.org/wiki/EAGLE_(program)) itself is a closed source program.  Tools exist within [EagleCad](https://en.wikipedia.org/wiki/EAGLE_(program)) to create a bill of materials, artwork, Gerber files, and 3D views of the PCB and its components. If you are interested in learning it, check your local Hacker/Maker Space, they usually have an introductory class every few months.
