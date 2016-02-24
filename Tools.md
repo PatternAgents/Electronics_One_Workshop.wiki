@@ -6,12 +6,11 @@ In electronics, we use a variety of development tools for different purposes. So
 
 The three(3) most popular [Schematic](https://en.wikipedia.org/wiki/Schematic) Tools you might encounter in the maker space are:
 
-+ [EagleCad](https://en.wikipedia.org/wiki/EAGLE_(program)) is a popular schematic capture and layout tool the runs on 
-  a number of different platforms, including Linux, Windos, and MAC/OS. [EagleCad](https://en.wikipedia.org/wiki/EAGLE_(program)) offers a free version that supports limited number of components and printed circuit board sizes, which makes it very popular with the Open Source Hardware Community, even though [EagleCad](https://en.wikipedia.org/wiki/EAGLE_(program)) itself is a closed source program.  Tools exist within [EagleCad](https://en.wikipedia.org/wiki/EAGLE_(program)) to create a bill of materials, artwork, Gerber files, and 3D views of the PCB and its components. If you are interested in learning it, check your local Hacker/Maker Space, they usually have an introductory class every few months.
++ [EagleCad](https://en.wikipedia.org/wiki/EAGLE_(program)) is a popular commercial schematic capture and layout tool that runs on a number of different platforms, including Linux, Windows, and MAC/OS. [EagleCad](https://en.wikipedia.org/wiki/EAGLE_(program)) offers a free version that supports limited number of components and printed circuit board sizes, which makes it very popular with the Open Source Hardware Community, even though [EagleCad](https://en.wikipedia.org/wiki/EAGLE_(program)) itself is a closed source program.  Tools exist within [EagleCad](https://en.wikipedia.org/wiki/EAGLE_(program)) to create a bill of materials, artwork, Gerber files, and 3D views of the PCB and its components. If you are interested in learning it, check your local Hacker/Maker Space, they usually have an introductory class every few months.
 
 + [KiCad](https://en.wikipedia.org/wiki/KiCad) is an open-source Schematic Capture and PCB Layout system.  It facilitates the design of schematics for electronic circuits and their conversion to PCB designs. KiCad was originally developed by Jean-Pierre Charras, and features an integrated environment for schematic capture and PCB layout design. Tools exist within the package to create a bill of materials, artwork, Gerber files, and 3D views of the PCB and its components.
 
-+ [Altium](https://en.wikipedia.org/wiki/Altium)
++ [Altium](https://en.wikipedia.org/wiki/Altium) is a popular commercial schematic capture and layout tool tha runs on the Windows Operating System. It has a number of higher level, professional grade capabilities, including a better PCB router, mechanical modeling, and simulation support and is correspondingly more expensive to purchase.
 
 ## <a name="Arduino" href="https://www.arduino.cc/">Arduino</a>
 
