@@ -48,7 +48,7 @@
   * [EMBEDIS](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Protocols#EMBEDIS)
 + [Development Tools](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Tools)
   * [Schematics](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Tools#Schematics)
-  * [Arduino](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Tools#Arduino)
+  * [Arduino IDE](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Tools#Arduino)
   * [mBed](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Tools#mBed)
   * [Eclipse](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Tools#Eclipse)
 
