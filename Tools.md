@@ -29,7 +29,7 @@ using the [Arduino Boards Manager](https://www.arduino.cc/en/Guide/Cores).
 
 ## <a name="mBed" href="https://www.mbed.com/en/">mBed</a>
 
-+ The name [mbed](https://www.mbed.com/en/) was originally used for both a [hardware platform](https://developer.mbed.org/platforms/) and a [development system](https://www.mbed.com/en/) for internet-connected devices based on 32-bit ARM Cortex-M micro-controllers. The commercial project is collaboratively developed by ARM and its technology partners, and only supports ARM microprocessor. Like the [Arduino Software](https://www.arduino.cc/en/Main/Software) is now supports a number of different [hardware boards](https://developer.mbed.org/platforms/), known as [platforms]((https://developer.mbed.org/platforms/)), all of which use ARM Cortex micro-processors.
++ The name [mbed](https://www.mbed.com/en/) was originally used for both a [hardware platform](https://developer.mbed.org/platforms/) and a [development system](https://www.mbed.com/en/) for internet-connected devices based on 32-bit ARM Cortex-M micro-controllers. The commercial project is collaboratively developed by ARM and its technology partners, and only supports ARM brand microprocessors. Like the [Arduino Software](https://www.arduino.cc/en/Main/Software) is now supports a number of different [hardware boards](https://developer.mbed.org/platforms/), known as [platforms]((https://developer.mbed.org/platforms/)), all of which use ARM brand microprocessors.
 
 ## <a name="Eclipse" href="https://en.wikipedia.org/wiki/Eclipse_(software)">Eclipse</a>
 
