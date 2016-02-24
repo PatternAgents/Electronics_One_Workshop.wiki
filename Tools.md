@@ -14,4 +14,6 @@ The three(3) most popular [Schematic](https://en.wikipedia.org/wiki/Schematic) T
 
 ## <a name="Arduino" href="https://www.arduino.cc/">Arduino</a>
 
-"Arduino" is often used to refer to both the [Arduino Hardware](https://www.arduino.cc/en/Main/Products) (Uno, Leo, Pro, Mini, etc.) as well as the [Arduino Software](https://www.arduino.cc/en/Main/Software), which can be very confusing to everyone in a discussion. So, if you want to speak with a bit more precision, please consider using terms like [Arduino Software](https://www.arduino.cc/en/Main/Software) or [Arduino IDE](https://www.arduino.cc/en/Main/Software)
++ "Arduino" is often used to refer to both the [Arduino Hardware](https://www.arduino.cc/en/Main/Products) (Uno, Leo, Pro, Mini, etc.) as well as the [Arduino Software](https://www.arduino.cc/en/Main/Software), which can be very confusing to everyone in a discussion. So, if you want to speak with a bit more precision, please consider using terms like [Arduino Software](https://www.arduino.cc/en/Main/Software) or [Arduino IDE](https://www.arduino.cc/en/Main/Software) to refer to the software tools, and the specific Hardware you are using, such as the [Arduino Uno](), or [Arduino Pro](), or [Edison](), etc.  
+  
++ 
