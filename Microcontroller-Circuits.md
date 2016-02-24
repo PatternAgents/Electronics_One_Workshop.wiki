@@ -48,6 +48,16 @@ The new [Raspberry Pi Zero](https://www.raspberrypi.org/products/pi-zero/) is a 
 
 ![zero](http://zdnet4.cbsistatic.com/hub/i/r/2015/11/30/2935b162-cf12-4153-a8f0-4d08beac88ec/resize/270xauto/bd836add2027339d707756c10181512f/pizero.jpg) 
 
+# <a name="Popular" href="http://hackaday.com/2011/02/01/what-development-board-to-use/">Popular Microprocessor Architectures</a>
+
++ There are number of popular microprocessor architectures competing for market share in the embedded product and IoT space today, and we'll cover just a few of the most common ones.  
+  * [AVR]()
+  * [ARM Cortex]()
+  * [X86]()
+  * [Quark]()
+  * [ESP8266]()
+
+
 ## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Input-Output-Circuits)
 
 --------------------------------------------------------
