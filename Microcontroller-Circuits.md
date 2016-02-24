@@ -13,26 +13,27 @@ but with the trend for increasing memory sizes, and decreasing memory costs, thi
 
 ## <a name="Harvard" href="https://en.wikipedia.org/wiki/Harvard_architecture">Harvard Architecture</a>
 
-The Harvard architecture is a computer architecture with physically separate storage and signal pathways for instructions and data. The term originated from the Harvard Mark I relay-based computer, which stored instructions on punched tape (24 bits wide) and data in electro-mechanical relays. These early machines had data storage entirely contained within the central processing unit, and provided no access to the instruction storage as data. Programs needed to be loaded by an operator; the central processing unit could not initialize itself.
++ The Harvard architecture is a computer architecture with physically separate storage and signal pathways for instructions and data. The term originated from the Harvard Mark I relay-based computer, which stored instructions on punched tape (24 bits wide) and data in electro-mechanical relays. These early machines had data storage entirely contained within the central processing unit, and provided no access to the instruction storage as data. Programs needed to be loaded by an operator; the central processing unit could not initialize itself.
 
-Today, most processors implement such separate signal pathways for performance reasons, but actually implement a modified Harvard architecture, so they can support tasks like loading a program from disk storage as data and then executing it.
++ Today, most processors implement such separate signal pathways for performance reasons, but actually implement a modified Harvard architecture, so they can support tasks like loading a program from disk storage as data and then executing it.
 
 ![harvard](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Harvard_architecture.svg/320px-Harvard_architecture.svg.png)
 
-Most of the computers, controllers, and micro-controllers we'll be talking about are [Harvard Architecture](https://en.wikipedia.org/wiki/Harvard_architecture), like the Arduino AVR, and the ARM Cortex microcontrollers.
++ Most of the computers, controllers, and micro-controllers we'll be talking about are [Harvard Architecture](https://en.wikipedia.org/wiki/Harvard_architecture), like the Arduino AVR, and the ARM Cortex microcontrollers.
 Raspberry Pi, Beaglebone, etc. are all [Harvard Architecture](https://en.wikipedia.org/wiki/Harvard_architecture) processors.
 
 # <a name="Microprocessor" href="https://en.wikipedia.org/wiki/Microprocessor">Microprocessor or Microcontroller</a>
 
-There is not really a good distinction between a [Microprocessor](https://en.wikipedia.org/wiki/Microprocessor) and a  [Microcontroller](https://en.wikipedia.org/wiki/Microcontroller) other than size and performance ([Microcontrollers](https://en.wikipedia.org/wiki/Microcontroller) are generally smaller and less expensive). However, they both can run programs and interact with the real world using their input/output pins.
++ There is not really a good distinction between a [Microprocessor](https://en.wikipedia.org/wiki/Microprocessor) and a  [Microcontroller](https://en.wikipedia.org/wiki/Microcontroller) other than size and performance ([Microcontrollers](https://en.wikipedia.org/wiki/Microcontroller) are generally smaller and less expensive). However, they both can run programs and interact with the real world using their input/output pins.
 
 ![ARM](http://images.anandtech.com/doci/5567/The_Total_Processor_Overview_Man_Oct11_WEB.jpg)
 
-# [Microcontroller Overview](https://en.wikipedia.org/wiki/Microcontroller)
 
-A microcontroller is a small computer on a single integrated circuit containing a processor core, memory, and programmable input/output peripherals. Program memory (FLASH) is also often included on chip, as well as a typically small amount of RAM. Microcontrollers are designed for embedded applications, in contrast to the microprocessors used in personal computers or other general purpose applications consisting of various discrete chips and having an order of magnitude more memory.
+## <a name="Overview" href="https://en.wikipedia.org/wiki/Microcontroller">Microcontroller Overview</a>
 
-Since this is intended to primarily be an electronics hardware primer for programmers, I'm not going to get into the specifics of the microprocessor Instruction Set Architectures, and how to write programs, as I'm assuming that you have some familiarity with that.  [There are already several good Arduino IDE introduction videos out there to watch](https://www.youtube.com/watch?v=jRqLFn9rDJs).
++ A microcontroller is a small computer on a single integrated circuit containing a processor core, memory, and programmable input/output peripherals. Program memory (FLASH) is also often included on chip, as well as a typically small amount of RAM. Microcontrollers are designed for embedded applications, in contrast to the microprocessors used in personal computers or other general purpose applications consisting of various discrete chips and having an order of magnitude more memory.
+
++ Since this is intended to primarily be an electronics hardware primer for programmers, I'm not going to get into the specifics of the microprocessor Instruction Set Architectures, and how to write programs, as I'm assuming that you have some familiarity with that.  [There are already several good Arduino IDE introduction videos out there to watch](https://www.youtube.com/watch?v=jRqLFn9rDJs).
 
 # [System-On-Chip](https://en.wikipedia.org/wiki/System_on_a_chip)
 
