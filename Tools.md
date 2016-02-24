@@ -14,6 +14,24 @@ The three(3) most popular [Schematic](https://en.wikipedia.org/wiki/Schematic) T
 
 ## <a name="Arduino" href="https://www.arduino.cc/">Arduino</a>
 
-+ "Arduino" is often used to refer to both the [Arduino Hardware](https://www.arduino.cc/en/Main/Products) (Uno, Leo, Pro, Mini, etc.) as well as the [Arduino Software](https://www.arduino.cc/en/Main/Software), which can be very confusing to everyone in a discussion. So, if you want to speak with a bit more precision, please consider using terms like [Arduino Software](https://www.arduino.cc/en/Main/Software) or [Arduino IDE](https://www.arduino.cc/en/Main/Software) to refer to the software tools, and the specific Hardware you are using, such as the [Arduino Uno](), or [Arduino Pro](), or [Edison](), etc.  
++ "Arduino" has been used to refer to the company named, [Arduino.cc](https://www.arduino.cc), as well as the [Arduino Hardware](https://www.arduino.cc/en/Main/Products) (Uno, Leo, Pro, Mini, etc.) as well as the [Arduino Software](https://www.arduino.cc/en/Main/Software), which can be very confusing to everyone in a discussion. So, if you want to speak with a bit more precision, please consider using terms like [Arduino Company](https://www.arduino.cc) for the company, [Arduino Software](https://www.arduino.cc/en/Main/Software) or [Arduino IDE](https://www.arduino.cc/en/Main/Software) to refer to the software tools, and call the specific Hardware you are using, such as the [Arduino Uno](), or [Arduino Pro](), or [Edison](), etc.  by name.
   
-+ 
++ The [Arduino Company](https://www.arduino.cc) has already developed an [excellent introduction](https://www.arduino.cc/en/Guide/HomePage) to all things "Arduino".
+
++ The [Arduino Software](https://www.arduino.cc/en/Main/Software) can now support many different Hardware boards
+ and different micro-processor instruction set architectures, beyond the original Atmel AVR microprocessor that it was developed for. In the [Arduino Software](https://www.arduino.cc/en/Main/Software) system, these are referred to as different [Cores](https://www.arduino.cc/en/Guide/Cores). You can add and remove different [Arduino Cores](https://www.arduino.cc/en/Guide/Cores) from the [Arduino Software](https://www.arduino.cc/en/Main/Software)
+using the [Arduino Boards Manager](https://www.arduino.cc/en/Guide/Cores).
+
+## <a name="mBed" href="https://www.mbed.com/en/">mBed</a>
+
++ The name [mbed](https://www.mbed.com/en/) was originally used for both a [hardware platform](https://developer.mbed.org/platforms/) and a [development system](https://www.mbed.com/en/) for internet-connected devices based on 32-bit ARM Cortex-M micro-controllers. The commercial project is collaboratively developed by ARM and its technology partners, and only supports ARM microprocessor. Like the [Arduino Software](https://www.arduino.cc/en/Main/Software) is now supports a number of different [hardware boards](https://developer.mbed.org/platforms/), known as [platforms]((https://developer.mbed.org/platforms/)), all of which use ARM Cortex micro-processors.
+
+## <a name="Eclipse" href="https://en.wikipedia.org/wiki/Eclipse_(software)">Eclipse</a>
+
++ [Eclipse](https://en.wikipedia.org/wiki/Eclipse_(software)) is an integrated development environment (IDE), mostly written in, and developed for the JAVA Language. Using a Plug-In technology, the [Eclipse](https://eclipse.org/downloads/) IDE can add support for other languages, programming tools, visualization tools, and more. It is a highly extensible software development environment.
+  
++ [Eclipse](http://help.eclipse.org/mars/index.jsp?nav=%2F0) has a good [getting started guide](http://help.eclipse.org/mars/index.jsp?nav=%2F0).  
+  
++ [GnuArmEclipse](http://gnuarmeclipse.github.io/) plug-ins allow you to create, build, debug and in general to manage ARM and AArch64(PowerPC) projectswith the Eclipse framework. The plug-ins run on Windows, GNU/Linux and Mac OS X. It is being actively developed and used in a number of commercial projects.
+
+
