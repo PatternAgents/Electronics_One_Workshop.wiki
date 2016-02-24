@@ -24,7 +24,7 @@ Raspberry Pi, Beaglebone, etc. are all [Harvard Architecture](https://en.wikiped
 
 # <a name="Microprocessor" href="https://en.wikipedia.org/wiki/Microprocessor">Microprocessor or Microcontroller</a>
 
-There is not really a good distinction between a [Microprocessor](https://en.wikipedia.org/wiki/Microprocessor) and a  [Microcontroller](https://en.wikipedia.org/wiki/Microcontroller) other than size and performance ([Microcontroller](https://en.wikipedia.org/wiki/Microcontroller) are generally smaller and less expensive). However, they both can run programs and interact with the real world using their input/output pins.
+There is not really a good distinction between a [Microprocessor](https://en.wikipedia.org/wiki/Microprocessor) and a  [Microcontroller](https://en.wikipedia.org/wiki/Microcontroller) other than size and performance ([Microcontrollers](https://en.wikipedia.org/wiki/Microcontroller) are generally smaller and less expensive). However, they both can run programs and interact with the real world using their input/output pins.
 
 ![ARM](http://images.anandtech.com/doci/5567/The_Total_Processor_Overview_Man_Oct11_WEB.jpg)
 
