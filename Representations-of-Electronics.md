@@ -25,7 +25,7 @@ The process of converting from a [Schematic representation](https://en.wikipedia
 # Different Strokes for Different Folks
 
 As you encounter more electronics circuits and schematic diagrams, you will start to see there are many different
-writing styles, just like writing prose (or computer code). There are many different styles, from basic sketch to highly pictorial. It's a matter of your personal style, and how you want to tailor the diagram to reach your audience.
+writing styles, just like writing prose (or writing computer code). There are many different styles, from basic sketch to highly pictorial. It's often a matter of your personal style, and how you want to tailor the diagram to reach your audience. There are, of course professional standards and  [International Standard Organization](http://www.iso.org/iso/iso_catalogue/catalogue_ics/catalogue_ics_browse.htm?ICS1=29) standard symbols for precise international communication, but for your own projects, you can use any style that works for you really.
 
 ![Pictoral](http://www.deskontrol.net/descargas/proyectos/controlador-dmx/arduino-dmx-controller.png)
 
