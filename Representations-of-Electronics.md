@@ -1,4 +1,4 @@
-+ We use different representations of electronic systems for different purposes, to convey different types of information quickly and efficiently.  
++ We use different representations of electronic systems for different purposes, to convey various types of information quickly and efficiently.  
 
 + An engineer will begin with just a rough ["Block diagram"](https://en.wikipedia.org/wiki/Block_diagram) sketch of a complete system, and then refine that ["Block diagram"](https://en.wikipedia.org/wiki/Block_diagram) as design decisions are made, and individual components are selected. 
 
