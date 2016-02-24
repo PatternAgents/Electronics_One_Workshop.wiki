@@ -1,4 +1,5 @@
-# Computer Architectures
+# 
+# <a name="Computer" href="https://en.wikipedia.org/wiki/Computer_architecture">Computer Architectures</a>
 
 + There are a wide variety of controller and computer architectures, as they have been refined and improved over time, and with changing technology. The two biggest drivers, IMHO were process technology (chips got smaller), and memory technology (memories got way bigger). In the beginning there was the [Von Neumann](https://en.wikipedia.org/wiki/Von_Neumann_architecture) computer architecture, which keep the programming information and the data itself in the same memory. This is because the amount memory was small and expensive (hundreds to thousands of bytes).
 
@@ -10,7 +11,7 @@
 The thinking behind [RISC](https://en.wikipedia.org/wiki/Reduced_instruction_set_computing) was to simplify the computer and reduce the number of instruction to make it go faster. This required slightly more memory for the computer program,
 but with the trend for increasing memory this made sense.
 
-## <a name="Harvard" href="https://en.wikipedia.org/wiki/Schematic">Harvard Architecture</a>
+## <a name="Harvard" href="https://en.wikipedia.org/wiki/Harvard_architecture">Harvard Architecture</a>
 
 The Harvard architecture is a computer architecture with physically separate storage and signal pathways for instructions and data. The term originated from the Harvard Mark I relay-based computer, which stored instructions on punched tape (24 bits wide) and data in electro-mechanical relays. These early machines had data storage entirely contained within the central processing unit, and provided no access to the instruction storage as data. Programs needed to be loaded by an operator; the central processing unit could not initialize itself.
 
