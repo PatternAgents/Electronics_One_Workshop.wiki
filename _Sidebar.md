@@ -26,6 +26,8 @@
 + [Memory Circuits](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Memory-Circuits)
 + [MicroController Circuits](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Microcontroller-Circuits)  
   * [Computer Architectures](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Microcontroller-Circuits#Computer)
+  * [Von Neumann](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Microcontroller-Circuits#Computer)  
+  * [Harvard](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Microcontroller-Circuits#Harvard)  
 + [Input/Output Circuits](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Input-Output-Circuits)  
 + [Communications Circuits](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Communications)  
   * [UART](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Communications#UART)  
