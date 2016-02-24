@@ -9,7 +9,7 @@
 
 + As memory started to become larger and less expensive, this spawned the [RISC](https://en.wikipedia.org/wiki/Reduced_instruction_set_computing) or Reduced Instruction Set Computers.
 The thinking behind [RISC](https://en.wikipedia.org/wiki/Reduced_instruction_set_computing) was to simplify the computer and reduce the number of instruction to make it go faster. This required slightly more memory for the computer program,
-but with the trend for increasing memory sizes, and decreasing memeory costs, this now made sense.
+but with the trend for increasing memory sizes, and decreasing memory costs, this now made sense.
 
 ## <a name="Harvard" href="https://en.wikipedia.org/wiki/Harvard_architecture">Harvard Architecture</a>
 
