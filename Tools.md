@@ -2,6 +2,8 @@
 
 In electronics, we use a variety of development tools for different purposes. Some tools convert Schematic representations to Layout representations; others are used to create three-dimensional (3D) representations for mechanical models, used for making 3D printed cases and enclosures. For microprocessor firmware development there are many different tools to chose from. We'll briefly talk about some of the more common tools that you might encounter working on electronics and embedded microprocessor systems.
 
+# Hardware Development Tools
+
 ## <a name="Schematics" href="https://en.wikipedia.org/wiki/Schematic">Schematics</a>
 
 The three(3) most popular [Schematic](https://en.wikipedia.org/wiki/Schematic) Tools you might encounter in the maker space are:
@@ -11,6 +13,8 @@ The three(3) most popular [Schematic](https://en.wikipedia.org/wiki/Schematic) T
 + [KiCad](https://en.wikipedia.org/wiki/KiCad) is an open-source Schematic Capture and PCB Layout system.  It facilitates the design of schematics for electronic circuits and their conversion to PCB designs. KiCad was originally developed by Jean-Pierre Charras, and features an integrated environment for schematic capture and PCB layout design. Tools exist within the package to create a bill of materials, artwork, Gerber files, and 3D views of the PCB and its components.
 
 + [Altium](https://en.wikipedia.org/wiki/Altium) is a popular commercial schematic capture and layout tool tha runs on the Windows Operating System. It has a number of higher level, professional grade capabilities, including a better PCB router, mechanical modeling, and simulation support and is correspondingly more expensive to purchase.
+
+# Software Development Tools
 
 ## <a name="Arduino" href="https://www.arduino.cc/">Arduino</a>
 
