@@ -4,7 +4,7 @@ In electronics, we use a variety of development tools for different purposes. So
 
 # Hardware Development Tools
 
-## <a name="Schematics" href="https://en.wikipedia.org/wiki/Schematic">Schematics</a>
+## <a name="Schematics" href="https://en.wikipedia.org/wiki/Schematic">Schematics</a> and Layouts
 
 The three(3) most popular [Schematic](https://en.wikipedia.org/wiki/Schematic) Tools you might encounter in the maker space are:
 
