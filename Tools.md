@@ -1,6 +1,6 @@
 # Development Tools
 
-In electronics, we use a variety of development tools for different purposes. Some tools convert Schematic representations to layout representations, others are used to create three-dimensional (3D) representations for mechanical models, used for making 3D printed cases and enclosures. And for microprocessor firmware development there are many different tools to chose from. We'll briefly talk about some of the more common tools that you might encounter working on electronics and embedded microprocessor systems.
+In electronics, we use a variety of development tools for different purposes. Some tools convert Schematic representations to Layout representations; others are used to create three-dimensional (3D) representations for mechanical models, used for making 3D printed cases and enclosures. And for microprocessor firmware development there are many different tools to chose from. We'll briefly talk about some of the more common tools that you might encounter working on electronics and embedded microprocessor systems.
 
 ## <a name="Schematics" href="https://en.wikipedia.org/wiki/Schematic">Schematics</a>
 
