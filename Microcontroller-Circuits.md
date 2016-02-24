@@ -1,4 +1,3 @@
-# 
 # <a name="Computer" href="https://en.wikipedia.org/wiki/Computer_architecture">Computer Architectures</a>
 
 + There are a wide variety of controller and computer architectures, as they have been refined and improved over time, and with changing technology. The two biggest drivers, IMHO were process technology (chips got smaller), and memory technology (memories got way bigger). In the beginning there was the [Von Neumann](https://en.wikipedia.org/wiki/Von_Neumann_architecture) computer architecture, which keep the programming information and the data itself in the same memory. This is because the amount of memory was small and very expensive (hundreds to thousands of bytes).
@@ -35,15 +34,15 @@ Raspberry Pi, Beaglebone, etc. are all [Harvard Architecture](https://en.wikiped
 
 + Since this is intended to primarily be an electronics hardware primer for programmers, I'm not going to get into the specifics of the microprocessor Instruction Set Architectures, and how to write programs, as I'm assuming that you have some familiarity with that.  [There are already several good Arduino IDE introduction videos out there to watch](https://www.youtube.com/watch?v=jRqLFn9rDJs).
 
-# [System-On-Chip](https://en.wikipedia.org/wiki/System_on_a_chip)
+# <a name="SOC" href="https://en.wikipedia.org/wiki/System_on_a_chip">System-On-Chip</a>
 
-A system on a chip or system on chip (SoC or SOC) is an integrated circuit (IC) that integrates all components of a computer or other electronic system into a single chip. It may contain digital, analog, mixed-signal, and often radio-frequency functions—all on a single chip substrate. SoCs are very common in the mobile electronics market because of their low power consumption. A typical application is in the area of embedded systems.
++ A system on a chip or system on chip (SoC or SOC) is an integrated circuit (IC) that integrates all components of a computer or other electronic system into a single chip. It may contain digital, analog, mixed-signal, and often radio-frequency functions—all on a single chip substrate. SoCs are very common in the mobile electronics market because of their low power consumption. A typical application is in the area of embedded systems.
+  
++ The contrast with a Microcontroller is one of degree. Microcontrollers typically have under 1MB of RAM (often just a few kilobytes) and often really are single-chip-systems, whereas the term SoC is typically used for more powerful processors, capable of running software such as the desktop versions of Windows and Linux, which need external memory chips (flash, RAM) to be useful, and which are used with various external peripherals
 
-The contrast with a Microcontroller is one of degree. Microcontrollers typically have under 1MB of RAM (often just a few kilobytes) and often really are single-chip-systems, whereas the term SoC is typically used for more powerful processors, capable of running software such as the desktop versions of Windows and Linux, which need external memory chips (flash, RAM) to be useful, and which are used with various external peripherals
+# <a name="SOM" href="https://en.wikipedia.org/wiki/Computer-on-module">System-On-Module</a>
 
-# [System-On-Module](https://en.wikipedia.org/wiki/Computer-on-module)
-
-[System-On-Module](https://en.wikipedia.org/wiki/Computer-on-module) or [Computer-On-Module](https://en.wikipedia.org/wiki/Computer-on-module) refers to a complete System on a small PCB board or module.
++ [System-On-Module](https://en.wikipedia.org/wiki/Computer-on-module) or [Computer-On-Module](https://en.wikipedia.org/wiki/Computer-on-module) refers to a complete System on a small PCB board or module.
 These generally include one or more  [System-On-Chip](https://en.wikipedia.org/wiki/System_on_a_chip) devices.
 The new [Raspberry Pi Zero](https://www.raspberrypi.org/products/pi-zero/) is a good example of a [System-On-Module](https://en.wikipedia.org/wiki/Computer-on-module).
 
