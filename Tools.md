@@ -45,3 +45,20 @@ One of the reasons that I mention the other [Software Integrated Development Env
 might often see someone using them with [Arduino Hardware](https://www.arduino.cc/en/Main/Products),
 instead of using the [Arduino Software](https://www.arduino.cc/en/Main/Software) to program them.
 
+## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/)
+
+--------------------------------------------------------
+## Further (Links) ##
++ [Mikroe - Intro to Microcontrollers](http://www.mikroe.com/chapters/view/64/chapter-1-introduction-to-microcontrollers/)
++ [Texas - Intro to ARM Cortex](http://users.ece.utexas.edu/~valvano/arm/outline1.htm)
++ [Farnell- Intro to ARM Cortex](https://www.youtube.com/watch?v=S2_KtA_6y80)
++ [Udemy - Intro to ARM Cortex M-3](https://www.udemy.com/arm-processor-a-to-z-introduction-part-1/)
++ [Schematic Symbols](https://www.fgc.edu/wp-content/uploads/2012/01/symbols-elect.pdf)
++ [TWSU - Intro to Arduino](https://www.youtube.com/watch?v=gv8oHPmdKMU)
++ [Sparkfun - Intro to Arduino](https://www.youtube.com/watch?v=jRqLFn9rDJs)
++ [JavaScript on Things (JSoT) Glossary](https://github.com/lyzadanger/JSoT)
++ [Sparkfun Starter Tutorials](https://learn.sparkfun.com/tutorials/where-do-i-start#starter-tutorials)
++ [Adafruit Learning System](http://www.ladyada.net/learn/arduino/)
++ [All About Circuits](http://www.allaboutcircuits.com/textbook/direct-current/chpt-1/electric-circuits/)  
++ [Basic Concepts - MIT](https://www.youtube.com/watch?v=AfQxyVuLeCs)  
++ [Basic Concepts - NYU](http://engineering.nyu.edu/gk12/amps-cbri/pdf/Basic%20Electronics.pdf)  
