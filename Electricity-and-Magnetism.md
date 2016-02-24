@@ -22,6 +22,10 @@ I was hooked on electronics at a very young age, and one of things that always a
 
 ![Relay](http://www.electronics-tutorials.ws/io/io23.gif)
 
+The schematic symbol for a relay shows the electromagnet as a box, operating a switch, where NO means Normally Open, and NC means Normally closed:
+
+![relay](http://dtzone.com/electronics/electronics_images/theory_circuit_symbols/circ_sym_relay.gif)
+
 ## Sensing Magnetic Fields
 + There are a number of different ways to sense and measure magnetic fields, the most simple being a coil of wire brought in close proximity to the magnetic field. These are referred to as [Hall Sensors](https://en.wikipedia.org/wiki/Hall_effect_sensor) and they measure the current induced to flow in the coil of wire as a measure of the strength of the magnetic field surrounding the coil of wire.
 
