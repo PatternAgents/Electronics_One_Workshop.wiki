@@ -16,11 +16,11 @@ The process of converting from a [Schematic representation](https://en.wikipedia
 
 ## The Electronics Schematic is your Route Map
 
-+ Sometimes is it easier to think of an electronics [schematic diagram](https://en.wikipedia.org/wiki/Schematic) as a map for the electrons, it describes where they will go, and the stops along the way 
++ Sometimes it is easier to think of an electronics [schematic diagram](https://en.wikipedia.org/wiki/Schematic) as a map for the electrons, it describes where they will go, and the "stops" along the way 
 
 ![Schematic Route Map](https://upload.wikimedia.org/wikipedia/commons/d/db/2013_unofficial_MBTA_subway_map_by_Michael_Kvrivishvili.png?w=320)
 
-+ We can read a schematic diagram just like our Bus Route map, as the electrons must follow the wires, just like the Bus must follow the Route map. Of course, you've likely seen electrons go "off-roading" - anytime you've seen a electric spark. But they usually stay on the Bus, and follow the Route map (the wires) in most situations.
++ We can read a schematic diagram just like our Bus Route map, as the electrons must follow the wires, just like the Bus must follow the Route map. Of course, you've likely seen electrons go "off-roading" - anytime you've seen an electric spark. But they usually stay on the Bus, and follow the Route map (the wires) in most situations.
 
 # Different Strokes for Different Folks
 
