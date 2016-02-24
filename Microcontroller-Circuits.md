@@ -55,7 +55,7 @@ The new [Raspberry Pi Zero](https://www.raspberrypi.org/products/pi-zero/) is a 
   * [ARM Cortex](https://en.wikipedia.org/wiki/List_of_ARM_microarchitectures)
   * [X86](https://en.wikipedia.org/wiki/X86)
   * [Quark](https://en.wikipedia.org/wiki/Intel_Quark)
-  * [ESP8266](https://en.wikipedia.org/wiki/ESP8266)
+  * [ESP8266](https://en.wikipedia.org/wiki/ESP8266) is a low-cost Wi-Fi chip with full TCP/IP stack and microcontroller capability produced by Shanghai-based Chinese manufacturer, Espressif Systems. It is now supported in the Arduino IDE, as well as the Eclipse IDE.
 
 ## [Next ->](https://github.com/PatternAgents/Electronics_One_Workshop/wiki/Input-Output-Circuits)
 
