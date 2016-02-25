@@ -11,7 +11,10 @@ The schematic symbols for various resistor type are shown below:
 This [Resistance Simulator Applet](http://www4.uwsp.edu/physastr/kmenning/flash/AF_3302.swf) will allow you to visualize changing voltage, current and resistance, with an Alternating Current input.
 
 # [Wire](https://en.wikipedia.org/wiki/Wire)
-Well, what about [wire](https://en.wikipedia.org/wiki/Wire) you ask? Isn't the conductor itself considered a component? Sure it is, and when it gets long enough it begins to add [resistance](https://en.wikipedia.org/wiki/Electrical_resistance_and_conductance) as well. But for now, we'll consider our [wire](https://en.wikipedia.org/wiki/Wire) to be "perfect" in order to simplify our circuit analysis.
+Well, what about [wire](https://en.wikipedia.org/wiki/Wire) you ask? Isn't the conductor itself considered a component? Sure it is, and when it gets long enough it begins to add [resistance](https://en.wikipedia.org/wiki/Electrical_resistance_and_conductance) as well. But for now, we'll consider our [wire](https://en.wikipedia.org/wiki/Wire) to be "perfect" in order to simplify our circuit analysis. The schematic symbol for wire is just a "line":
+
+![Wire](https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Wire_Crossover_Symbols_for_Circuit_Diagrams.png/629px-Wire_Crossover_Symbols_for_Circuit_Diagrams.png)
+
 # [Capacitors](https://en.wikipedia.org/wiki/Capacitor)
 
 A [Capacitor](https://en.wikipedia.org/wiki/Capacitor) is a passive two-terminal electrical component that stores electrical energy temporarily in an electrostatic  field. The forms of practical capacitors vary widely, but all contain at least two electrical conductors (plates) separated by a dielectric (i.e. an insulator that can store energy by becoming polarized). The schematic symbol for a capacitor is:
