@@ -14,6 +14,8 @@ I was hooked on electronics at a very young age, and one of things that always a
 
 ![WirelessCharger](http://29gehj45utv0sltp8ix9e91q.wpengine.netdna-cdn.com/wp-content/uploads/2013/08/how-wireless-charging-works-resonant.jpg)
 
++ When you make a coil of wire, by wrapping it around itself (air) or an [Iron](https://en.wikipedia.org/wiki/Ferrous) core, you create what we call an [Inductor](https://en.wikipedia.org/wiki/Inductor).  Energy is stored in a magnetic field in the [Inductor](https://en.wikipedia.org/wiki/Inductor) for only as long as current flows though it. When the current flowing through an [Inductor](https://en.wikipedia.org/wiki/Inductor) stops, or changes, the collapsing (or expanding) magnetic field induces a voltage in the [Inductor](https://en.wikipedia.org/wiki/Inductor), according to Faraday’s law of electromagnetic induction. A large collapsing magnetic field in an [Inductor](https://en.wikipedia.org/wiki/Inductor) can create a significant amount of current, in electronics, we often call that "flyback" or "kickback" and we often include circuitry to protect other electronics from damage from it.
+
 + Making a coil of wire around an [Iron](https://en.wikipedia.org/wiki/Ferrous) core and passing a current through it creates an [Electromagnet](https://en.wikipedia.org/wiki/Electromagnet). These can be extremely powerful, large enough to lift tons of metal, even whole cars and buses.
 
 ![Electromagnet](http://www.ceeindustrial.com/public/data/companyProduct1212755592.jpg)
@@ -22,7 +24,7 @@ I was hooked on electronics at a very young age, and one of things that always a
 
 ![Relay](http://www.electronics-tutorials.ws/io/io23.gif)
 
-The schematic symbol for a relay shows the electromagnet as a box, operating a switch, where NO means Normally Open, and NC means Normally closed:
+The schematic symbol for a relay shows the electromagnet as a box, operating a switch, where COM is the common connection, and NO means Normally Open, while NC means Normally Closed. The :
 
 ![relay](http://dtzone.com/electronics/electronics_images/theory_circuit_symbols/circ_sym_relay.gif)
 
